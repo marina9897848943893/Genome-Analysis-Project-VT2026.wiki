@@ -4,4 +4,14 @@
 
 Enterococcus faecium is a commensal bacterium in the human gut that is associated with opportunistic bloodstream infections in immunocompromised hospitalized patients. Moreover, it has recently acquired resistance to multiple antibiotics, which represents a big public health concern. However, the growth and survival mechanisms of this opportunistic pathogen in the bloodstream have not been characterized. In this study you will identify what genes allow E. faecium to grow in human blood by different profiling techniques based on RNA-Seq and TnSeq. (source: course's student manual).
 
+# Project Overview
+### Project plan
 [Project plan](Project-plan)
+### Aims and goals of the project
+[Aims and Goals](Aims-Goals)
+### Data management plan
+[Data Management](Data-management)
+### Time frame of the project
+[Time Frame](Time-Frame)
+
+# Analyses
