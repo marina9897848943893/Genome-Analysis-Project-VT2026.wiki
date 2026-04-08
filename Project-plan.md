@@ -7,7 +7,7 @@
 |**1**|Quality control|FastQC (Illumina reads)|10min (before trimming)|-|
 |**2**|Reads preprocessing|Trimmomatic|50min/file|1|
 |**3**|Quality control|FastQC (Illumina reads)|10 min (after trimming - but some already trimmed files can be found in UPPMAX)|-|
-|**4**|DNA assembly|Canu (long reads: PacBio/Nanopore) <br> SPAdes (short reads: Illumina)|2.5h <br> 2h|4 <br> 1|
+|**4**|DNA assembly|Canu (long reads: PacBio/Nanopore + short reads: Illumina) <br> SPAdes (short reads: Illumina)|2.5h <br> 2h|4 <br> 1|
 |**5**|Assembly evaluation|Quast <br> Mummerplot <br> BCFtools <br> BUSCO (**extra analysis**)|15min <br> 5min <br> 90min|1|
 |**6**|Annotation|Prokka <br> EggNOGmapper (**extra analysis - annotation refinement**)|5min <br> 13h|1 <br> 2|
 |**7**|Plasmid identification (**extra analysis**)|PlasmidFinder <br> MOB-suite|1h|-|
