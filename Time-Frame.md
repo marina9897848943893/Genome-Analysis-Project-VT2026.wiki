@@ -24,4 +24,4 @@
 |**16**|Read counting (features)|10min-7h|13/05|
 |**17**|Differential expression analysis (comparison of BHI medium & heat-inactivated serum)|few min|19/05|
 |**18**|Single nucleotide polymorphisms (SNPs) calling (**extra analysis**)|-|-|-|
-|**19**|Essential genes for growth in human serum (**extra analysis**)|-|-|
+|**19**|Essential genes for growth in human serum (**extra analysis**)|-|22/05 - **last deadline**|
