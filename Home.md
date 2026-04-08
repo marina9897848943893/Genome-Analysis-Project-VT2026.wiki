@@ -2,7 +2,7 @@
 
 ## Short summary of paper 1 - RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum:
 
-Enterococcus faecium is a commensal bacterium in the human gut that is associated with opportunistic bloodstream infections in immunocompromised hospitalized patients. Moreover, it has recently acquired resistance to multiple antibiotics, which represents a big public health concern. However, the growth and survival mechanisms of this opportunistic pathogen in the bloodstream have not been characterized. In this study you will identify what genes allow E. faecium to grow in human blood by different profiling techniques based on RNA-Seq and TnSeq. 
+_Enterococcus faecium_ is a commensal bacterium in the human gut that is associated with opportunistic bloodstream infections in immunocompromised hospitalized patients. Moreover, it has recently acquired resistance to multiple antibiotics, which represents a big public health concern. However, the growth and survival mechanisms of this opportunistic pathogen in the bloodstream have not been characterized. In this study you will identify what genes allow _E. faecium_ to grow in human blood by different profiling techniques based on RNA-Seq and TnSeq. 
 (source: course's student manual).
 
 # Project Overview
