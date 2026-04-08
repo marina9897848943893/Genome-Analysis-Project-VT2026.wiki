@@ -1,1 +1,1 @@
-# Time frame of the analyses including checkpoints
+# Schedule of the analyses including checkpoints
