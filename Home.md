@@ -17,7 +17,26 @@ _Enterococcus faecium_ is a commensal bacterium in the human gut that is associa
 
 
 # Analyses
-## Genome Assembly 
+## Genome Assembly & Analysis
+* [Quality Control](Quality-Control)
+* [Reads Preprocessing](Reads-Preprocessing)
+* [DNA Assembly](DNA-Assembly)
+* [Assembly Evaluation](Assembly-Evaluation)
+* [Annotation](Annotation)
+* [Plasmid Identification](Plasmid-Identification)
+* [Antibiotic Resistance Analysis](Antibiotic-resistance)
+* [Genome Comparison](Genome-Comparison)
+* [Visualization](Visualization)
+
+## RNA-seq Analysis
+* [Quality Control](Quality-Control)
+* [Reads Preprocessing](Reads-Preprocessing)
+* [Mapping](Mapping)
+* [Post Mapping Analyses](Post-mapping)
+* [Read Counting](Read-Counting)
+
+### Daily Log
+[Daily Log](Daily-Log)
 
 # Extra Questions
 ### For grade 4
