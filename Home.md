@@ -34,6 +34,10 @@ _Enterococcus faecium_ is a commensal bacterium in the human gut that is associa
 * [Mapping](Mapping)
 * [Post Mapping Analyses](Post-mapping)
 * [Read Counting](Read-Counting)
+* [Differential Expression Analysis](Differential-expression)
+* [Single Nucleotide Polymorphisms Calling](SNP-Calling)
+* [Essential Genes for Growth in Human Serum](Essential-Genes)
+
 
 ### Daily Log
 [Daily Log](Daily-Log)
