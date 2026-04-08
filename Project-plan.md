@@ -1,9 +1,9 @@
 # Steps with corresponding software and allocated times (including extra analyses)
 
-|Read type|Technology|
-|--|--|
-|short reads|Illumina|
-|long reads|PacBio <br> Nanopore|
+For reference:
+* Illumina - short reads
+* PacBio - long reads
+* Nanopore - long reads
 
 ## Genome Assembly & Analysis
 
