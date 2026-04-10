@@ -7,7 +7,7 @@ Raw data that will be used are included in the project folder on UPPMAX. Any ana
 # Types of Data
 |Type of Data|Sample name|Description|
 |------------|-----------|-----------|
-|Genome sequencing|_E. faecium_ E745|Enterococci genome sequenced using Illumina, Nanopore and PacBio technologies|
-|RNA-seq|_E. faecium_ E745 in rich medium|Transcriptomic data collected under rich lab medium conditions|
-|RNA-seq|_E. faecium_ E745 in heat-inactivated serum|Transcriptomic data obtained under heat-inactivated serum conditions|
-|Tn-seq|_E. faecium_ E745 mutant library|Identify important genes for growth in human serum|
+|Genome sequencing|_E. faecium_ strain E745|Enterococci genome sequenced using Illumina, Nanopore and PacBio technologies|
+|RNA-seq|_E. faecium_ strain E745 in rich medium|Transcriptomic data collected under rich lab medium conditions|
+|RNA-seq|_E. faecium_ strain E745 in heat-inactivated serum|Transcriptomic data obtained under heat-inactivated serum conditions|
+|Tn-seq|_E. faecium_ strain E745 mutant library|Identify important genes for growth in human serum|
