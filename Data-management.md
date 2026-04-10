@@ -4,7 +4,7 @@ It is difficult to determine before doing any analysis how much space will be ne
 # Data Storage and File System
 Raw data that will be used are included in the project folder on UPPMAX. Any analyses that will be done will be saved in the corresponding folder in UPPMAX.
 <br> The file system created in UPPMAX is shown below:
-<img width="997" height="649" alt="image" src="https://github.com/user-attachments/assets/3e04c056-566f-43cf-90a7-2d1c0cd13316" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/3e04c056-566f-43cf-90a7-2d1c0cd13316" />
 _(The rest of the folder will be created once I identify which out of the two assemblies worked better, so I can continue with only the "better" data. Also the folders "Trimmed*" may not be used if the quality metrics of the non-trimmed sequences are better compared to the trimmed ones.)_
 
 # Types of Data
