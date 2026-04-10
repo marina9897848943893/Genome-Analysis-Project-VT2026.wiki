@@ -1,0 +1,2 @@
+# Space Needed 
+It is difficult to determine before doing any analysis how much space will be needed in advance. That being said, I am aware that my home directory has 32GB of storage, which I will try to stay within. However, if I come across any problems (_e.g._ some softwares requiring more storage to run), then I will use the "nobackup" folder located in /proj/uppmax2026-1-61/nobackup/work/, to store files.
