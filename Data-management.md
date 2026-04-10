@@ -11,3 +11,6 @@ Raw data that will be used are included in the project folder on UPPMAX. Any ana
 |RNA-seq|_E. faecium_ strain E745 in rich medium|Transcriptomic data collected under rich lab medium conditions|
 |RNA-seq|_E. faecium_ strain E745 in heat-inactivated serum|Transcriptomic data obtained under heat-inactivated serum conditions|
 |Tn-seq|_E. faecium_ strain E745 mutant library|Identify important genes for growth in human serum|
+
+# Metadata
+The metadata for this study can be found at the European Nucleotide Archive under accession number PRJEB19025.
