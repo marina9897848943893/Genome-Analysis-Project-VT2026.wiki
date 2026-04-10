@@ -3,7 +3,7 @@ The purpose of this project is to reproduce the process and the findings of the 
 
 
 
-# Goals of the project (specific steps <u>only for the basic analysis</u>)
+# Goals of the project (specific steps only for the <u>basic</u> analysis)
 Except for the bioinformatics analyses we need to perform in UPPMAX, we also need to do the following: <br>
 ### Genome Assembly & Analysis
 * Check quality of the sequence files, before the starting the analyses, and once again after trimming to compare
