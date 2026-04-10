@@ -21,21 +21,23 @@ Alternative approaches could include different softwares for assembly, like Canu
 Read trimming is the process of cleaning the sequences from adapters and low quality base-calls from the reads. This step is important for improving the quality of the assembly.
 
 ### 5. What is differential expression analysis and what was it used for in this study?
-Differential expression analysis is done to compare gene expression between samples, in order to determine the differences between them (_i.e._ high or low expressed). <br> In this study, it was used to discover the responsible genes for the growth and survival of _E. faecium_ in human serum, by comparing the expression levels for human serum and a rich lab-medium.
+Differential expression analysis is done to compare gene expression between samples, in order to determine the differences between them (_i.e._ up or down regulated). <br> In this study, it was used to discover the responsible genes for the growth and survival of _E. faecium_ in human serum, by comparing the expression levels for human serum and a rich lab-medium (then a transposon mutant library was used to identify the up-regulated genes in _E.faecium_ upon growth in serum, namely the ones that are specifically required for its growth in human serum.
 
 ### 6. Why do they compare the gene expression of E. faecium growing in human serum versus a rich medium?
-This step aimed for the discovery of the genes responsible for the growth and survival of _E. faecium_ in human serum.
+This step aimed for the discovery of the genes responsible for the growth and survival of _E. faecium_ in human serum. 
 
 ### 7. What is a transposon and how does its incorporation affect a gene (is the gene function turned on or off)?
 A transposon (transposable element) is a DNA sequence that can move between locations within a genome, by an enzyme-driven process, called transposition, affecting genetic diversity and regulation. Their movement occurs in two ways, either by excision of the element from its original location and insertion in a new location, or by duplication of the element and insertion of the copy in a new location. Transposable elements can create mutations by insertion into wildtype alleles of genes, which leads to nonfunctional gene products (this is known as the mutagenic effect of transposition). Alternatively, it can be inserted into the genes and result in alternative splicing of the gene, changing its expression pattern.
  <br> _(source: Molecular Evolution course VT2026, lecture material given by Jennifer James)_.
 
 ### 8. What genes did they find to be important for pathogenicity in humans, how did they come to this conclusion?
+AFter determining the genes that are differentially expressed in the two conditions mentioned above, and identifying the up-regulated ones, using transposon mutant libraries, they came to the conclusion that genes involved in de novo nucleotide biosynthesis (including pyrK_2, pyrF, purD, purH) and in carbohydrate metabolism (manY_2) were contributing to _E. faecium_ growth in human serum.
 
 ### 9. What do they hope these genes will be used for?
-For the design of specific drugs that can be used for treatment in cases of infection, like the one studied here.
+For the design of novel drugs that can be used for treatment in cases of infection, like the one studied here.
 
 ### 10. What were the main results and conclusions of this study?
+The researchers proposed that nucleotide biosynthesis and carbohydrate metabolism are critical pathways for the growth and survival of _E. faecium_ in the blood of hospitalized patients, and can contribute to the pathogenesis of this organism. 
 
 
 # Project Plan
