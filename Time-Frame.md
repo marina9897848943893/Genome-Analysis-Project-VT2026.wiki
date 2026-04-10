@@ -17,8 +17,8 @@
 |**10**|Visualization|few min|15/04|-|To Do|
 
 ## RNA-seq Analysis
-|A/A|Step name|Estimated time|Personal Deadline|Official Deadline|
-|:-:|---------|--------------|:---------------:|:---------------:|
+|A/A|Step name|Estimated time|Personal Deadline|Official Deadline|Status|
+|:-:|---------|--------------|:---------------:|:---------------:|:----:|
 |**11**|Quality control|10min|16/04|-|To Do|
 |**12**|Reads preprocessing|50min/file|16/04|-|To Do|
 |**13**|Quality control|10 min|16/04|08/05|To Do|
