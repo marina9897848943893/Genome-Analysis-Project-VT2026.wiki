@@ -42,7 +42,7 @@ The researchers proposed that nucleotide biosynthesis and carbohydrate metabolis
 
 # Project Plan
 ### Analyses plan
-[Project plan](Project-plan)
+[Project Plan](Project-Plan)
 ### Aims and goals of the project
 [Aims and Goals](Aims-Goals)
 ### Data management plan
