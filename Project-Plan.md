@@ -30,5 +30,5 @@ For reference:
 |**15**|Post-mapping analyses|SAMtools <br> BCFtools|30min|1|Alignment file|Further analysed file|
 |**16**|Read counting (features)|Htseq|paired-end reads: 2-7h <br> single-reads: 10min|1|Alignment file|Count matrix|
 |**17**|Differential expression analysis (comparison of BHI medium & heat-inactivated serum)|Deseq2 (in R)|few min|-|Count matrix|Differential expression results|
-|**18**|Single nucleotide polymorphisms (SNPs) calling (**extra analysis**)|BCFtools (short reads)|30min|1|Alignment file|Variants
-|**19**|Essential genes for growth in human serum (**extra analysis**)|Bowtie2|30min|1|Differential expression results|Genes that differentiate|
+|**18**|Single nucleotide polymorphisms (SNPs) calling (**extra analysis**)|BCFtools (short reads)|30min|1|Alignment file|Variants|
+|**19**|Essential genes for growth in human serum (**extra analysis**)|Bowtie2|30min|1|Differential expression results|Genes that are upregulated in serum (compared to rich medium)|
