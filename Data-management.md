@@ -13,4 +13,4 @@ Raw data that will be used are included in the project folder on UPPMAX. Any ana
 |Tn-seq|_E. faecium_ strain E745 mutant library|Identify important genes for growth in human serum|
 
 # Metadata
-The metadata for this study can be found at the European Nucleotide Archive under accession number PRJEB19025.
+The metadata for this study can be found at the NCBI database under BioProject number PRJEB19025.
