@@ -5,9 +5,9 @@
 |**1**|Quality control|10min|-|
 |**2**|Reads preprocessing|50min/file|-|
 |**3**|Quality control|10 min|-|
-|**4**|DNA assembly|2-2.5h|16/04|
+|**4**|DNA assembly|2-2.5h|16/04 - _compulsory_|
 |**5**|Assembly evaluation (**incl. extra analysis**)|5min-90min|21/04|
-|**6**|Annotation (**incl. extra analysis**)|5min-13h|28/04|
+|**6**|Annotation (**incl. extra analysis**)|5min-13h|28/04 - _compulsory_|
 |**7**|Plasmid identification (**extra analysis**)|1h|-|
 |**8**|Antibiotic resistance analysis (**extra analysis**)|30min|-|
 |**9**|Genome comparison - Homology search|1min|05/05|
