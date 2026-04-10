@@ -1,5 +1,8 @@
 # Schedule of the analyses including checkpoints
 
+### **21/05 Project Deadline!**
+### **26/05 Project Presentation!**
+
 |A/A|Step name|Estimated time|Personal Deadline|Official Deadline|
 |:-:|---------|--------------|:---------------:|:---------------:|
 |**1**|Quality control|10min|11/04|-|
@@ -25,6 +28,3 @@
 |**17**|Differential expression analysis (comparison of BHI medium & heat-inactivated serum)|few min|30/04|19/05 _compulsory_|
 |**18**|Single nucleotide polymorphisms (SNPs) calling (**extra analysis**)|-|01/05|19/05 _compulsory_|
 |**19**|Essential genes for growth in human serum (**extra analysis**)|-|02/05|19/05 _compulsory_|
-
-### **!21/05 Project Deadline!**
-### **!26/05 Project Presentation!**
