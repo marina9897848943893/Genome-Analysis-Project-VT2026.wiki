@@ -8,4 +8,4 @@
 ||Using command _"module spider fastqc"_, I can see the available versions, which are FastQC/0.12.1-Java-11 and FastQC/0.12.1-Java-17, thus newer than 0.11.3 and can accomodate both PacBio and Nanopore reads <br> _(for software manual see References section)_|
 ||Decided on using LongQC instead for Nanopore and PacBio long-reads (doesn't exist in UPPMAX, so i'll have to ask the TAs in tommorow's lab if I can download it|
 ||So for now I'll continue on FastQC for Illumina reads|
-||I came to the conclusion that everytime I create a new .sh file code, I then have to type the following commands: <br> - git add <name>.sh <br> - git commit -m "corresponding message" <br> - git push <br> - sbatch <name>.sh|
+||I came to the conclusion that everytime I create a new .sh file code (using the command _"nano <name>.sh"_), I then have to type the following commands: <br> - git add <name>.sh <br> - git commit -m "corresponding message" <br> - git push <br> - sbatch <name>.sh|
