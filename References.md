@@ -1,2 +1,3 @@
 * AI tools were used for help on how to design the wiki as well as for how long is estimated for certain softwares to run 
 * Babraham Bioinformatics FastQC manual: https://www.bioinformatics.babraham.ac.uk/projects/fastqc/
+* Fukasawa, Y., Ermini, L., Wang, H., Carty, K., & Cheung, M. S. (2020). LongQC: A Quality Control Tool for Third Generation Sequencing Long Read Data. G3 (Bethesda, Md.), 10(4), 1193–1196. https://doi.org/10.1534/g3.119.400864
