@@ -7,7 +7,7 @@
 |:-:|---------|--------|:------------:|:---------:|:---------------:|:---------------:|:----:|
 |**1**|DNA assembly <u>PacBio</u>|Canu|2-2.5h||15/04|16/04 _compulsory_|_Doing_|
 |**2**|Quality control <u>Illumina</u> on clean sequences (**extra analysis**)|FastQC|10min|18sec|15/04|-|**Done**|
-|**3**|DNA assembly <u>Illumina + Nanopore</u> (**extra analysis**)|SPAdes|2-2.5h||15/04|16/04 _compulsory_|To Do|
+|**3**|DNA assembly <u>Illumina + Nanopore</u> (**extra analysis**)|SPAdes|2-2.5h||15/04|16/04 _compulsory_|_Doing_|
 |**4**|Assembly evaluation <u>PacBio</u>|Quast|15min||15/04|21/04|To Do|
 |**5**|Assembly evaluation <u>Illumina + Nanopore</u> (**extra analysis**)|Quast|15min||15/04|21/04|To Do|
 |**6**|Check which assembly is best to continue|-|-|-|16/04|-|To Do|
