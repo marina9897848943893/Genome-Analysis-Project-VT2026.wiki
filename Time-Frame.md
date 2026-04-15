@@ -5,31 +5,27 @@
 
 |A/A|Step name|Software|Estimated time|Actual time|Personal Deadline|Official Deadline|Status|
 |:-:|---------|--------|:------------:|:---------:|:---------------:|:---------------:|:----:|
-|**1**|Quality control <u>PacBio</u>|FastQC|10min||15/04|-|To Do|
-|**2**|Quality control <u>Illumina</u> (**extra analysis**)|LongQC|10min|18sec|15/04|-|**Done**|
-|**3**|Quality control <u>Nanopore</u> (**extra analysis**)|LongQC|10min||15/04|-|To Do|
-|**4**|Reads preprocessing <u>PacBio</u>|Trimmomatic|50min/file||15/04|-|To Do|
-|**5**|Reads preprocessing <u>Illumina</u> (**extra analysis**)|Trimmomatic|50min/file||15/04|-|To Do|
-|**6**|Reads preprocessing <u>Nanopore</u> (**extra analysis**)|Trimmomatic|50min/file||15/04|-|To Do|
-|**7**|Quality control <u>PacBio</u>|FastQC|10min||15/04|-|To Do|
-|**8**|Quality control <u>Illumina</u> (**extra analysis**)|LongQC|10min||15/04|-|To Do|
-|**9**|Quality control <u>Nanopore</u> (**extra analysis**)|LongQC|10min||15/04|-|To Do|
-|**10**|DNA assembly <u>PacBio</u>|Canu|2-2.5h||15/04|16/04 _compulsory_|To Do|
-|**11**|DNA assembly <u>Illumina</u> (**extra analysis**)|SPAdes|2-2.5h||15/04|16/04 _compulsory_|To Do|
-|**12**|DNA assembly <u>Nanopore</u> (**extra analysis**)|SPAdes|2-2.5h||15/04|16/04 _compulsory_|To Do|
-|**13**|Assembly evaluation <u>PacBio</u>|Quast|15min||15/04|21/04|To Do|
-|**14**|Assembly evaluation <u>Illumina</u> (**extra analysis**)|Quast|15min||15/04|21/04|To Do|
-|**15**|Assembly evaluation <u>Nanopore</u> (**extra analysis**)|Quast|15min||15/04|21/04|To Do|
-|**16**|Assembly evaluation <u>PacBio</u> (**extra analysis**)|BUSCO|30min||16/04|21/04|To Do|
-|**17**|Assembly evaluation <u>Illumina</u> (**extra analysis**)|BUSCO|30min||16/04|21/04|To Do|
-|**18**|Assembly evaluation <u>Nanopore</u> (**extra analysis**)|BUSCO|30min||16/04|21/04|To Do|
-|**19**|Check which assembly is best to continue|-|-|-|16/04|-|To Do|
-|**20**|Annotation|Prokka|5min||17/04|28/04 _compulsory_|To Do|
-|**21**|Annotation (**extra analysis**)|EggNOGmapper|13h||18/04|28/04 _compulsory_|To Do|
-|**22**|Plasmid identification (**extra analysis**)|PlasmidFinder|1h||19/04|-|To Do|
-|**23**|Antibiotic resistance analysis (**extra analysis**)|ResFinder|30min||19/04|-|To Do|
-|**24**|Genome comparison - Homology search|BLAST|1min||19/04|05/05|To Do|
-|**25**|Visualization|IGV / ACT|few min||19/04|-|To Do|
+|**1**|DNA assembly <u>PacBio</u>|Canu|2-2.5h||15/04|16/04 _compulsory_|To Do|
+|**2**|Quality control <u>Illumina</u> (**extra analysis**)|FastQC|10min|18sec|15/04|-|**Done**|
+|**3**|Quality control <u>Nanopore</u> (**extra analysis**)|NOT NEEDED|-|-|-|-|-|
+|**4**|Reads preprocessing <u>Illumina</u> (**extra analysis**)|Trimmomatic|50min/file||15/04|-|To Do|
+|**5**|Reads preprocessing <u>Nanopore</u> (**extra analysis**)|Trimmomatic|50min/file||15/04|-|To Do|
+|**6**|Quality control <u>Illumina</u> (**extra analysis**)|FastQC|10min||15/04|-|To Do|
+|**7**|DNA assembly <u>Illumina</u> (**extra analysis**)|SPAdes|2-2.5h||15/04|16/04 _compulsory_|To Do|
+|**8**|DNA assembly <u>Nanopore</u> (**extra analysis**)|SPAdes|2-2.5h||15/04|16/04 _compulsory_|To Do|
+|**9**|Assembly evaluation <u>PacBio</u>|Quast|15min||15/04|21/04|To Do|
+|**10**|Assembly evaluation <u>Illumina</u> (**extra analysis**)|Quast|15min||15/04|21/04|To Do|
+|**11**|Assembly evaluation <u>Nanopore</u> (**extra analysis**)|Quast|15min||15/04|21/04|To Do|
+|**12**|Assembly evaluation <u>PacBio</u> (**extra analysis**)|BUSCO|30min||16/04|21/04|To Do|
+|**13**|Assembly evaluation <u>Illumina</u> (**extra analysis**)|BUSCO|30min||16/04|21/04|To Do|
+|**14**|Assembly evaluation <u>Nanopore</u> (**extra analysis**)|BUSCO|30min||16/04|21/04|To Do|
+|**15**|Check which assembly is best to continue|-|-|-|16/04|-|To Do|
+|**16**|Annotation|Prokka|5min||17/04|28/04 _compulsory_|To Do|
+|**17**|Annotation (**extra analysis**)|EggNOGmapper|13h||18/04|28/04 _compulsory_|To Do|
+|**18**|Plasmid identification (**extra analysis**)|PlasmidFinder|1h||19/04|-|To Do|
+|**19**|Antibiotic resistance analysis (**extra analysis**)|ResFinder|30min||19/04|-|To Do|
+|**20**|Genome comparison - Homology search|BLAST|1min||19/04|05/05|To Do|
+|**21**|Visualization|IGV / ACT|few min||19/04|-|To Do|
 
 
 ## RNA-seq Analysis
