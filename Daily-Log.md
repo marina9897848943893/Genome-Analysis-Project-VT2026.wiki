@@ -12,5 +12,6 @@
 ||For some reason FastQC fails, because it cannot read the files - I'll have to check it again (although I think that the problem is that it cannot read the soft link and I'll have to just put the original working directory)|
 |15/04|Fixed it and now works fine for Illumina reads|
 ||No need to do quality control or trimming for PacBio, so I will start on the genome assembly step with Canu (which takes 2-2.5h)|
+||Fixed some problems in the Canu batch script with the help of the TA|
 ||Continued with doing quality control using FastQC on just cleaned Illumina fastq files and then transfered them to my local folder to be able to open them, using the command _"scp marinky@pelle.uppmax.uu.se:/home/marinky/Genome-Analysis-Project-VT2026/results/Genome_Assembly/Illumina-Nanopore/QC-Illumina_Nanopore/* ."|
 ||Everything looks fine on cleaned FastQC sequences, so I will continue with creating a bash script for Illumina and Nanopore reads, to do genome assembly using the software SPAdes|
