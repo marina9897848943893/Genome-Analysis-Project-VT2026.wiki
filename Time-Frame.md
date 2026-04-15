@@ -2,7 +2,7 @@
 
 ### **21/05 Project Deadline!**
 ### **26/05 Project Presentation!**
-
+## Genome Assembly and Analysis
 |A/A|Step name|Software|Estimated time|Actual time|Personal Deadline|Official Deadline|Status|
 |:-:|---------|--------|:------------:|:---------:|:---------------:|:---------------:|:----:|
 |**1**|DNA assembly <u>PacBio</u>|Canu|2-2.5h|54min|15/04|16/04 _compulsory_|**Done**|
