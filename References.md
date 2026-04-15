@@ -5,3 +5,4 @@
 * Genome size of _E.faecium_ strain E745 (needed to run Canu): https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_001750885.1/
 * SPAdes GitHub page: https://github.com/ablab/spades
 * SPAdes manual: https://ablab.github.io/spades/input.html
+* QUAST manual: https://quast.sourceforge.net/docs/manual.html
