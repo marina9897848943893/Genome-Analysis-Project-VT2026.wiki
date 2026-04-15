@@ -5,7 +5,7 @@
 
 |A/A|Step name|Software|Estimated time|Actual time|Personal Deadline|Official Deadline|Status|
 |:-:|---------|--------|:------------:|:---------:|:---------------:|:---------------:|:----:|
-|**1**|DNA assembly <u>PacBio</u>|Canu|2-2.5h||15/04|16/04 _compulsory_|To Do|
+|**1**|DNA assembly <u>PacBio</u>|Canu|2-2.5h||15/04|16/04 _compulsory_|_Doing_|
 |**2**|Quality control <u>Illumina</u> (**extra analysis**)|FastQC|10min|18sec|15/04|-|**Done**|
 |**3**|Quality control <u>Nanopore</u> (**extra analysis**)|NOT NEEDED|-|-|-|-|-|
 |**4**|Reads preprocessing <u>Illumina</u> (**extra analysis**)|Trimmomatic|50min/file||15/04|-|To Do|
