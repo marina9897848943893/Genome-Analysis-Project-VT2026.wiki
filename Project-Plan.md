@@ -9,9 +9,9 @@ For reference:
 
 |A/A|Step name|Software|Estimated time|Cores needed|Input file|Output file|
 |:-:|---------|--------|--------------|:----------:|----------|----------|
-|**1**|Quality control|FastQC PacBio (Illumina & Nanopore **extra analysis**)|10min (before trimming)|1|Raw FastQ files|Quality metrics|
+|**1**|Quality control|FastQC <u>only</u> Illumina (**extra analysis**)|10min (before trimming)|1|Raw FastQ files|Quality metrics|
 |**2**|Reads preprocessing|Trimmomatic|50min/file|1|Raw FastQ files|Trimmed FastQ files|
-|**3**|Quality control|FastQC PacBio (Illumina & Nanopore **extra analysis**)|10 min (after trimming - but some already trimmed files can be found in UPPMAX)|1|Trimmed FastQ files|Quality metrics|
+|**3**|Quality control|FastQC <u>only</u> Illumina (**extra analysis**)|10 min (after trimming - but some already trimmed files can be found in UPPMAX)|1|Trimmed FastQ files|Quality metrics|
 |**4**|DNA assembly|Canu PacBio (Nanopore **extra analysis**) <br> SPAdes (Nanopore, Illumina **extra analysis**)|2.5h <br> 2h|4 <br> 1|Raw or Trimmed FastQ files (depending on quality metrics)|Assembled genome|
 |**5**|Assembly evaluation|Quast <br> Mummerplot <br> BCFtools <br> BUSCO (**extra analysis**)|15min <br> 5min <br> 90min <br> 30min|1|Assembled genome|Evaluation metrics|
 |**6**|Annotation|Prokka <br> EggNOGmapper (**extra analysis - for annotation refinement**)|5min <br> 13h|1 <br> 2|Corrected assembled genome|Annotated genome|
