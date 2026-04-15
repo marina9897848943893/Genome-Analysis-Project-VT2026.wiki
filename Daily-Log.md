@@ -13,8 +13,9 @@
 |15/04|Fixed it and now works fine for Illumina reads|
 ||No need to do quality control or trimming for PacBio, so I will start on the genome assembly step with Canu (which takes 2-2.5h)|
 ||Fixed some problems in the Canu batch script with the help of the TA|
-||Continued with doing quality control using FastQC on just cleaned Illumina fastq files and then transfered them to my local folder to be able to open them, using the command _"scp marinky@pelle.uppmax.uu.se:/home/marinky/Genome-Analysis-Project-VT2026/results/Genome_Assembly/Illumina-Nanopore/QC-Illumina_Nanopore/* ."|
+||Continued with doing quality control using FastQC on just cleaned Illumina fastq files and then transfered them to my local folder to be able to open them, using the command _"scp marinky@pelle.uppmax.uu.se:/home/marinky/Genome-Analysis-Project-VT2026/results/Genome_Assembly/Illumina-Nanopore/QC-Illumina_Nanopore/* ."_|
 ||Everything looks fine on cleaned FastQC sequences, so I will continue with creating a bash script for Illumina and Nanopore reads, to do genome assembly using the software SPAdes|
 ||In the SPAdes sciprt I have to include both files for Illumina reads with the command _"--pe1-1 1_left.fastq --pe1-2 1_right.fastq"_ and then I have to explicitly include the _"--nanopore"_ option for the Nanopore reads|
 ||Since I still have a bit of time left, and the Canu assembly for PacBio reads has finished, I will continue with the evaluation of that using Quast (which, as stated in the manual takes the contigs.fa file that was created from Canu assembly)|
 ||And now I'll continue with Quast evaluation on the assembly created using Illumina and Nanopore|
+||Until tommorow's lab, I'll continue with analyzing which assembly is the best, in order to continue the rest of the analyses with that one, and to writing the descriptions of each step I have done today|
