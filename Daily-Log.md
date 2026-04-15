@@ -10,4 +10,5 @@
 ||So for now I'll continue on FastQC for Illumina reads|
 ||I came to the conclusion that everytime I create a new .sh file code (using the command _"nano <name>.sh"_), I then have to type the following commands: <br> - git add <name>.sh <br> - git commit -m "corresponding message" <br> - git push <br> - sbatch <name>.sh|
 ||For some reason FastQC fails, because it cannot read the files - I'll have to check it again (although I think that the problem is that it cannot read the soft link and I'll have to just put the original working directory)|
-|15/04|Fixed it and now works fine|
+|15/04|Fixed it and now works fine for Illumina reads|
+||No need to do quality control or trimming for PacBio (So I will start on the genome assembly step with Canu)|
