@@ -9,8 +9,8 @@
 |**2**|Quality control <u>Illumina</u> on clean sequences (**extra analysis**)|FastQC|10min|18sec|15/04|-|**Done**|
 |**3**|DNA assembly <u>Illumina + Nanopore</u> (**extra analysis**)|SPAdes|2-2.5h|13min|15/04|16/04 _compulsory_|**Done**|
 |**4**|Assembly evaluation <u>PacBio</u>|Quast|15min|17sec|15/04|21/04|**Done**|
-|**5**|Assembly evaluation <u>Illumina + Nanopore</u> (**extra analysis**)|Quast|15min||15/04|21/04|To Do|
-|**6**|Check which assembly is best to continue|-|-|-|16/04|-|To Do|
+|**5**|Assembly evaluation <u>Illumina + Nanopore</u> (**extra analysis**)|Quast|15min|2sec|15/04|21/04|**Done**|
+|**6**|Check which assembly is best to continue|-|-|-|16/04|_Doing_|
 |**7**|Assembly evaluation <u>?</u> (**extra analysis**)|BUSCO|30min||16/04|21/04|To Do|
 |**8**|Annotation <u>?</u>|Prokka|5min||17/04|28/04 _compulsory_|To Do|
 |**9**|Annotation <u>?</u> (**extra analysis**)|EggNOGmapper|13h||18/04|28/04 _compulsory_|To Do|
