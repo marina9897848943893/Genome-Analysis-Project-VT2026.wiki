@@ -9,4 +9,4 @@
 ||Decided on using LongQC instead for Nanopore and PacBio long-reads (doesn't exist in UPPMAX, so i'll have to ask the TAs in tommorow's lab if I can download it|
 ||So for now I'll continue on FastQC for Illumina reads|
 ||I came to the conclusion that everytime I create a new .sh file code (using the command _"nano <name>.sh"_), I then have to type the following commands: <br> - git add <name>.sh <br> - git commit -m "corresponding message" <br> - git push <br> - sbatch <name>.sh|
-||For some reason FastQC fails, because it cannot read the files - I'll have to check it again (Although I think that the problem is that it cannot read the soft link and I'll have to just put the original working directory|
+||For some reason FastQC fails, because it cannot read the files - I'll have to check it again (although I think that the problem is that it cannot read the soft link and I'll have to just put the original working directory)|
