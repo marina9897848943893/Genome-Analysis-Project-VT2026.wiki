@@ -12,12 +12,12 @@
 |**5**|Assembly evaluation <u>Illumina + Nanopore</u> (**extra analysis**)|Quast|15min||15/04|21/04|To Do|
 |**6**|Check which assembly is best to continue|-|-|-|16/04|-|To Do|
 |**7**|Assembly evaluation <u>?</u> (**extra analysis**)|BUSCO|30min||16/04|21/04|To Do|
-|**8**|Annotation|Prokka|5min||17/04|28/04 _compulsory_|To Do|
-|**9**|Annotation (**extra analysis**)|EggNOGmapper|13h||18/04|28/04 _compulsory_|To Do|
-|**10**|Plasmid identification (**extra analysis**)|PlasmidFinder|1h||19/04|-|To Do|
-|**11**|Antibiotic resistance analysis (**extra analysis**)|ResFinder|30min||19/04|-|To Do|
-|**12**|Genome comparison - Homology search|BLAST|1min||19/04|05/05|To Do|
-|**13**|Visualization|IGV / ACT|few min||19/04|-|To Do|
+|**8**|Annotation <u>?</u>|Prokka|5min||17/04|28/04 _compulsory_|To Do|
+|**9**|Annotation <u>?</u> (**extra analysis**)|EggNOGmapper|13h||18/04|28/04 _compulsory_|To Do|
+|**10**|Plasmid identification <u>?</u> (**extra analysis**)|PlasmidFinder|1h||19/04|-|To Do|
+|**11**|Antibiotic resistance analysis <u>?</u> (**extra analysis**)|ResFinder|30min||19/04|-|To Do|
+|**12**|Genome comparison - Homology search <u>?</u>|BLAST|1min||19/04|05/05|To Do|
+|**13**|Visualization <u>?</u>|IGV / ACT|few min||19/04|-|To Do|
 
 
 ## RNA-seq Analysis
