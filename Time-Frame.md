@@ -1,7 +1,7 @@
 # Schedule of the analyses including checkpoints
+* **21/05 Project Deadline!**
+* **26/05 Project Presentation!**
 
-### **21/05 Project Deadline!**
-### **26/05 Project Presentation!**
 ## Genome Assembly and Analysis
 |A/A|Step name|Software|Estimated time|Actual time|Personal Deadline|Official Deadline|Status|
 |:-:|---------|--------|:------------:|:---------:|:---------------:|:---------------:|:----:|
