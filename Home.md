@@ -53,8 +53,6 @@ The researchers proposed that nucleotide biosynthesis and carbohydrate metabolis
 
 # Analyses
 ## Genome Assembly & Analysis
-* [Quality Control](Quality-Control)
-* [Reads Preprocessing](Reads-Preprocessing)
 * [DNA Assembly](DNA-Assembly)
 * [Assembly Evaluation](Assembly-Evaluation)
 * [Annotation](Annotation)
