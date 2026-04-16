@@ -19,3 +19,4 @@
 ||Since I still have a bit of time left, and the Canu assembly for PacBio reads has finished, I will continue with the evaluation of that using Quast (which, as stated in the manual takes the contigs.fa file that was created from Canu assembly)|
 ||And now I'll continue with Quast evaluation on the assembly created using Illumina and Nanopore|
 ||Until tommorow's lab, I'll continue with analyzing which assembly is the best, in order to continue the rest of the analyses with that one, and with writing the descriptions of each step I have done today|
+|16/04|Used the command _"scp ..."_ to transfer to my local files|
