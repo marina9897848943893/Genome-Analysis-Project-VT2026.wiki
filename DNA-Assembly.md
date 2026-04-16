@@ -106,3 +106,4 @@ $ grep '>' contigs.fasta
 ```
 
 ### Discussion
+This resulted in 45 contigs.
