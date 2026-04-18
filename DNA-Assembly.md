@@ -1,4 +1,6 @@
 # Quality Control
+Quality control was performed only on Illumina reads just as a precaution, using the following commads:
+
 ```bash
 # FastQC on Illumina reads 
 fastqc /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/* \
@@ -6,7 +8,7 @@ fastqc /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina
 ```
 
 ### Discussion
-Before doing the genome assembly, the custom is to also do quality control on all the three types of sequencing reads. However, the Illumina sequences provided for this project are clean, but I also did quality control on them just in case. On the other hand, the long reads require other softwares that were not installed in UPPMAX and had to be run locally, like LongQC, but the sequences provided were also clean, as SPAdes software does expect. Still some assemblies, like Canu, have implemented software that does any necessary preprocessing.
+Before doing the genome assembly, the usual process is to also do quality control on all the three types of sequencing reads. While, the Illumina sequences provided for this project are clean, I did quality control on them just in case, using the software FastQC. <br> On the other hand, the long reads require other softwares that were not installed in UPPMAX, one example is LongQC, and had to be run locally. This was not a problem in this case, since some assemblies, like Canu that takes the PacBio sequences, have implemented software that does any necessary preprocessing and the Nanopore sequences provided were also clean, as SPAdes software does expect. 
 
 # Genome assembly using PacBio reads
 This step was performed using Canu software and the following commands:
@@ -41,7 +43,7 @@ $ grep '>' E.faeciumE745.contigs.fasta
 ```
 
 ### Discussion
-This approach resulted in 10 contigs, out of which 4 are flagged by the software as circular _("suggestCircular=yes")_. As opposed to the paper which after discarding the ones with low coverage, it resulted in  5 circular plasmid sequences and 5 non-overlapping contigs. 
+This approach resulted in 10 contigs, out of which 4 are flagged by the software as circular _("suggestCircular=yes")_. As opposed to the paper which after discarding the ones with low coverage, it resulted in 5 circular plasmid sequences and 5 non-overlapping contigs. This difference is not necessarily a problem because the first contig, which is also the longer one (2,775,136 bp), likely corresponds to the complete chromosome of _E.faecium_, aligning with the genome size stated in the original study _(see References page under NCBI website)_, although some deviations may appear. The rest of the identified contigs are likely plasmids, as also stated in the original paper. <br> A follow up plasmid analysis later on, will provide insights into these detected contigs and categorize them further.
 
 # Genome assembly using Illumina and Nanopore reads (**extra analysis**)
 This step was performed using SPAdes software, with the following commands:
@@ -106,4 +108,4 @@ $ grep '>' contigs.fasta
 ```
 
 ### Discussion
-This resulted in 45 contigs.
+This resulted in 45 contigs, some of which are very short and have low coverage (_i.e._ NODE 42, 43 etc.). This foreshadows that this assembly is likely of poor quality. Further evaluation will determine which of the two assemblies is better suited for subsequent analyses.
