@@ -22,4 +22,4 @@ python /sw/arch/eb/software/QUAST/5.3.0-gfbf-2024a/bin/quast.py /home/marinky/Ge
 ### Discussion
 This assembly ..
 
-# Overall discussion
+# Overall conclusions 
