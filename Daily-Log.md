@@ -18,5 +18,6 @@
 ||In the SPAdes sciprt I have to include both files for Illumina reads with the command _"--pe1-1 1_left.fastq --pe1-2 1_right.fastq"_ and then I have to explicitly include the _"--nanopore"_ option for the Nanopore reads _(for software manual see the References section)_|
 ||Since I still have a bit of time left, and the Canu assembly for PacBio reads has finished, I will continue with the evaluation of that using Quast (which, as stated in the manual takes the contigs.fa file that was created from Canu assembly)|
 ||And now I'll continue with Quast evaluation on the assembly created using Illumina and Nanopore|
-||Until tommorow's lab, I'll continue with analyzing which assembly is the best, in order to continue the rest of the analyses with that one, and with writing the descriptions of each step I have done today|
-|16/04|Used the command _"scp ..."_ to transfer to my local files|
+||Until tommorow's lab I'll continue with analyzing which assembly is the best, in order to do the rest of the analyses with that one, and with writing the descriptions of each step I have done today|
+|16/04|Had the meeting with the TA about the genome assembly today and fixed some problems I had about the local GitHub not connecting properly to the remote one|
+||Uploaded some important results in the corresponding GitHub folder and continued with writing the descriptions of each step I had already done|
