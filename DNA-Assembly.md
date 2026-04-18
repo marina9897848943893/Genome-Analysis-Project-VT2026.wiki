@@ -1,4 +1,4 @@
-# Quality Control
+# Quality control
 Quality control was performed only on Illumina reads just as a precaution, using the following commads:
 
 ```bash
