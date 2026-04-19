@@ -6,3 +6,6 @@
 * SPAdes GitHub page: https://github.com/ablab/spades
 * SPAdes manual: https://ablab.github.io/spades/input.html
 * QUAST manual: https://quast.sourceforge.net/docs/manual.html
+* Manchanda, N., Portwood, J.L., Woodhouse, M.R. et al. GenomeQC: a quality assessment tool for genome assemblies and gene structure annotations. BMC Genomics 21, 193 (2020). https://doi.org/10.1186/s12864-020-6568-2
+* Genome assembly QC tutorial: https://genomes.readthedocs.io/en/latest/genome_assembly_qc.html
+* Gurevich, A., Saveliev, V., Vyahhi, N., & Tesler, G. (2013). QUAST: quality assessment tool for genome assemblies. Bioinformatics (Oxford, England), 29(8), 1072–1075. https://doi.org/10.1093/bioinformatics/btt086
