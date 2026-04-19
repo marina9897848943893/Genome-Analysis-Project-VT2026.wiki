@@ -1,4 +1,4 @@
-# Evaluation of PacBio assembly
+# Quality metrics of PacBio assembly
 This step was performed using Quast software and the following commands:
 
 ```bash 
@@ -10,7 +10,7 @@ python /sw/arch/eb/software/QUAST/5.3.0-gfbf-2024a/bin/quast.py /home/marinky/Ge
 ### Discussion
 Based on the report provided by the Quast software _(see results folder)_, this assembly seems to be remarkably cohesive, as it consists of only 10 total contigs, all of which have more than 1,000 bp length, indicating a highly contiguous assembly. <br> The total genome size of approximately 3.16 Mbp is consistent with the original study, suggesting completeness of this assembly. Moreover, as has also been said before, the largest contig covers the majority of the genome. <br> As for the most important assembly metrics, the extremely high N50 value, which is equal to the largest contig, indicates that the genome assembly is near-complete with minimal fragmentation. Moreover, the L50 metric that is equal to 1, suggests that a single contig contains at least half of the genome. <br> In addition to standard metrics, this assembly exhibits a steep cumulative length curve and a stable Nx profile, demonstrating what is already known, that most of the genome is covered within one contig (the largest one). The GC content distribution appears to be unimodal and with no abnormal peaks, suggesting good quality and no contamination. <br> Overall, the PacBio assembly illustrates excellent continuity, high completeness and great coverage. _(For references see the References page and the course's lecture slides)_
 
-# Evaluation of Illumina-Nanopore assembly
+# Quality metrics of Illumina-Nanopore assembly
 This step was performed using Quast software and the following commands:
 
 ```bash 
@@ -25,3 +25,5 @@ Based on the report provided by the Quast software _(see results folder)_, this 
 
 # Overall conclusions 
 In summary, the comparison between the Illumina–Nanopore assembly and the PacBio one reveals clear differences in assembly quality. While both assemblies produce genome sizes within the expected range and show no signs of contamination based on GC content distribution, their levels of contiguity and completeness differ substantially. <br> The Illumina–Nanopore assembly is more fragmented, as indicated by its higher number of contigs, lower N50 value, and uneven coverage, which may affect the reliability of further downstream analyses. <br> In contrast, the PacBio assembly demonstrates superior performance across all important assembly metrics, including contiguity and completeness, indicating a near-complete genome assembly. <br> All in all, the PacBio assembly is the most reliable and highest-quality assembly. Therefore, all subsequent analyses will be performed exclusively using PacBio sequence reads.
+
+# Genome completeness of PacBio assembly
