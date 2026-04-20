@@ -21,3 +21,5 @@
 ||Until tommorow's lab I'll continue with analyzing which assembly is the best, in order to do the rest of the analyses with that one, and with writing the descriptions of each step I have done today|
 |16/04|Had the meeting with the TA about the genome assembly today and fixed some problems I had about the local GitHub not connecting properly to the remote one|
 ||Uploaded some important results in the corresponding GitHub folder and continued with writing the descriptions of each step I had already done|
+|19/04|After concluding that the best assembly is the one with the PacBio reads, I did BUSCO extra analysis on that assembly|
+|20/04|I will do now the structural and functional annotation of PacBio reads using Prokka|
