@@ -15,7 +15,7 @@
 |**8**|Annotation <u>PacBio</u>|Prokka|5min|5min|20/04|28/04 _compulsory_|**Done**|
 |**9**|Visualization of annotation|ACT|few min||20/04|-|**Done** _Interpretation_|
 |**10**|Annotation <u>PacBio</u> (**extra analysis**)|EggNOGmapper|13h|N/A|20/04|28/04 _compulsory_|_(Omitted)_|
-|**11**|Plasmid identification <u>PacBio</u> (**extra analysis**)|PlasmidFinder|1h||20/04|-|To Do|
+|**11**|Plasmid identification <u>PacBio</u> (**extra analysis**)|BLAST|1h||20/04|-|To Do|
 |**12**|Antibiotic resistance analysis <u>PacBio</u> (**extra analysis**)|ResFinder|30min||20/04|-|To Do|
 |**13**|Genome - synteny comparison <u>PacBio</u> _E.faecium_ and _E.faecalis_ |BLAST|1min||20/04|05/05|To Do|
 |**14**|Visualization of synteny comparison|ACT|few min||20/04|-|To Do|
