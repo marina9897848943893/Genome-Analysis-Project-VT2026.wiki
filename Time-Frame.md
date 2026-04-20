@@ -13,7 +13,7 @@
 |**6**|Check which assembly is best to continue|-|-|-|16/04|-|**Done**|
 |**7**|Assembly evaluation <u>PacBio</u> (**extra analysis**)|BUSCO|30min|28sec|19/04|21/04|**Done**|
 |**8**|Annotation <u>PacBio</u>|Prokka|5min|5min|20/04|28/04 _compulsory_|_Doing_|
-|**9**|Annotation <u>PacBio</u> (**extra analysis**)|EggNOGmapper|13h||20/04|28/04 _compulsory_|To Do|
+|**9**|Annotation <u>PacBio</u> (**extra analysis**)|EggNOGmapper|13h||20/04|28/04 _compulsory_|_(Omitted)_|
 |**10**|Plasmid identification <u>PacBio</u> (**extra analysis**)|PlasmidFinder|1h||20/04|-|To Do|
 |**11**|Antibiotic resistance analysis <u>PacBio</u> (**extra analysis**)|ResFinder|30min||20/04|-|To Do|
 |**12**|Genome - synteny comparison <u>PacBio</u> _E.faecium_ and _E.faecalis_ |BLAST|1min||20/04|05/05|To Do|
