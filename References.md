@@ -10,3 +10,4 @@
 * Genome assembly QC tutorial: https://genomes.readthedocs.io/en/latest/genome_assembly_qc.html
 * Gurevich, A., Saveliev, V., Vyahhi, N., & Tesler, G. (2013). QUAST: quality assessment tool for genome assemblies. Bioinformatics (Oxford, England), 29(8), 1072–1075. https://doi.org/10.1093/bioinformatics/btt086
 * BUSCO manual: https://busco.ezlab.org/busco_userguide.html#running-busco
+* Prokka manual: https://github.com/tseemann/prokka#invoking-prokka
