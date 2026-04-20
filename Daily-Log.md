@@ -34,3 +34,4 @@
 ||Later on, I have to interpret the ACT visualization of Prokka annotation .gbk file|
 ||I continued with uploading the fasta contigs file of _E.faecium_ to PlasmidFinder but it resulted in some no-hits, so I re-did it with lower threshold for similarity and for coverage|
 ||Since I have also used another web-based tool, called Proksee, and it also resulted in no-hits, I'll continue with a different approach, using NCBI Genbank database like they also used in the original paper|
+||There was an error about not connecting to BLAST because I used _"db -remote"_ so I changed it to _"db /sw/data/blast_databases/nt"_|
