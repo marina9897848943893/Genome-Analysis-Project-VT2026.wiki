@@ -23,3 +23,5 @@
 ||Uploaded some important results in the corresponding GitHub folder and continued with writing the descriptions of each step I had already done|
 |19/04|After concluding that the best assembly is the one with the PacBio reads, I did BUSCO extra analysis on that assembly|
 |20/04|I will do now the structural and functional annotation of PacBio reads using Prokka|
+||Prokka gave as a result 12 files but I think that the most important one is the .txt one (which I uploaded in results folder)|
+||There is also a big .err file that I have to ask the TAs about it|
