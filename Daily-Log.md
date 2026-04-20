@@ -32,4 +32,5 @@
 ||I have also tried using the online version of EggNOGmapper but for some reason there is a 504 Gateway error|
 ||I decided to skip EggNOGmapper annotation all together, since I plan on doing more extra analyses than the ones it was asked for|
 ||Later on, I have to interpret the ACT visualization of Prokka annotation .gbk file|
-||I continued with uploading the fasta contigs file of _E.faecium_ to PlasmidFinder but it resulted in some no-hits, so I re-did it with lower threshold for similarity and coverage|
+||I continued with uploading the fasta contigs file of _E.faecium_ to PlasmidFinder but it resulted in some no-hits, so I re-did it with lower threshold for similarity and for coverage|
+||Since I have also used another web-based tool, called Proksee, and it also resulted in no-hits, I'll continue with a different approach, using NCBI Genbank database like they also used in the original paper|
