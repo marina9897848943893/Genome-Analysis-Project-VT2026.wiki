@@ -15,7 +15,7 @@ For reference:
 |**4**|DNA assembly|Canu PacBio (Nanopore **extra analysis**) <br> SPAdes (Nanopore, Illumina **extra analysis**)|2.5h <br> 2h|4 <br> 1|Raw or Trimmed FastQ files (depending on quality metrics)|Assembled genome|
 |**5**|Assembly evaluation|Quast <br> Mummerplot <br> BCFtools <br> BUSCO (**extra analysis**)|15min <br> 5min <br> 90min <br> 30min|1|Assembled genome|Evaluation metrics|
 |**6**|Annotation|Prokka <br> EggNOGmapper (**extra analysis - for annotation refinement**)|5min <br> 13h|1 <br> 2|Corrected assembled genome|Annotated genome|
-|**7**|Plasmid identification (**extra analysis**)|PlasmidFinder <br> MOB-suite <br> (not incl. in UPPMAX)|1h|-|Corrected assembled genome|Plasmids|
+|**7**|Plasmid identification (**extra analysis**)|BLAST <br> PlasmidFinder <br> MOB-suite <br> (not incl. in UPPMAX)|1h|-|Corrected assembled genome|Plasmids|
 |**8**|Antibiotic resistance analysis (**extra analysis**)|ResFinder <br> CARD <br> (not incl. in UPPMAX)|30min|-|Corrected assembled genome|Resistance genes|
 |**9**|Genome - synteny comparison|BLAST|1min|2|Genomes (for comparison)|Similarities|
 |**10**|Visualization|IGV <br> Artemis <br> (not incl. in UPPMAX)|10min|-|BLAST|Visualization|
