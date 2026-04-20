@@ -30,4 +30,5 @@
 ||Based on the EggNOGmapper manual _(see References page)_ I used the code to run search and annotation for assembled contigs, using MMseqs2 "blastx" hits for gene prediction|
 ||This did not work so I used Diamond and also the option _"--genepred prodigal"_, but then I get the same error as before that the specific dmnd is not present|
 ||I have also tried using the online version of EggNOGmapper but for some reason there is a 504 Gateway error|
-||I decided to skip EggNOGmapper annotation all together, since I plan on doing more extra analyses than the number it was asked for|
+||I decided to skip EggNOGmapper annotation all together, since I plan on doing more extra analyses than the ones it was asked for|
+||Later on, I have to interpret the ACT visualization of Prokka annotation .gbk file|
