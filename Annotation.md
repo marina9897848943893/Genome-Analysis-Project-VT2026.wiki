@@ -1,0 +1,1 @@
+Default for prokka is bacterial annotation
