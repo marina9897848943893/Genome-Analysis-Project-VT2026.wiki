@@ -26,3 +26,4 @@
 ||Prokka gave as a result 12 files but I think that the most important one is the .txt one (which I uploaded in results folder)|
 ||There is also a big .err file that I have to ask the TAs about it|
 ||Since I also want to do EggNOGmapper annotation along with the Prokka one, I changed the names of the resulted Prokka files using the command _"for f in Annotation_PacBio*; do mv "$f" "Prokka__ _$f"; done"_, just to be more clear which is which on the results folder in GitHub|
+||I start by running the script for EggNOGmapper and while that is running I'll do the visualization for Prokka annotation, the plasmid identification and the antibiotic resistance, that do not require running in UPPMAX and can be done online|
