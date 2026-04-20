@@ -15,3 +15,7 @@
 * GitHub page to download Artemis Visualization tool (ACT): https://github.com/sanger-pathogens/Artemis/releases
 * Kim Rutherford, Julian Parkhill, James Crook, Terry Horsnell, Peter Rice, Marie-Adèle Rajandream, Bart Barrell, Artemis: sequence visualization and annotation , Bioinformatics, Volume 16, Issue 10, October 2000, Pages 944–945, https://doi.org/10.1093/bioinformatics/16.10.944
 * Carver, T. J., Rutherford, K. M., Berriman, M., Rajandream, M. A., Barrell, B. G., & Parkhill, J. (2005). ACT: the Artemis Comparison Tool. Bioinformatics (Oxford, England), 21(16), 3422–3423. https://doi.org/10.1093/bioinformatics/bti553
+* Grant, J. R., Enns, E., Marinier, E., Mandal, A., Herman, E. K., Chen, C. Y., Graham, M., Van Domselaar, G., & Stothard, P. (2023). Proksee: in-depth characterization and visualization of bacterial genomes. Nucleic acids research, 51(W1), W484–W492. https://doi.org/10.1093/nar/gkad326
+* PlasmidFinder: https://cge.food.dtu.dk/services/PlasmidFinder/
+* Carattoli A, Zankari E, Garcia-Fernandez A, Voldby Larsen M, Lund O, Villa L, Aarestrup FM, Hasman H (2014) PlasmidFinder and pMLST: in silico detection and typing of plasmids. Antimicrob. Agents Chemother 58(7) 3895-903.
+* Camacho C, Coulouris G, Avagyan V, Ma N, Papadopoulos J, Bealer K, Madden TL. (2009). BLAST+: architecture and applications. BMC Bioinformatics 10(1):421.
