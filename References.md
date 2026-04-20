@@ -13,3 +13,5 @@
 * Prokka manual: https://github.com/tseemann/prokka#invoking-prokka
 * EggNOGmapper manual: https://github.com/eggnogdb/eggnog-mapper/wiki/
 * GitHub page to download Artemis Visualization tool (ACT): https://github.com/sanger-pathogens/Artemis/releases
+* Kim Rutherford, Julian Parkhill, James Crook, Terry Horsnell, Peter Rice, Marie-Adèle Rajandream, Bart Barrell, Artemis: sequence visualization and annotation , Bioinformatics, Volume 16, Issue 10, October 2000, Pages 944–945, https://doi.org/10.1093/bioinformatics/16.10.944
+* Carver, T. J., Rutherford, K. M., Berriman, M., Rajandream, M. A., Barrell, B. G., & Parkhill, J. (2005). ACT: the Artemis Comparison Tool. Bioinformatics (Oxford, England), 21(16), 3422–3423. https://doi.org/10.1093/bioinformatics/bti553
