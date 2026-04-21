@@ -17,7 +17,7 @@ For reference:
 |**6**|Annotation|Prokka <br> EggNOGmapper (**extra analysis - for annotation refinement**)|5min <br> 13h|1 <br> 2|Corrected assembled genome|Annotated genome|
 |**7**|Plasmid identification (**extra analysis**)|BLAST <br> PlasmidFinder <br> MOB-suite <br> (not incl. in UPPMAX)|1h|-|Corrected assembled genome|Plasmids|
 |**8**|Antibiotic resistance analysis (**extra analysis**)|ResFinder <br> CARD <br> (not incl. in UPPMAX)|30min|-|Corrected assembled genome|Resistance genes|
-|**9**|Genome - synteny comparison|BLAST|1min|2|Genomes (for comparison)|Similarities|
+|**9**|Genome - synteny comparison|BLAST <br> MUMmerplot|1min <br> 5min|2 <br> 1|Genomes (for comparison)|Similarities|
 |**10**|Visualization|IGV <br> Artemis <br> (not incl. in UPPMAX)|10min|-|BLAST|Visualization|
 
 ## RNA-seq Analysis
