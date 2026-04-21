@@ -36,3 +36,6 @@
 ||Since I have also used another web-based tool, called Proksee, and it also resulted in no-hits, I'll continue with a different approach, using NCBI Genbank database like they also used in the original paper|
 ||There was an error about not connecting to BLAST because I used _"db -remote"_ so I changed _"db nt"_ to _"db /sw/data/blast_databases/nt"_ and also removed _"db -remote"_ |
 ||While that is running, I will do the antibiotic resistance analysis in ResFinder online|
+||With the help of the TA we managed to get EggNOGmapper working so I will also do that|
+||Now I will continue with writing the wiki and the interpretations for all of the analysis I did yesterday|
+||I will also plan on doing Mummerplot and BLAST-ACT for synteny|
