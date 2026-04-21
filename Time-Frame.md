@@ -14,11 +14,11 @@
 |**7**|Assembly evaluation <u>PacBio</u> (**extra analysis**)|BUSCO|30min|28sec|19/04|21/04|**Done**|
 |**8**|Annotation <u>PacBio</u>|Prokka|5min|5min|20/04|28/04 _compulsory_|**Done**|
 |**9**|Visualization of annotation|ACT|few min|2sec|20/04|-|**Done** _Interpretation_|
-|**10**|Annotation <u>PacBio</u> (**extra analysis**)|EggNOGmapper|13h|N/A|20/04|28/04 _compulsory_|_(Omitted)_|
-|**11**|Plasmid identification <u>PacBio</u> (**extra analysis**)|BLAST|1h|4h45min|20/04|-|_Doing_|
-|**12**|Antibiotic resistance analysis <u>PacBio</u> (**extra analysis**)|ResFinder|30min|5min|20/04|-|_Doing_|
-|**13**|Genome - synteny comparison <u>PacBio</u> _E.faecium_ and _E.faecalis_ |BLAST|1min||20/04|05/05|_Doing_|
-|**14**|Visualization of synteny comparison|ACT|few min||20/04|-|To Do|
+|**10**|Annotation <u>PacBio</u> (**extra analysis**)|EggNOGmapper|13h|N/A|21/04|28/04 _compulsory_|_Doing_ _Interpretation_|
+|**11**|Plasmid identification <u>PacBio</u> (**extra analysis**)|BLAST|1h|4h45min|21/04|-|_Doing_|
+|**12**|Antibiotic resistance analysis <u>PacBio</u> (**extra analysis**)|ResFinder|30min|5min|20/04|-|**Done** _Interpretation_|
+|**13**|Genome - synteny comparison <u>PacBio</u> _E.faecium_ and _E.faecalis_ |BLAST|1min||21/04|05/05|To Do|
+|**14**|Visualization of synteny comparison|ACT|few min||21/04|-|To Do|
 
 
 ## RNA-seq Analysis
