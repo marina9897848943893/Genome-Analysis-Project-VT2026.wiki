@@ -38,6 +38,6 @@
 ||While that is running, I will do the antibiotic resistance analysis in ResFinder online|
 |21/04|With the help of the TA we managed to get EggNOGmapper working so I will also do that|
 ||Now I will continue with writing the wiki and the interpretations for all of the analysis I did yesterday|
-||I will also plan on doing MuMmerplot or BLAST-ACT for synteny comparison between _E. faecium_ and _E. faecalis_|
+||I will also plan on doing MUMmerplot or BLAST-ACT for synteny comparison between _E. faecium_ and _E. faecalis_|
 ||I downloaded the _E. faecalis_ reference genome from this website: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/393/015/GCF_000393015.1_Ente_faec_T5_V1/|
-|24/04|I tried to get Artemis (ACT) open the BLAST synteny results but no format seems to be working (I tried txt, xml, tsv, gff), so I will just do MuMmerplot|
+|24/04|I tried to get Artemis (ACT) open the BLAST synteny results but no format seems to be working (I tried txt, xml, tsv, gff), so I will just do MUMmerplot|
