@@ -23,4 +23,4 @@
 * ResFinder: https://genepi.food.dtu.dk/resfinder
 * BLAST manual: https://www.ncbi.nlm.nih.gov/books/NBK279690/
 * _E. faecalis_ reference genome from NCBI: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/393/015/GCF_000393015.1_Ente_faec_T5_V1/
-* MuMmerplot manual: https://mummer.sourceforge.net/manual/#mummerplot
+* MUMmerplot manual: https://mummer.sourceforge.net/manual/#mummerplot
