@@ -22,3 +22,4 @@
 * Florensa, A. F., Kaas, R. S., Clausen, P. T. L. C., Aytan-Aktug, D., & Aarestrup, F. M. (2022). ResFinder - an open online resource for identification of antimicrobial resistance genes in next-generation sequencing data and prediction of phenotypes from genotypes. Microbial genomics, 8(1), 000748. https://doi.org/10.1099/mgen.0.000748
 * ResFinder: https://genepi.food.dtu.dk/resfinder
 * BLAST manual: https://www.ncbi.nlm.nih.gov/books/NBK279690/
+* _E. faecalis_ reference genome from NCBI: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/393/015/GCF_000393015.1_Ente_faec_T5_V1/
