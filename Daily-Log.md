@@ -41,3 +41,4 @@
 ||I will also plan on doing MUMmerplot or BLAST-ACT for synteny comparison between _E. faecium_ and _E. faecalis_|
 ||I downloaded the _E. faecalis_ reference genome from this website: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/393/015/GCF_000393015.1_Ente_faec_T5_V1/|
 |24/04|I tried to get Artemis (ACT) open the BLAST synteny results but no format seems to be working (I tried txt, xml, tsv, gff), so I will just do MUMmerplot|
+|25/04|MuMmerplot worked fine so now, until the mandatory session on 28/04, I'll continue with writing the descriptions and discussions for each of the analyses I've done this past week|
