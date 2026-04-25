@@ -18,7 +18,7 @@ For reference:
 |**7**|Plasmid identification (**extra analysis**)|BLAST <br> PlasmidFinder <br> MOB-suite <br> (not incl. in UPPMAX)|1h|-|Corrected assembled genome|Plasmids|
 |**8**|Antibiotic resistance analysis (**extra analysis**)|ResFinder <br> CARD <br> (not incl. in UPPMAX)|30min|-|Corrected assembled genome|Resistance genes|
 |**9**|Genome - synteny comparison|BLAST <br> MUMmerplot|1min <br> 5min|2 <br> 1|Genomes (for comparison)|Similarities|
-|**10**|Visualization|IGV <br> Artemis <br> (not incl. in UPPMAX)|10min|-|BLAST|Visualization|
+|**10**|Visualization|IGV <br> Artemis <br> (not incl. in UPPMAX)|10min|-|Synteny|Visualization|
 
 ## RNA-seq Analysis
 |A/A|Step name|Software|Estimated time|Cores needed|Input file|Output file|
