@@ -11,6 +11,7 @@
 * Gurevich, A., Saveliev, V., Vyahhi, N., & Tesler, G. (2013). QUAST: quality assessment tool for genome assemblies. Bioinformatics (Oxford, England), 29(8), 1072–1075. https://doi.org/10.1093/bioinformatics/btt086
 * BUSCO manual: https://busco.ezlab.org/busco_userguide.html#running-busco
 * Prokka manual: https://github.com/tseemann/prokka#invoking-prokka
+* Donkor, E. S. (2013). Sequencing of Bacterial Genomes: Principles and Insights into Pathogenesis and Development of Antibiotics. Genes, 4(4), 556-572. https://doi.org/10.3390/genes4040556
 * EggNOGmapper manual: https://github.com/eggnogdb/eggnog-mapper/wiki/
 * GitHub page to download Artemis Visualization tool (ACT): https://github.com/sanger-pathogens/Artemis/releases
 * Kim Rutherford, Julian Parkhill, James Crook, Terry Horsnell, Peter Rice, Marie-Adèle Rajandream, Bart Barrell, Artemis: sequence visualization and annotation , Bioinformatics, Volume 16, Issue 10, October 2000, Pages 944–945, https://doi.org/10.1093/bioinformatics/16.10.944
