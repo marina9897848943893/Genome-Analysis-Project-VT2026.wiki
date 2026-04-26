@@ -1,4 +1,4 @@
-# Genome annotation of PacBio assembly
+# Structural and functional genome annotation of PacBio assembly
 This step was performed using Prokka software (default is the bacterial annotation) and the following commads:
 ```bash
 # Prokka annotation on PacBio reads
@@ -14,3 +14,21 @@ prokka /home/marinky/Genome-Analysis-Project-VT2026/results/Genome_Assembly/PacB
 As it can be seen from the results _(see results folder)_, the genome annotation of the _E. faecium_ assembled genome identified 3,122 protein coding-sequences, which is consistent with expectation for bacterial genomes of this size _(see References page)_. In addition, 85 tRNA genes and a single tmRNA gene were detected. <br> Overall these findings suggest that the assembled genome is also biologically meaningful. <br> In order to visualize the annotation, I used the Artemis Comparison tool (ACT), which is used for the visualisation of comparisons between complete genome sequences and associated annotation. Furthermore, Artemis is especially useful in analysing the compact genomes of bacteria, and will cope with sequences of any size from small genes to whole genomes _(see References page)_. <br> <br> The annotation as can be seen in ACT is shown below:
 <img width="1262" height="642" alt="artemis_annotation" src="https://github.com/user-attachments/assets/2f8e940d-110e-46f1-bbfd-adc1921d6555" />
 _Figure: Artemis visualization of the annotation as obtained by Prokka software_
+
+# Orthology-based functional genome annotation of PacBio assembly
+This step was performed using the EggNOGmapper software and the following commads:
+```bash
+# EggNOGmapper annotation on PacBio reads
+emapper.py \
+	--data_dir /home/marinky/Genome-Analysis-Project-VT2026/code/resources/eggnog-mapper/rackham \
+	--itype genome \
+	--genepred prodigal \
+	-i /home/marinky/Genome-Analysis-Project-VT2026/results/Genome_Assembly/PacBio/Canu-assembly-PacBio/E.faeciumE745.contigs.fasta \
+	--output_dir /home/marinky/Genome-Analysis-Project-VT2026/results/Genome_Assembly/PacBio/EggNOGmapper-annotation-PacBio \
+	-o EggNOGmapper_PacBio \
+	--cpu 2
+```
+
+### Discussion
+The resulting .annotations file is shown below:
+?????????????????????????
