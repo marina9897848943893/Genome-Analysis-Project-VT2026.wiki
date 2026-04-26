@@ -27,3 +27,15 @@ Based on the report provided by the Quast software _(see results folder)_, this 
 In summary, the comparison between the Illumina–Nanopore assembly and the PacBio one reveals clear differences in assembly quality. While both assemblies produce genome sizes within the expected range and show no signs of contamination based on GC content distribution, their levels of contiguity and completeness differ substantially. <br> The Illumina–Nanopore assembly is more fragmented, as indicated by its higher number of contigs, lower N50 value, and uneven coverage, which may affect the reliability of further downstream analyses. <br> In contrast, the PacBio assembly demonstrates superior performance across all important assembly metrics, including contiguity and completeness, indicating a near-complete genome assembly. <br> All in all, the PacBio assembly is the most reliable and highest-quality assembly. Therefore, all subsequent analyses will be performed exclusively using PacBio sequence reads.
 
 # Genome completeness of PacBio assembly
+This step was performed only on PacBio reads, as that assembly had the highest quality, using BUSCO software and the following commands:
+```bash
+# BUSCO evaluation on PacBio reads
+busco -i /home/marinky/Genome-Analysis-Project-VT2026/results/Genome_Assembly/PacBio/Canu-assembly-PacBio/E.faeciumE745.contigs.fasta \
+	-m genome \
+	-l bacteria_odb10 \
+	-o BUSCO_PacBio \
+	--out_path /home/marinky/Genome-Analysis-Project-VT2026/results/Genome_Assembly/PacBio/BUSCO-evaluation-PacBio
+```
+
+### Discussion
+The results provided by BUSCO, _(see results folder)_ indicate that this assembly has a high level of completeness, with 98.4% of conserved single-copy orthologs identified as complete. The vast majority of the identified orthologs were present as single-copy genes (96.8%), while only a small fraction (1.6%) were duplicated. Additionally, only 1.6% of the genes were fragmented and no genes were missing. <br> BUSCO software also reports for the percentage of gaps, here 0% and the N50 assembly metric, thus confirming the Quast outcomes, that this is a higly contiguous assembly.
