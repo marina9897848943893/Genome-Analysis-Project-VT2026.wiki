@@ -26,7 +26,7 @@ Based on the report provided by the Quast software _(see results folder)_, this 
 # Overall conclusions 
 In summary, the comparison between the Illumina–Nanopore assembly and the PacBio one reveals clear differences in assembly quality. While both assemblies produce genome sizes within the expected range and show no signs of contamination based on GC content distribution, their levels of contiguity and completeness differ substantially. <br> The Illumina–Nanopore assembly is more fragmented, as indicated by its higher number of contigs, lower N50 value, and uneven coverage, which may affect the reliability of further downstream analyses. <br> In contrast, the PacBio assembly demonstrates superior performance across all important assembly metrics, including contiguity and completeness, indicating a near-complete genome assembly. <br> All in all, the PacBio assembly is the most reliable and highest-quality assembly. Therefore, all subsequent analyses will be performed exclusively using PacBio sequence reads.
 
-# Genome completeness of PacBio assembly
+# Genome completeness of PacBio assembly - Extra analysis
 This step was performed only on PacBio reads, as that assembly had the highest quality, using BUSCO software and the following commands:
 ```bash
 # BUSCO evaluation on PacBio reads
