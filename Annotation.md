@@ -32,3 +32,61 @@ emapper.py \
 ### Discussion
 The resulting .annotations file is shown below:
 ?????????????????????????
+
+ grep -v "^#" EggNOGmapper_PacBio.emapper.annotations | cut -f7 | sort | uniq -c
+    336 -
+     70 C
+      1 CG
+      4 CH
+      4 CO
+      1 CP
+     45 D
+      1 DJ
+    121 E
+      1 EF
+     13 EGP
+      4 EH
+      1 EJ
+      1 EM
+      4 EP
+      2 EQ
+      3 ET
+     94 F
+      1 FG
+      1 FK
+    259 G
+      6 GK
+      8 GM
+      3 GT
+     42 H
+      1 HP
+     53 I
+     10 IQ
+      1 IU
+    163 J
+      1 JKL
+    243 K
+      2 KL
+      1 KLT
+      1 KOT
+      4 KT
+    362 L
+      1 LU
+      2 LV
+    157 M
+      4 MNU
+      1 MO
+      1 MU
+      1 NOT
+      1 NOU
+     14 NU
+     48 O
+      3 OU
+     94 P
+     14 Q
+      1 QT
+    610 S
+     54 T
+     72 U
+      1 UW
+     61 V
