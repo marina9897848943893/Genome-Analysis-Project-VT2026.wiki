@@ -17,4 +17,6 @@ This step was performed using the ResFinder online tool, created by DTU's center
 |quinupristin|streptogramin b|✗|
 |pristinamycin ia|streptogramin b|✗|
 |virginiamycin s|streptogramin b|✗|
-<br> All in all, the resistance profile predicted by ResFinder is largely consistent with the findings reported in the original study. In particular, resistance to aminoglycosides and glycopeptides (specifically vancomycin) was identified in both analyses. Howver, the original study also reported resistance to β-lactam antibiotics, but no corresponding resistance genes were identified by ResFinder.
+
+
+All in all, the resistance profile predicted by ResFinder is largely consistent with the findings reported in the original study. In particular, resistance to aminoglycosides and glycopeptides (specifically vancomycin) was identified in both analyses. Howver, the original study also reported resistance to β-lactam antibiotics, but no corresponding resistance genes were identified by ResFinder.
