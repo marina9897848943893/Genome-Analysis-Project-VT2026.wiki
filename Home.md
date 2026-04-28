@@ -57,7 +57,7 @@ The researchers proposed that nucleotide biosynthesis and carbohydrate metabolis
 * [Assembly Evaluation](Assembly-Evaluation)
 * [Annotation](Annotation)
 * [Plasmid Identification](Plasmid-Identification)
-* [Antibiotic Resistance Analysis](Antibiotic-resistance)
+* [Antibiotic Resistance Analysis](Antibiotic-Resistance)
 * [Genome Comparison](Genome-Comparison)
 * [Visualization](Visualization)
 
@@ -67,7 +67,7 @@ The researchers proposed that nucleotide biosynthesis and carbohydrate metabolis
 * [Mapping](Mapping)
 * [Post Mapping Analyses](Post-mapping)
 * [Read Counting](Read-Counting)
-* [Differential Expression Analysis](Differential-expression)
+* [Differential Expression Analysis](Differential-Expression)
 * [Single Nucleotide Polymorphisms Calling](SNP-Calling)
 * [Essential Genes for Growth in Human Serum](Essential-Genes)
 
