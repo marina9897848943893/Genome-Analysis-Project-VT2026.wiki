@@ -59,7 +59,6 @@ The researchers proposed that nucleotide biosynthesis and carbohydrate metabolis
 * [Plasmid Identification](Plasmid-Identification)
 * [Antibiotic Resistance Analysis](Antibiotic-Resistance)
 * [Genome Comparison](Genome-Comparison)
-* [Visualization](Visualization)
 
 ## RNA-seq Analysis
 * [Quality Control](Quality-Control)
