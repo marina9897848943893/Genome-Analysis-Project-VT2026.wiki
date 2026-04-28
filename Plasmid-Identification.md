@@ -40,4 +40,10 @@ The results for each of the contigs is shown below:
 |tig00000002|-|Chromosome|
 |tig00000002|CP014530.1|Enterococcus faecium strain E745 plasmid pl1|
 |tig00000003|CP014534.1|Enterococcus faecium strain E745 plasmid pl5|
-|tig00000004|CP184182.1
+|tig00000004|||
+|tig00000005|||
+|tig00000006|||
+|tig00000007|||
+|tig00000009|||
+|tig00000010|||
+|tig00000011|||
