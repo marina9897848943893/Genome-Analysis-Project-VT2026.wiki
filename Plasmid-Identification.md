@@ -37,7 +37,7 @@ done
 The results for each of the contigs is shown below:
 |Contig name|Accession number|Corresponding plasmid|
 |-----------|----------------|---------------------|
-|tig00000002|-|Chromosome|
+|tig00000001|-|Chromosome|
 |tig00000002|CP014530.1|Enterococcus faecium strain E745 plasmid pl1|
 |tig00000003|CP014534.1|Enterococcus faecium strain E745 plasmid pl5|
 |tig00000004|||
