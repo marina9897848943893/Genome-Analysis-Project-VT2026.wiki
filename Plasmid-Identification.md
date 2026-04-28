@@ -28,7 +28,7 @@ do
         -query "$file" \
         -db /sw/data/blast_databases/nt \
         -out "${base}_blast.txt" \
-        -outfmt 6 \
+        -outfmt "6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore sscinames stitle" \
         -num_threads 2
 done
 ```
