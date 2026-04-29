@@ -38,15 +38,15 @@ The results for each of the contigs is shown below:
 |Contig name|Accession number|Corresponding plasmid|
 |-----------|----------------|---------------------|
 |tig00000001|-|Chromosome|
-|tig00000002|CP014530.1|Enterococcus faecium strain E745 plasmid pl1|
-|tig00000003|CP014534.1|Enterococcus faecium strain E745 plasmid pl5|
-|tig00000004|CP014530.1|Enterococcus faecium strain E745 plasmid pl1|
-|tig00000005|CP014531.1|Enterococcus faecium strain E745 plasmid pl2|
-|tig00000006|CP014534.1|Enterococcus faecium strain E745 plasmid pl5|
-|tig00000007|CP014533.1|Enterococcus faecium strain E745 plasmid pl4|
-|tig00000009|CP014535.1|Enterococcus faecium strain E745 plasmid pl6|
-|tig00000010|CP014532.1|Enterococcus faecium strain E745 plasmid pl3|
-|tig00000011|CP014532.1|Enterococcus faecium strain E745 plasmid pl3|
+|tig00000002|CP014530.1|Enterococcus faecium strain E745 plasmid pl1, complete sequence|
+|tig00000003|CP014534.1|Enterococcus faecium strain E745 plasmid pl5, complete sequence|
+|tig00000004|CP014530.1|Enterococcus faecium strain E745 plasmid pl1, complete sequence|
+|tig00000005|CP014531.1|Enterococcus faecium strain E745 plasmid pl2, complete sequence|
+|tig00000006|CP014534.1|Enterococcus faecium strain E745 plasmid pl5, complete sequence|
+|tig00000007|CP014533.1|Enterococcus faecium strain E745 plasmid pl4, complete sequence|
+|tig00000009|CP014535.1|Enterococcus faecium strain E745 plasmid pl6, complete sequence|
+|tig00000010|CP014532.1|Enterococcus faecium strain E745 plasmid pl3, complete sequence|
+|tig00000011|CP014532.1|Enterococcus faecium strain E745 plasmid pl3, complete sequence|
 
 Therefore, in the asssembled genome, I managed to identify plasmids 1-6. The plasmids identified in the original paper, are shown in Additional file 1, that I also provide below: <br>
 <img width="530" height="250" alt="image" src="https://github.com/user-attachments/assets/b98911e9-9ec3-4b5d-acc8-5415931779d9" />
