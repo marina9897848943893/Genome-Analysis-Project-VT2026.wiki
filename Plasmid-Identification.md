@@ -50,5 +50,5 @@ The results for each of the contigs is shown below:
 
 Therefore, in the asssembled genome, I managed to identify plasmids 1-6. The plasmids identified in the original paper, are shown in Additional file 1, that I also provide below: <br>
 <img width="530" height="250" alt="image" src="https://github.com/user-attachments/assets/b98911e9-9ec3-4b5d-acc8-5415931779d9" />
-
+_Additional file 1: Genome sequencing information of E. faecium E745_
 <br> As it can be seen, each of the plasmids identified in the original study are successfully found in my assembly as well. However, some contigs were aligned to the same plasmids, which is an indication of a small fragmentation in the assembly (which also might have impact the difference in the contig number between the original study and what I have found). The reason for this might be that they assembled the genome using PacBio reads and then also using Nanopore and Illumina reads for polishing and detecting certain gaps, while I used PacBio reads alone.
