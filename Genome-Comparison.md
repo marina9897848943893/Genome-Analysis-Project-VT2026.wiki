@@ -1,4 +1,4 @@
-# Synteny comparison of _E. faecium_ genome with a closely related one, _E. faecalis_
+# Synteny comparison of _E. faecium_ assembled genome with the closely related _E. faecalis_ reference genome
 Initially, sequence similarity between the two genomes was assessed using BLAST (the reference genome of _E. faecalis_ was downloaded from NCBI website). However, when trying to visualize the output file in ACT, it couldn't be successfully loaded despite multiple attemps with different formats, including TSV, XML, and tabular formats. <br> Therefore, an alternative approach was adopted using MUMmerplot software, to perform whole-genome alignment and visualization through dot plots, between the _E. faecium_ assembly (contigs) and the _E. faecalis_ reference genome. Both relaxed filtering and more strict 1-to-1 filtering were applied, to explore different levels of sequence similarity.The commands used are shown below:
 
 ```bash
@@ -27,6 +27,7 @@ mummerplot --png --layout \
 /home/marinky/Genome-Analysis-Project-VT2026/results/Genome_Assembly/PacBio/MUMmerplot-synteny/faecium_vs_faecalis.1to1.delta
 ```
 
+### Discussion
 This approach resulted in the following two dotplots: <br>
 
 <img width="500" height="500" alt="faecium_vs_faecalis_relaxed" src="https://github.com/user-attachments/assets/1521e138-5c6d-4d94-bc90-2ac93fab36d7" />
@@ -39,7 +40,8 @@ _Figure 1: Resulting dotplot of the comparison between E. faecium assembled cont
 _Figure 2: Resulting dotplot of the comparison between E. faecium assembled contigs and E. faecalis reference genome with the 1-1 filtering_
 
 The comparisons resulted in scattered alignment patterns rather than continuous diagonal lines. 
-<br> <br>
+
+# Synteny comparison of _E. faecium_ reference genome with the closely related _E. faecalis_ reference genome
 To determine whether this pattern was due to assembly fragmentation or biological differences of the two closely related species, an additional comparison was performed between the reference genomes of both _E. faecium_ and _E. faecalis_, again using MUMmerplot and the two different filters:
 
 ```bash
@@ -71,6 +73,7 @@ mummerplot --png --layout \
 /home/marinky/Genome-Analysis-Project-VT2026/results/Genome_Assembly/PacBio/MUMmerplot-synteny/reference_genome/reference_faecium_vs_faecalis.1to1.delta
 ```
 
+### Discussion
 This approach resulted in the following plots: <br>
 
 <img width="500" height="500" alt="reference_faecium_vs_faecalis_relaxed" src="https://github.com/user-attachments/assets/c0a52a2f-0c7f-4c9b-93d9-1fe3ff06e523" />
