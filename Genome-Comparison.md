@@ -82,4 +82,4 @@ _Figure 3: Resulting dotplot of the comparison between E. faecium and E. faecali
 _Figure 4: Resulting dotplot of the comparison between E. faecium and E. faecalis reference genomes with the 1-1 filtering_ <br>
 
 The resulting plots again showed similar fragmented patterns, lacking strong diagonal structures. <br> <br>
-All in all, these results indicate that although these two genomes share homologous regions, they do not exhibit strong synteny. This is consistent with the fact that _E. faecium_ and _E. faecalis_ are closely related but distinct species.
+All in all, these results indicate that although these two genomes share homologous regions (shown by the dots in the dotplots), they do not exhibit strong synteny. This is consistent with the fact that _E. faecium_ and _E. faecalis_ are closely related but distinct species.
