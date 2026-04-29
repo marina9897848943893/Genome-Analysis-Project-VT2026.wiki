@@ -30,3 +30,4 @@
 * _E. faecalis_ reference genome from NCBI: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/393/015/GCF_000393015.1_Ente_faec_T5_V1/
 * MUMmerplot manual: https://mummer.sourceforge.net/manual/#mummerplot
 * _E. faecium_ reference genome from NCBI: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/750/885/GCF_001750885.1_ASM175088v1/
+* Lebreton, F., Manson, A. L., Saavedra, J. T., Straub, T. J., Earl, A. M., & Gilmore, M. S. (2017). Tracing the Enterococci from Paleozoic Origins to the Hospital. Cell, 169(5), 849–861.e13. https://doi.org/10.1016/j.cell.2017.04.027
