@@ -36,10 +36,11 @@ _Figure 1: Resulting dotplot of the comparison between E. faecium assembled cont
 <br>
 <img width="500" height="500" alt="faecium_vs_faecalis_1to1" src="https://github.com/user-attachments/assets/6fedf251-bbb4-4425-8a12-16a6c36c29ce" />
 
-Figure 2: Resulting dotplot of the comparison between E. faecium_ assembled contigs and E. faecalis reference genome with the 1-1 filtering_
+_Figure 2: Resulting dotplot of the comparison between E. faecium assembled contigs and E. faecalis reference genome with the 1-1 filtering_
 
-<br>
-The comparisons resulted in scattered alignment patterns rather than continuous diagonal lines. <br> To determine whether this pattern was due to assembly fragmentation or biological differences of the two closely related species, an additional comparison was performed between the reference genomes of both _E. faecium_ and _E. faecalis_, again using MUMmerplot and the two different filters:
+The comparisons resulted in scattered alignment patterns rather than continuous diagonal lines. 
+<br> <br>
+To determine whether this pattern was due to assembly fragmentation or biological differences of the two closely related species, an additional comparison was performed between the reference genomes of both _E. faecium_ and _E. faecalis_, again using MUMmerplot and the two different filters:
 
 ```bash
 # Unzip E. faecium reference genome
@@ -80,4 +81,5 @@ _Figure 3: Resulting dotplot of the comparison between E. faecium and E. faecali
 
 _Figure 4: Resulting dotplot of the comparison between E. faecium and E. faecalis reference genomes with the 1-1 filtering_ <br>
 
-The resulting plots again showed similar fragmented patterns, lacking strong diagonal structures. <br> All in all, these results indicate that although these two genomes share homologous regions, they do not exhibit strong synteny. This is consistent with the fact that _E. faecium_ and _E. faecalis_ are closely related but distinct species.
+The resulting plots again showed similar fragmented patterns, lacking strong diagonal structures. <br> <br>
+All in all, these results indicate that although these two genomes share homologous regions, they do not exhibit strong synteny. This is consistent with the fact that _E. faecium_ and _E. faecalis_ are closely related but distinct species.
