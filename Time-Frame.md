@@ -17,7 +17,7 @@
 |**10**|Annotation <u>PacBio</u> (**extra analysis**)|EggNOGmapper|13h|6h23min|21/04|28/04 _compulsory_|**Done**|
 |**11**|Plasmid identification <u>PacBio</u> (**extra analysis**)|BLAST|1h|13h56min|21/04|-|**Done**|
 |**12**|Antibiotic resistance analysis <u>PacBio</u> (**extra analysis**)|ResFinder|30min|5min|20/04|-|**Done**|
-|**13**|Synteny comparison <u>PacBio</u> _E.faecium_ and _E.faecalis_ & Visualization|MUMerplot|5min|6sec|24/04|05/05|**Done** _Interpretation_|
+|**13**|Synteny comparison <u>PacBio</u> _E.faecium_ and _E.faecalis_ & Visualization|MUMerplot|5min|6sec|24/04|05/05|**Done**|
 
 
 
