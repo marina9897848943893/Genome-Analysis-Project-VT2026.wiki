@@ -12,6 +12,8 @@
 
 # Genome and Metagenome Assembly 
 ### 1. What information can you get from the plots and reports given by the assembler (if you get any)? 
+Canu assembly (used on PacBio reads) gives an output file called .report _(included in the results folder)_, which includes a few histograms, namely that of raw reads, corrected reads and corrected-trimmed reads. It also includes information like Correction/Mers, Correction/Layout, Trimming/Reads, Trimming/Mers, Trimming/Trimming, Trimming/Splitting, Untigging/Reads, Untigging/Mers, Untigging/Overlaps, Untigging/Error rates, Untigging/Contigs, Untigging/Consensus.
+
 ### 2. What intermediate steps generate informative output about the assembly?
 ### 3. How many contigs do you expect? How many do you obtain? 
 ### 4. Do you expect the same result between different assemblers, for the same data? If you tried different assemblers, what differences do you see in the result and why do you think that is?
