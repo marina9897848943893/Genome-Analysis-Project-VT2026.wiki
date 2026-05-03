@@ -34,3 +34,7 @@
 * Moeckel, C., Mareboina, M., Konnaris, M. A., Chan, C. S. Y., Mouratidis, I., Montgomery, A., Chantzi, N., Pavlopoulos, G. A., & Georgakopoulos-Soares, I. (2024). A survey of k-mer methods and applications in bioinformatics. Computational and structural biotechnology journal, 23, 2289–2303. https://doi.org/10.1016/j.csbj.2024.05.025
 * Bioinformatics tutorial: https://mpop.gitbook.io/bioinformatics-tutorials/bioinformatics-tutorials/k-mers-in-genome-assembly
 * UC Davis bioinformatics training: https://ucdavis-bioinformatics-training.github.io/2020-Genome_Assembly_Workshop/kmers/kmers
+* Westhof, E., Thornlow, B., Chan, P. P., & Lowe, T. M. (2022). Eukaryotic tRNA sequences present conserved and amino acid-specific structural signatures. Nucleic acids research, 50(7), 4100–4112. https://doi.org/10.1093/nar/gkac222
+* Vázquez-Laslop, N., Ramu, H., Klepacki, D., Kannan, K., & Mankin, A. S. (2010). The key function of a conserved and modified rRNA residue in the ribosomal response to the nascent peptide. The EMBO journal, 29(18), 3108–3117. https://doi.org/10.1038/emboj.2010.180
+* Keiler, K. C., & Ramadoss, N. S. (2011). Bifunctional transfer-messenger RNA. Biochimie, 93(11), 1993–1997. https://doi.org/10.1016/j.biochi.2011.05.029
+* Hyatt, D., Chen, G. L., Locascio, P. F., Land, M. L., Larimer, F. W., & Hauser, L. J. (2010). Prodigal: prokaryotic gene recognition and translation initiation site identification. BMC bioinformatics, 11, 119. https://doi.org/10.1186/1471-2105-11-119
