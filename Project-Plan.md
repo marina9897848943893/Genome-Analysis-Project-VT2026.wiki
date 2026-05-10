@@ -25,7 +25,7 @@ For reference:
 |:-:|---------|--------|--------------|:----------:|----------|----------|
 |**11**|Quality control|FastQC PacBio (Illumina & Nanopore **extra analysis**)|10min (before trimming)|1|Raw FastQ files|Quality metrics|
 |**12**|Reads preprocessing|Trimmomatic|50min/file|1|Raw FastQ files|Trimmed FastQ files|
-|**13**|Quality control|FastQC PacBio (Illumina & Nanopore **extra analysis**)|10 min (after trimming - but some already trimmed files can be found in UPPMAX)|-|Trimmed FastQ files|Quality metrics|
+|**13**|Quality control|FastQC PacBio (Illumina & Nanopore **extra analysis**)|10 min (after trimming - but some already trimmed files can be found in UPPMAX)|1|Trimmed FastQ files|Quality metrics|
 |**14**|Aligner - Mapping|BWA|paired-end reads: 30min <br> single-reads: 15min|1|Raw or Trimmed FastQ files (depending on quality metrics) & Reference assembled genome|Alignment file|
 |**15**|Post-mapping analyses|SAMtools <br> BCFtools|30min|1|Alignment file|Further analysed file|
 |**16**|Read counting (features)|Htseq|paired-end reads: 2-7h <br> single-reads: 10min|1|Alignment file|Count matrix|
