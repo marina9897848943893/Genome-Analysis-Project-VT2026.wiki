@@ -24,10 +24,10 @@
 ## RNA-seq Analysis
 |A/A|Step name|Software|Estimated time|Actual time|Personal Deadline|Official Deadline|Status|
 |:-:|---------|--------|:------------:|:---------:|:---------------:|:---------------:|:----:|
-|**1**|Quality control <u>Illumina</u> on <u>raw</u> sequences|FastQC|10min||10/05|-|To Do|
-|**1**|Quality control <u>Illumina</u> on <u>trimmed</u> sequences|FastQC|10min||10/05|-|To Do|
-|**2**|Reads preprocessing <u>Illumina</u>|Trimmomatic|50min/file||10/05|-|To Do|
-|**3**|Quality control <u>Illumina</u>|FastQC|10min||10/05|-|To Do|
+|**1**|Quality control <u>Illumina</u> on <u>raw</u> sequences|FastQC|10min||10/05|08/05|_Doing_|
+|**1**|Quality control <u>Illumina</u> on <u>trimmed</u> sequences|FastQC|10min||10/05|08/05|_Doing_|
+|**2**|Reads preprocessing <u>Illumina</u>|Trimmomatic|50min/file||10/05|08/05|_Doing_|
+|**3**|Quality control <u>Illumina</u>|FastQC|10min||10/05|08/05|_Doing_|
 |**4**|Aligner - Mapping of <u>raw/trimmed</u> reads to assembled genome|BWA|15-30min||10/05|11/05 _compulsory_|To Do|
 |**5**|Post-mapping analyses|SAMtools|30min||10/05|11/05 _compulsory_|To Do|
 |**6**|Read counting (features)|Htseq|10min-7h||11/05|13/05|To Do|
