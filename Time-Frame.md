@@ -24,16 +24,14 @@
 ## RNA-seq Analysis
 |A/A|Step name|Estimated time|Personal Deadline|Official Deadline|Status|
 |:-:|---------|--------------|:---------------:|:---------------:|:----:|
-|**3**|Quality control <u>Nanopore</u> (**extra analysis**)|NOT NEEDED|-|-|-|-|-|
-|**4**|Reads preprocessing <u>Illumina</u> (**extra analysis**)|Trimmomatic|50min/file||15/04|-|To Do|
-|**5**|Reads preprocessing <u>Nanopore</u> (**extra analysis**)|Trimmomatic|50min/file||15/04|-|To Do|
-|**6**|Quality control <u>Illumina</u> (**extra analysis**)|FastQC|10min||15/04|-|To Do|
-|**11**|Quality control|10min|25/04|-|To Do|
-|**12**|Reads preprocessing|50min/file|25/04|-|To Do|
-|**13**|Quality control|10 min|25/04|08/05|To Do|
-|**14**|Aligner - Mapping|15-30min|25/04|11/05 _compulsory_|To Do|
-|**15**|Post-mapping analyses|-|26/04|11/05 _compulsory_|To Do|
-|**16**|Read counting (features)|10min-7h|26/04|13/05|To Do|
-|**17**|Differential expression analysis (comparison of BHI medium & heat-inactivated serum)|few min|28/04|19/05 _compulsory_|To Do|
-|**18**|Single nucleotide polymorphisms (SNPs) calling (**extra analysis**)|-|28/04|19/05 _compulsory_|To Do|
-|**19**|Essential genes for growth in human serum (**extra analysis**)|-|28/04|19/05 _compulsory_|To Do|
+|**1**|Quality control <u>Nanopore</u>|FastQC|10min|10/05|-|To Do|
+|**2**|Reads preprocessing <u>Illumina</u>|Trimmomatic|50min/file|10/05|-|To Do|
+|**3**|Quality control <u>Illumina</u>|FastQC|10min|15/04|-|To Do|
+|**4**|Reads preprocessing|50min/file|25/04|-|To Do|
+|**5**|Quality control|10 min|25/04|08/05|To Do|
+|**6**|Aligner - Mapping|15-30min|25/04|11/05 _compulsory_|To Do|
+|**7**|Post-mapping analyses|-|26/04|11/05 _compulsory_|To Do|
+|**8**|Read counting (features)|10min-7h|26/04|13/05|To Do|
+|**9**|Differential expression analysis (comparison of BHI medium & heat-inactivated serum)|few min|28/04|19/05 _compulsory_|To Do|
+|**10**|Single nucleotide polymorphisms (SNPs) calling (**extra analysis**)|-|28/04|19/05 _compulsory_|To Do|
+|**11**|Essential genes for growth in human serum (**extra analysis**)|-|28/04|19/05 _compulsory_|To Do|
