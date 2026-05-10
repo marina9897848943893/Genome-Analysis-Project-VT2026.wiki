@@ -43,3 +43,4 @@
 |24/04|I tried to get Artemis (ACT) open the BLAST synteny results but no format seems to be working (I tried txt, xml, tsv, gff), so I will just do MUMmerplot|
 |25/04|MuMmerplot worked fine so now, until the mandatory session on 28/04, I'll continue with writing the descriptions and discussions for each of the analyses I've done this past week|
 |28/04|With the help of the TA we added a command in my BLAST script to identify each of the contigs and now I'll continue with writing the descriptions and discussions for each of the analyses, as well as answering grade 4 and 5 questions|
+|10/05|I have started doing the quality control on the RNA-seq reads for BH and serum on both raw and trimmed files to check which is the best one to continue the downstream analyses|
