@@ -23,7 +23,7 @@
 
 ## RNA-seq Analysis
 |A/A|Step name|Software|Estimated time|Actual time|Personal Deadline|Official Deadline|Status|
-|:-:|---------|--------------|:---------------:|:---------------:|:----:|
+|:-:|---------|--------|:------------:|:---------:|:---------------:|:---------------:|:----:|
 |**1**|Quality control <u>Illumina</u>|FastQC|10min||10/05|-|To Do|
 |**2**|Reads preprocessing <u>Illumina</u>|Trimmomatic|50min/file||10/05|-|To Do|
 |**3**|Quality control <u>Illumina</u>|FastQC|10min||10/05|-|To Do|
