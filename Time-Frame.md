@@ -25,14 +25,13 @@
 |A/A|Step name|Software|Estimated time|Actual time|Personal Deadline|Official Deadline|Status|
 |:-:|---------|--------|:------------:|:---------:|:---------------:|:---------------:|:----:|
 |**1**|Quality control <u>Illumina</u> on <u>raw BH</u> sequences|FastQC|10min|11min|10/05|08/05|**Done**|
-|**1**|Quality control <u>Illumina</u> on <u>trimmed BH</u> sequences|FastQC|10min|8min|10/05|08/05|**Done**|
-|**1**|Quality control <u>Illumina</u> on <u>raw serum</u> sequences|FastQC|10min|11min|10/05|08/05|**Done**|
-|**1**|Quality control <u>Illumina</u> on <u>trimmed serum</u> sequences|FastQC|10min|7min|10/05|08/05|**Done**|
-|**2**|Reads preprocessing <u>Illumina</u>|Trimmomatic|50min/file||10/05|08/05|_Doing_|
-|**3**|Quality control <u>Illumina</u>|FastQC|10min||10/05|08/05|_Doing_|
-|**4**|Aligner - Mapping of <u>raw/trimmed</u> reads to assembled genome|BWA|15-30min||10/05|11/05 _compulsory_|To Do|
-|**5**|Post-mapping analyses|SAMtools|30min||10/05|11/05 _compulsory_|To Do|
-|**6**|Read counting (features)|Htseq|10min-7h||11/05|13/05|To Do|
-|**7**|Differential expression analysis (comparison of BHI medium & heat-inactivated serum)|DESeq2 in R|few min||11/05|19/05 _compulsory_|To Do|
-|**8**|Single nucleotide polymorphisms (SNPs) calling (**extra analysis**)|BCFtools|30min||11/05|19/05 _compulsory_|To Do|
-|**9**|Essential genes for growth in human serum based on the Tn-seq data analysis (**extra analysis**)|Bowtie2|30min||12/05|19/05 _compulsory_|To Do|
+|**2**|Quality control <u>Illumina</u> on <u>trimmed BH</u> sequences|FastQC|10min|8min|10/05|08/05|**Done**|
+|**3**|Quality control <u>Illumina</u> on <u>raw serum</u> sequences|FastQC|10min|11min|10/05|08/05|**Done**|
+|**4**|Quality control <u>Illumina</u> on <u>trimmed serum</u> sequences|FastQC|10min|7min|10/05|08/05|**Done**|
+|**5**|Reads preprocessing <u>Illumina</u>|Trimmomatic|50min/file||10/05|08/05|_Doing_|
+|**6**|Aligner - Mapping of <u>raw/trimmed</u> reads to assembled genome|BWA|15-30min||10/05|11/05 _compulsory_|To Do|
+|**7**|Post-mapping analyses|SAMtools|30min||10/05|11/05 _compulsory_|To Do|
+|**8**|Read counting (features)|Htseq|10min-7h||11/05|13/05|To Do|
+|**9**|Differential expression analysis (comparison of BHI medium & heat-inactivated serum)|DESeq2 in R|few min||11/05|19/05 _compulsory_|To Do|
+|**10**|Single nucleotide polymorphisms (SNPs) calling (**extra analysis**)|BCFtools|30min||11/05|19/05 _compulsory_|To Do|
+|**11**|Essential genes for growth in human serum based on the Tn-seq data analysis (**extra analysis**)|Bowtie2|30min||12/05|19/05 _compulsory_|To Do|
