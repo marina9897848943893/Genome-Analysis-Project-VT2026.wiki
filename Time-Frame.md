@@ -30,9 +30,9 @@
 |**4**|Reads preprocessing <u>Illumina serum</u>|Trimmomatic|50min/file|-|10/05|08/05|_Unneeded (already trimmed sequences)_|
 |**5**|Quality control <u>Illumina</u> on <u>trimmed BH</u> sequences|FastQC|10min|8min|10/05|08/05|**Done**|
 |**6**|Quality control <u>Illumina</u> on <u>trimmed serum</u> sequences|FastQC|10min|7min|10/05|08/05|**Done**|
-|**7**|Aligner - Mapping of <u>paired trimmed BH</u> reads to assembled genome|BWA|15-30min||10/05|11/05 _compulsory_|To Do|
-|**8**|Aligner - Mapping of <u>paired trimmed serum</u> reads to assembled genome|BWA|15-30min||10/05|11/05 _compulsory_|To Do|
-|**9**|Post-mapping analyses|SAMtools|30min||10/05|11/05 _compulsory_|To Do|
+|**7**|Aligner - Mapping of <u>paired trimmed BH</u> reads to assembled genome|BWA|15-30min||10/05|11/05 _compulsory_|_Doing_|
+|**8**|Aligner - Mapping of <u>paired trimmed serum</u> reads to assembled genome|BWA|15-30min||10/05|11/05 _compulsory_|_Doing_|
+|**9**|Post-mapping analyses: Convert SAM to BAM & sort & index BAM files|SAMtools|30min||10/05|11/05 _compulsory_|_Doing_|
 |**10**|Read counting (features)|Htseq|10min-7h||11/05|13/05|To Do|
 |**11**|Differential expression analysis (comparison of BHI medium & heat-inactivated serum)|DESeq2 in R|few min||11/05|19/05 _compulsory_|To Do|
 |**12**|Single nucleotide polymorphisms (SNPs) calling (**extra analysis**)|BCFtools|30min||11/05|19/05 _compulsory_|To Do|
