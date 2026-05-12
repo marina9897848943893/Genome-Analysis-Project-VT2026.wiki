@@ -38,3 +38,4 @@
 * Vázquez-Laslop, N., Ramu, H., Klepacki, D., Kannan, K., & Mankin, A. S. (2010). The key function of a conserved and modified rRNA residue in the ribosomal response to the nascent peptide. The EMBO journal, 29(18), 3108–3117. https://doi.org/10.1038/emboj.2010.180
 * Keiler, K. C., & Ramadoss, N. S. (2011). Bifunctional transfer-messenger RNA. Biochimie, 93(11), 1993–1997. https://doi.org/10.1016/j.biochi.2011.05.029
 * Hyatt, D., Chen, G. L., Locascio, P. F., Land, M. L., Larimer, F. W., & Hauser, L. J. (2010). Prodigal: prokaryotic gene recognition and translation initiation site identification. BMC bioinformatics, 11, 119. https://doi.org/10.1186/1471-2105-11-119
+* BWA manual: https://bio-bwa.sourceforge.net/bwa.shtml
