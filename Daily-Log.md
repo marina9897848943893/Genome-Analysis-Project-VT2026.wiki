@@ -44,3 +44,7 @@
 |25/04|MuMmerplot worked fine so now, until the mandatory session on 28/04, I'll continue with writing the descriptions and discussions for each of the analyses I've done this past week|
 |28/04|With the help of the TA we added a command in my BLAST script to identify each of the contigs and now I'll continue with writing the descriptions and discussions for each of the analyses, as well as answering grade 4 and 5 questions|
 |10/05|I have started doing the quality control on the RNA-seq reads for BH and serum on both raw and trimmed files to check which is the best one to continue the downstream analyses|
+||Quality control on trimmed sequences shows some warnings and I don't know if I am supposed to trim more, so I'll ask the TA tommorow on the mandatory session|
+|11/05|Trimmed sequences are fine to work with and I'll use paired as they also did in the paper|
+||We also discussed with the TA some questions I had about the grade 4 questions we have to answer, and we came to the conclusion that after I finish the RNA-seq analyses I havr to also do MUMmerplot on the assembled genome and the one they did in the original paper|
+|12/05|I will do now the mapping for BH and serum and also the post mapping analyses that include converting the SAM file to BAM, then sorting and indexing it|
