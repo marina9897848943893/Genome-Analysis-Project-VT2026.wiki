@@ -51,3 +51,5 @@
 ||For some reason it stopped prematurely but with no errors, so I'll have to ask the TAs how to fix it|
 |13/05|We managed to fix the problem that was in the loop, by doing the sorting and indexing of the bam files in another slurm job in _"/proj/uppmax2026-1-61/nobackup/Marina2/SAM_files"_|
 ||Then with the _"cp"_ commands I copied the sorted BAM files and their indexes at the corresponding folders in my results folder (ERR1797969, ERR1797970 and ERR1797971 to BAM-BH folder and ERR1797972, ERR1797973 and ERR1797974 to BAM-Serum folder)|
+||Then I continued with counting the features using HTseq software but there was an error for the .gff annotation file, because Prokka works by adding at the end of the file the FASTA file|
+||To overcome that error I needed to manually delete that part of the .gff file and then use _"scp"_ command to save it into my uppmax folder|
