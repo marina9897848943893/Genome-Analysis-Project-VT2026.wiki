@@ -48,3 +48,6 @@
 |11/05|Trimmed sequences are fine to work with and I'll use paired as they also did in the paper|
 ||We also discussed with the TA some questions I had about the grade 4 questions we have to answer, and we came to the conclusion that after I finish the RNA-seq analyses I havr to also do MUMmerplot on the assembled genome and the one they did in the original paper|
 |12/05|I will do now the mapping for BH and serum and also the post mapping analyses that include converting the SAM file to BAM, then sorting and indexing it|
+||For some reason it stopped prematurely but with no errors, so I'll have to ask the TAs how to fix it|
+|13/05|We managed to fix the problem that was in the loop, by doing the sorting and indexing of the bam files in another slurm job in _"/proj/uppmax2026-1-61/nobackup/Marina2/SAM_files"_|
+||Then with the _"cp"_ commands I copied the sorted BAM files and their indexes at the corresponding folders in my results folder (ERR1797969, ERR1797970 and ERR1797971 to BAM-BH folder and ERR1797972, ERR1797973 and ERR1797974 to BAM-Serum folder)|
