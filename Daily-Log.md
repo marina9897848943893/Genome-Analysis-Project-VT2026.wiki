@@ -54,3 +54,4 @@
 ||Then I continued with counting the features using HTseq software but there was an error for the .gff annotation file, because Prokka works by adding at the end of the file the FASTA file|
 ||To overcome that error I needed to manually delete that part of the .gff file and then use _"scp"_ command to save it into my uppmax folder|
 ||Then for the script to be able to work I needed to rename the new .gff.txt file to .gff using the command _"mv"_|
+||Finished with the counting features as well|
