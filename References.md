@@ -39,3 +39,5 @@
 * Keiler, K. C., & Ramadoss, N. S. (2011). Bifunctional transfer-messenger RNA. Biochimie, 93(11), 1993–1997. https://doi.org/10.1016/j.biochi.2011.05.029
 * Hyatt, D., Chen, G. L., Locascio, P. F., Land, M. L., Larimer, F. W., & Hauser, L. J. (2010). Prodigal: prokaryotic gene recognition and translation initiation site identification. BMC bioinformatics, 11, 119. https://doi.org/10.1186/1471-2105-11-119
 * BWA manual: https://bio-bwa.sourceforge.net/bwa.shtml
+* SAMtools manual: https://samtools.org/how-can-you-convert-a-sam-file-into-a-bam-file/
+* HTSeq manual: https://htseq.readthedocs.io/en/release_0.9.1/count.html#count
