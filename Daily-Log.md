@@ -55,3 +55,6 @@
 ||To overcome that error I needed to manually delete that part of the .gff file and then use _"scp"_ command to save it into my uppmax folder|
 ||Then for the script to be able to work I needed to rename the new .gff.txt file to .gff using the command _"mv"_|
 ||Finished with the counting features as well|
+|14/05|Started doing the differential expression analysis using DESeq2 in UPPMAX, but there was an error _"Error in DESeqDataSet(se, design = design, ignoreRank) : all samples have 0 counts for all genes. check the counting script"_|
+||With the help of an AI tool, I think the problem was that I used the option _"-t gene"_ in my HTSeq code, when I should have used _"-t CDS"_|
+|||
