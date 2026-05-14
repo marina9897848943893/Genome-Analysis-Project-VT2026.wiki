@@ -29,6 +29,6 @@ For reference:
 |**14**|Aligner - Mapping|BWA|paired-end reads: 30min <br> single-reads: 15min|1|Raw or Trimmed FastQ files (depending on quality metrics) & Reference assembled genome|Alignment file|
 |**15**|Post-mapping analyses|SAMtools <br> BCFtools|30min|1|Alignment file|Further analysed file|
 |**16**|Read counting (features)|Htseq|paired-end reads: 2-7h <br> single-reads: 10min|1|Alignment file|Count matrix|
-|**17**|Differential expression analysis (comparison of BHI medium & heat-inactivated serum)|DESeq2 (in R or UPPMAX)|few min|1 (if in UPPMAX)|Count matrix|Differential expression results|
+|**17**|Differential expression analysis (comparison of BHI medium & heat-inactivated serum)|DESeq2 (in R or UPPMAX)|few min|1 <br> _(if in UPPMAX)_|Count matrix|Differential expression results|
 |**18**|Single nucleotide polymorphisms (SNPs) calling (**extra analysis**)|BCFtools (short reads)|30min|1|Alignment file|Variants|
 |**19**|Essential genes for growth in human serum (**extra analysis**)|Bowtie2|30min|1|Differential expression results|Genes that are upregulated in serum (compared to rich medium)|
