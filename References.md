@@ -41,3 +41,4 @@
 * BWA manual: https://bio-bwa.sourceforge.net/bwa.shtml
 * SAMtools manual: https://samtools.org/how-can-you-convert-a-sam-file-into-a-bam-file/
 * HTSeq manual: https://htseq.readthedocs.io/en/release_0.9.1/count.html#count
+* DESeq2 manual: https://rdrr.io/bioc/DESeq2/man/
