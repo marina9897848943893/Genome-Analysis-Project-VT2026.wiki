@@ -35,6 +35,6 @@
 |**9**|Post-mapping analyses: Convert SAM to BAM & sort & index BAM files|SAMtools|30min|15min <br> _(only sorting & indexing)_|12/05|11/05 _compulsory_|**Done**|
 |**10**|Read counting (features) <u>BH</u>|Htseq|10min-7h|55min|13/05|13/05|**Done**|
 |**10**|Read counting (features) <u>Serum</u>|Htseq|10min-7h|59min|13/05|13/05|**Done**|
-|**11**|Differential expression analysis (comparison of BHI medium & heat-inactivated serum)|DESeq2|few min|24sec _(analysis and interpretation)_|14/05|19/05 _compulsory_|To Do|
+|**11**|Differential expression analysis (comparison of BHI medium & heat-inactivated serum)|DESeq2|few min|24sec _(analysis & interpretation)_|14/05|19/05 _compulsory_|To Do|
 |**12**|Single nucleotide polymorphisms (SNPs) calling (**extra analysis**)|BCFtools|30min||11/05|19/05 _compulsory_|To Do|
 |**13**|Essential genes for growth in human serum based on the Tn-seq data analysis (**extra analysis**)|Bowtie2|30min||12/05|19/05 _compulsory_|To Do|
