@@ -42,3 +42,4 @@
 * SAMtools manual: https://samtools.org/how-can-you-convert-a-sam-file-into-a-bam-file/
 * HTSeq manual: https://htseq.readthedocs.io/en/release_0.9.1/count.html#count
 * DESeq2 manual: https://rdrr.io/bioc/DESeq2/man/
+* Workshop on RNA-seq: https://nbisweden.github.io/workshop-RNAseq/1906/lab.html
