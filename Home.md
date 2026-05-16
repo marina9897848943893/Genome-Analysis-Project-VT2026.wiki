@@ -61,13 +61,11 @@ The researchers proposed that nucleotide biosynthesis and carbohydrate metabolis
 * [Genome Comparison](Genome-Comparison)
 
 ## RNA-seq Analysis
-* [Quality Control](Quality-Control)
-* [Reads Preprocessing](Reads-Preprocessing)
+* [Quality Control and Reads Preprocessing](Quality-Control-Reads-Preprocessing)
 * [Mapping](Mapping)
 * [Post Mapping Analyses](Post-mapping)
 * [Read Counting](Read-Counting)
 * [Differential Expression Analysis](Differential-Expression)
-* [Single Nucleotide Polymorphisms Calling](SNP-Calling)
 * [Essential Genes for Growth in Human Serum](Essential-Genes)
 
 
