@@ -57,4 +57,8 @@
 ||Finished with the counting features as well|
 |14/05|Started doing the differential expression analysis using DESeq2 in UPPMAX, but there was an error _"Error in DESeqDataSet(se, design = design, ignoreRank) : all samples have 0 counts for all genes. check the counting script"_|
 ||With the help of an AI tool, I think the problem was that I used the option _"-t gene"_ in my HTSeq code, when I should have used _"-t CDS"_|
-|||
+||The DESeq2 worked fine now|
+|15/05|I continued with doing further interpretation on the DESeq2 results, namely keep only the significant genes (padj < 0.05) and classify them as serum-upregulated genes (>1) and BH-upregulated genes (<-1) and then assign names to the genes|
+|16/05|I tried to identify the genes that are essential for growth in human serum for extra analysis, using a similar pipeline as the one I did before with the RNA-seq data|
+||I didn't find the same genes as they identified in the original paper, so I'll have to ask the TAs at the next mandatory session if that analysis is enough|
+||Now I'll continue with the interpretation of the RNA-seq steps and writing the wiki|
