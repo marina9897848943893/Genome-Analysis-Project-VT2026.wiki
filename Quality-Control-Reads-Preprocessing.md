@@ -14,7 +14,7 @@ fastqc /home/marinky/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_S
 fastqc /home/marinky/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_BH/trimmed/* \
         --outdir /home/marinky/Genome-Analysis-Project-VT2026/results/RNA-seq/QC_BH_trimmed
 
-# FastQC on serum trimmed reads
+# FastQC on trimmed serum reads
 fastqc /home/marinky/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_Serum/trimmed/* \
         --outdir /home/marinky/Genome-Analysis-Project-VT2026/results/RNA-seq/QC_Serum_trimmed
 ```
