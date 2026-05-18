@@ -18,7 +18,6 @@
 * SAMtools manual: https://samtools.org/how-can-you-convert-a-sam-file-into-a-bam-file/
 * HTSeq manual: https://htseq.readthedocs.io/en/release_0.9.1/count.html#count
 * DESeq2 manual: https://rdrr.io/bioc/DESeq2/man/
-* Workshop on RNA-seq: https://nbisweden.github.io/workshop-RNAseq/1906/lab.html
 
 ## Genome assembly and analysis
 ### Quality control
@@ -53,6 +52,21 @@
 
 
 ## RNA-seq analysis
+### Quality control and reads preprocessing
+* Introduction to RNA-seq: https://hbctraining.github.io/Intro-to-rnaseq-hpc-salmon/lessons/02_assessing_quality.html
+* Shouib, R. et al. (2025). A Guide to Basic RNA Sequencing Data Processing and Transcriptomic Analysis. Bio-protocol 15(9): e5295. DOI: 10.21769/BioProtoc.5295
+* Per-base sequence quality FastQC documentation:  https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/2%20Per%20Base%20Sequence%20Quality.html
+* Duplicate sequences FastQC documentation: https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/8%20Duplicate%20Sequences.html
+* Per-tile sequence quality FastQC documentation: https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/12%20Per%20Tile%20Sequence%20Quality.html
+* Per base sequence content FastQC documentation: https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/4%20Per%20Base%20Sequence%20Content.html
+* Adapter content FastQC documentation: https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/10%20Adapter%20Content.html
+
+### Mapping
+* Workshop on RNA-seq: https://nbisweden.github.io/workshop-RNAseq/1906/lab.html
+* Information about SAMtools flagstat: https://samtools.org/what-information-does-samtools-flagstat-provide/
+
+### Differential expression analysis
+* Workshop on RNA-seq: https://nbisweden.github.io/workshop-RNAseq/1906/lab.html
 
 
 ## Grade 4 questions
