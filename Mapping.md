@@ -224,4 +224,5 @@ The results are as follows:
 ```
 
 # Discussion
-As it can be seen from the results given above, there are no duplicates in any of the samples, and the majority of the reads were mapped.
+As it can be seen from the results given above, the percentages of the mapped reads are relatively high, varying from 98.3 to 98.7%, which indicates that the majority of each sequence matched well on the reference genome. Generally, high mapping percentages indicate a high-quality reference genome and clean sequencing reads.
+<br> Moreover, the high percentages of the properly paired metric, state that these samples align with the largest contig of the reference genome, namely the entire chromosome, in proper orientation and distance. <br> Additionally, there are no duplicates in any of the samples. <br> Generally, these metrics indicate that the reads are clean, the genome assembly was relatively good and the BAM files are of high quality.
