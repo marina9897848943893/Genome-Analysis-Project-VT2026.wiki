@@ -20,4 +20,12 @@ fastqc /home/marinky/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_S
 ```
 
 ### Discussion
-The quality reports of the already trimmed paired-end samples (both read 1 and read 2 for each sequence) show that the overall sequence quality is high and no further trimming is required. <br> More specifically, all samples showed the per-base sequence quality (first metric shown on the report), is high across the full read length, as well as all samples also succeeded on adapter sequences metric (last metric shown on the report). <br> Although some other metrics, such as overrepresented sequences and sequence duplication levels, show warnings, these are expected in RNA-seq datasets and do not necessarily indicate poor sequencing quality. Therefore, they do not affect downstream analyses and so the trimmed reads are suitable for further processing. <br> _(see references in References page)_
+The quality reports of the already trimmed paired-end samples (both read 1 and read 2 for each sequence) show that the overall sequence quality is high and no further trimming is required. <br> More specifically, all samples showed the per-base sequence quality high across the full read length, as well as, succeeded on basic statistics and adapter sequences metric. The most important metric to look out for is the per-base sequence quality, as it provides the distribution of quality scores across all bases at each position in the reads. <br> Although some other metrics, such as overrepresented sequences and sequence duplication levels, showed warnings, these are expected in RNA-seq datasets and do not necessarily indicate poor sequencing quality. <br> Generally, reads are often trimmed to remove low-quality bases or adapter sequences. Therefore, these samples on both rich medium (BH) and serum conditions, do not any affect downstream analyses and so the trimmed reads are suitable for further processing. <br> _(see references in References page)_
+<br>
+<img width="739" height="553" alt="image" src="https://github.com/user-attachments/assets/ab953dc5-6dac-4c19-b00a-cd57fa9f11b3" />
+<br>
+_Figure 1: Example of a good per-base sequence quality metric, from sample ERR1797969 read 1. The backgroud y-axis represent the quality based on the colors. Very good quality is denoted with green, reasonable quality with orange and poor quality with red._
+<br>
+<img width="740" height="558" alt="image" src="https://github.com/user-attachments/assets/d8f5a84c-4dad-4236-aa3d-a951c18f4f57" />
+<br>
+_Figure 2: Example of a good adapter content metric, from sample ERR1797969 read 1. It displays a cumulative plot of the percentage of reads which the sequence library has seen each of the adapter sequences at each position._
