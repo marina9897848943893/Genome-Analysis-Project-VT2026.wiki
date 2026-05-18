@@ -224,3 +224,4 @@ The results are as follows:
 ```
 
 # Discussion
+As it can be seen from the results given above, there are no duplicates in any of the samples, and the majority of the reads were mapped.
