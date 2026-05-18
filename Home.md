@@ -61,7 +61,7 @@ The researchers proposed that nucleotide biosynthesis and carbohydrate metabolis
 * [Genome Comparison](Genome-Comparison)
 
 ## RNA-seq Analysis
-* [Quality Control and Reads Preprocessing](Quality-Control-Reads-Preprocessing)
+* [Quality Control and Reads Preprocessing](Quality-Control-and-Reads-Preprocessing)
 * [Mapping](Mapping)
 * [Post Mapping Analyses](Post-mapping)
 * [Read Counting](Read-Counting)
