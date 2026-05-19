@@ -67,6 +67,8 @@
 
 ### Differential expression analysis
 * Workshop on RNA-seq: https://nbisweden.github.io/workshop-RNAseq/1906/lab.html
+* How to interpret MA plots: https://biostatsquid.com/how-to-interpret-ma-plots/
+* Volcano Plots in Metabolomics & Proteomics - Interpretation, Cutoffs, and Best Practices: https://www.metwarebio.com/volcano-plot-metabolomics-proteomics-guide/
 
 
 ## Grade 4 questions
