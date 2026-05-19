@@ -16,9 +16,28 @@ The first thought was to create a Volcano plot, alongside with the MA plot, but 
 <br>
 <img width="567" height="670" alt="image" src="https://github.com/user-attachments/assets/ed8a1af2-a9a7-4730-9350-2095b0faef18" />
 <br>
-_Figure 1: MA plot - Each dot represents a gene. If the gene is not differentially expressed between the two conditions, then it's closer to the middle line. Otherwise, genes that are upregulated in serum conditions have a value of log2FC > 0 and genes that are downregulated, a value of log2FC < 0._ <br>
-<img width="512" height="509" alt="image" src="https://github.com/user-attachments/assets/d481900c-2569-4714-a79a-2689a3edc494" />
+_Figure 1: MA plot - Each dot represents a gene. If the gene is not differentially expressed between the two conditions, then it's closer to the middle line. Otherwise, genes that are upregulated in have a value of log2FC > 0 and genes that are downregulated, a value of log2FC < 0._ <br>
+<img width="562" height="559" alt="image" src="https://github.com/user-attachments/assets/d481900c-2569-4714-a79a-2689a3edc494" />
 <br>
-_Figure 2: Volcano plot - Genes on the right are upregulated in the serum and on the left are the downregulated ones._
+_Figure 2: Volcano plot - Genes on the right are upregulated and on the left are the downregulated ones._
+<br>
+# Biological interpretation
+To identify the gene names from the differential expression analysis .csv file, the .tsv file from the annotation of the assembled genome using the Prokka software, had to be used. This step was performed in UPPMAX using an R script, which can be found here: [Rscript interpretation](https://github.com/marina9897848943893/Genome-Analysis-Project-VT2026/blob/main/code/Interpretation_analysis.R)
+
+### Discussion
+Some of the genes that are upregulated in serum conditions are shown below: <br>
+
+|GeneID | baseMean | log2FoldChange | lfcSE | stat | pvalue | padj | ftype | length_bp | gene | EC_number | COG | product|
+|-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --|
+| PHJJKLOP_00035 | 14175.5994432833 | 4.30818415913793 | 0.0705655514655035 | 61.0522283134714 | 0 | 0 | CDS | 1545 | pbuO |   | COG2252 | Guanine/hypoxanthine permease PbuO|
+| PHJJKLOP_00044 | 781.722407750587 | 1.22967196075043 | 0.0894657942843575 | 13.7446045227302 | 5.48720726844464e-43 | 1.89707835585719e-42 | CDS | 648 |   |   |   | hypothetical protein|
+| PHJJKLOP_00074 | 22400.7723581867 | 4.36222223682918 | 0.0753582458348727 | 57.886462038777 | 0 | 0 | CDS | 321 |   |   |   | hypothetical protein|
+| PHJJKLOP_00085 | 2263.24205320351 | 2.3005823473503 | 0.0740077844277952 | 31.0856805826262 | 3.76105779841014e-212 | 4.3815591628171e-211 | CDS | 471 | crtK-2 |   | COG3476 | Tryptophan-rich protein TspO|
+| PHJJKLOP_00087 | 13344.8226507325 | 1.02503703152139 | 0.0685125275619755 | 14.9613080701796 | 1.31417313437072e-50 | 4.99319081764714e-50 | CDS | 201 | cspD |   | COG1278 | Cold shock protein CspD|
+| PHJJKLOP_00090 | 413.221459766894 | 1.089208567973 | 0.105623635525804 | 10.3121669932191 | 6.20853643965882e-25 | 1.64353298853568e-24 | CDS | 900 | czcD |   | COG1230 | Cadmium, cobalt and zinc/H(+)-K(+) antiporter|
+| PHJJKLOP_00136 | 675.126238235932 | 1.75717875444515 | 0.0911453302485803 | 19.278867602463 | 8.08266086366246e-83 | 4.32906737492046e-82 | CDS | 570 |   |   |   | hypothetical protein|
+| PHJJKLOP_00137 | 6358.61043367006 | 1.13465916643028 | 0.0561613991832433 | 20.2035416305801 | 9.11217953242651e-91 | 5.10896358054026e-90 | CDS | 1233 | pepS | 3.4.11.- | COG2309 | Aminopeptidase PepS|
+| PHJJKLOP_00146 | 18.3244853407014 | 2.57429543514713 | 0.502824341692821 | 5.11967146713789 | 3.06068377261073e-07 | 5.29386898624871e-07 | CDS | 1026 |   |   |   | hypothetical protein|
+
 
 
