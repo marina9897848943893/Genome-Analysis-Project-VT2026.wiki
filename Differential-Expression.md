@@ -196,4 +196,5 @@ To identify which genes are included in the results of the original paper, I use
 
 _Table 1: This dataset contains the common genes from the results of the original paper and my project._
 <br>
+
 The most important are the ones that are involved in de novo nucleotide biosynthesis (pyrK_2 anf purDB) and the man genes that encode a phosphotransferase system subunit (manZ_8, manP_2, manX_1 manX_2 and manX_3).
