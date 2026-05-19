@@ -36,51 +36,21 @@ It's worth noting that to be able to use the .gff output file from Prokka annota
 * -s no: library is not stranded-specific (no indication that it is)
 * -t CDS: count only features annotated as CDS (Prokka annotation denotes CDS - when -t gene was used the following differential expression analysis didn't work)
 * -i locus_tag: use that as gene ID
-<br> The output was one .txt file for each BAM file with the following contents (the sample numbers from 69-71 correspond to serum conditions and from 72-74 to rich medium (BH) conditions):
+<br> The output was one .txt file for each BAM file with the following contents. Below only the first 10 lines of the ERR1797969_counts.txt file are shown (the sample numbers from 69-71 correspond to serum conditions and from 72-74 to rich medium (BH) conditions):
 
 ```bash
 ERR1797969_counts.txt
-__no_feature	12600991
-__ambiguous	0
-__too_low_aQual	248742
-__not_aligned	220830
-__alignment_not_unique	0
-
-ERR1797970_counts.txt
-__no_feature	14165658
-__ambiguous	0
-__too_low_aQual	294230
-__not_aligned	232861
-__alignment_not_unique	0
-
-ERR1797971_counts.txt
-__no_feature	13532161
-__ambiguous	0
-__too_low_aQual	275043
-__not_aligned	231456
-__alignment_not_unique	0
-
-ERR1797972_counts.txt
-__no_feature	13393960
-__ambiguous	0
-__too_low_aQual	173965
-__not_aligned	188951
-__alignment_not_unique	0
-
-ERR1797973_counts.txt
-__no_feature	13355511
-__ambiguous	0
-__too_low_aQual	162928
-__not_aligned	179215
-__alignment_not_unique	0
-
-ERR1797974_counts.txt
-__no_feature	12097506
-__ambiguous	0
-__too_low_aQual	152187
-__not_aligned	164278
-__alignment_not_unique	0
+PHJJKLOP_00001	0
+PHJJKLOP_00002	0
+PHJJKLOP_00003	0
+PHJJKLOP_00004	0
+PHJJKLOP_00005	0
+PHJJKLOP_00006	0
+PHJJKLOP_00023	8318
+PHJJKLOP_00024	3853
+PHJJKLOP_00025	11282
+PHJJKLOP_00026	986
 ```
 
 ### Discussion
-The high no feature number is expected, since this approach is only counting the coding sequences (CDS), and the data is usable for further differential expression analysis.
+This file consists of identified coding sequences (CDS), and the data is usable for further differential expression analysis.
