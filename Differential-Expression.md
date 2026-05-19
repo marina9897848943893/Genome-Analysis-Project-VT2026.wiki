@@ -42,6 +42,7 @@ Some of the genes that are upregulated in serum conditions are shown below: <br>
 
 _Table 1. First ten lines of .csv annotated file that contains the upregulated genes in serum._
 <br>
+
 Below, the same results from the original paper are shown: <br>
 |Synonym | Chromosome/Plasmid | Name | Product | Fold HSerum/BHI RNA-Seqa | q HSerum/BHI RNA-Seqb|
 |-- | -- | -- | -- | -- | --|
@@ -56,6 +57,7 @@ Below, the same results from the original paper are shown: <br>
 |EfmE745_01667 | Chromosome | corA_2 | Magnesium transport protein CorA | 175.33 | 0|
 |EfmE745_00732 | Chromosome | chbC | N,N'-diacetylchitobiose permease IIC component | 173.50 | 0|
 <br>
-_Table 2. First ten lines of the file that contains the upregulated genes in serum taken from the additional files of the original paper. "Additional file 4. E745 genes that exhibited significant (q<0.001 and fold-change>2) differential expression in human serum, as determined by RNA-Seq."_
+_Table 2. First ten lines of the file that contains the upregulated genes in serum taken from the additional files of the original paper._ <br>
+_Additional file 4. E745 genes that exhibited significant (q<0.001 and fold-change>2) differential expression in human serum, as determined by RNA-Seq."_
 
 
