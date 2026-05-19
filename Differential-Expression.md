@@ -44,6 +44,7 @@ _Table 1. First ten lines of .csv annotated file that contains the upregulated g
 <br>
 
 Below, the same results from the original paper are shown: <br>
+
 |Synonym | Chromosome/Plasmid | Name | Product | Fold HSerum/BHI RNA-Seqa | q HSerum/BHI RNA-Seqb|
 |-- | -- | -- | -- | -- | --|
 |EfmE745_01939 | Chromosome | purL | Phosphoribosylformylglycinamidine synthase 2 | 422.56 | 0 |
@@ -56,8 +57,9 @@ Below, the same results from the original paper are shown: <br>
 |EfmE745_01664 | Chromosome | gspA_1 | General stress protein A | 196.00 | 0|
 |EfmE745_01667 | Chromosome | corA_2 | Magnesium transport protein CorA | 175.33 | 0|
 |EfmE745_00732 | Chromosome | chbC | N,N'-diacetylchitobiose permease IIC component | 173.50 | 0|
-<br>
+
+
 *Table 2. First ten lines of the file that contains the upregulated genes in serum taken from the additional files of the original paper.*
-<br>
-*Additional file 4. E745 genes that exhibited significant (q<0.001 and fold-change>2) differential expression in human serum, as determined by RNA-Seq.*
+
+*Additional file 4. E745 genes that exhibited significant (q&lt;0.001 and fold-change&gt;2) differential expression in human serum, as determined by RNA-Seq.*
 
