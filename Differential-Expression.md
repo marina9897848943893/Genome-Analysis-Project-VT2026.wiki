@@ -67,8 +67,8 @@ Below, the same results from the original paper are shown: <br>
 To identify which genes are included in the results of the original paper, I used this R script in Rstudio: [Common genes](https://github.com/marina9897848943893/Genome-Analysis-Project-VT2026/blob/main/code/Differences_original_project.R)
 <br> This shows that 124 genes from my dataset are also identified as upregulated in the original study: <br>
 
-|A/A|Common genes||A/A|Common genes||A/A|Common genes||A/A|Common genes|
-|:-:|------------||:-:|------------||:-:|------------||:-:|------------|
+|A/A|Common genes|A/A|Common genes|A/A|Common genes|A/A|Common genes|
+|:-:|------------|:-:|------------|:-:|------------|:-:|------------|
 |1|pbuO|32|dapA|63|phoR_2|94|pyrR|
 |2|mecA|33|dapB|64|phoP|95|fhs1|
 |3|spxA_1|34|asd|65|yfiY|96|cysK|
@@ -104,4 +104,4 @@ To identify which genes are included in the results of the original paper, I use
 _Table 1: This dataset contains the common genes from the results of the original paper and my project._
 <br>
 
-The most important are the ones that are involved in de novo nucleotide biosynthesis (pyrK_2 anf purDB) and the man genes that encode a phosphotransferase system subunit (manZ_8, manP_2, manX_1 manX_2 and manX_3).
+The most important genes are the ones that are involved in de novo nucleotide biosynthesis (pyrK_2 anf purDB) and the man genes that encode a phosphotransferase system subunit (manZ_8, manP_2, manX_1 manX_2 and manX_3).
