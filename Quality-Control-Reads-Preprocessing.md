@@ -24,8 +24,8 @@ The quality reports of the already trimmed paired-end samples (both read 1 and r
 <br>
 <img width="739" height="553" alt="image" src="https://github.com/user-attachments/assets/ab953dc5-6dac-4c19-b00a-cd57fa9f11b3" />
 <br>
-_Figure 1: Example of a good per-base sequence quality metric, from sample ERR1797969 read 1. The backgroud y-axis represent the quality based on the colors. Very good quality is denoted with green, reasonable quality with orange and poor quality with red._
+_Figure 1. Example of a good per-base sequence quality metric, from sample ERR1797969 read 1. The backgroud y-axis represent the quality based on the colors. Very good quality is denoted with green, reasonable quality with orange and poor quality with red._
 <br>
 <img width="740" height="558" alt="image" src="https://github.com/user-attachments/assets/d8f5a84c-4dad-4236-aa3d-a951c18f4f57" />
 <br>
-_Figure 2: Example of a good adapter content metric, from sample ERR1797969 read 1. It displays a cumulative plot of the percentage of reads which the sequence library has seen each of the adapter sequences at each position._
+_Figure 2. Example of a good adapter content metric, from sample ERR1797969 read 1. It displays a cumulative plot of the percentage of reads which the sequence library has seen each of the adapter sequences at each position._
