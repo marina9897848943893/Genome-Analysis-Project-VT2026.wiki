@@ -16,10 +16,10 @@ The first thought was to create a Volcano plot, alongside with the MA plot, but 
 <br>
 <img width="567" height="670" alt="image" src="https://github.com/user-attachments/assets/ed8a1af2-a9a7-4730-9350-2095b0faef18" />
 <br>
-_Figure 1: MA plot - Each dot represents a gene. If the gene is not differentially expressed between the two conditions, then it's closer to the middle line. Otherwise, genes that are upregulated in have a value of log2FC > 0 and genes that are downregulated, a value of log2FC < 0._ <br>
+_Figure 1. MA plot - Each dot represents a gene. If the gene is not differentially expressed between the two conditions, then it's closer to the middle line. Otherwise, genes that are upregulated in have a value of log2FC > 0 and genes that are downregulated, a value of log2FC < 0._ <br>
 <img width="562" height="559" alt="image" src="https://github.com/user-attachments/assets/d481900c-2569-4714-a79a-2689a3edc494" />
 <br>
-_Figure 2: Volcano plot - Genes on the right are upregulated and on the left are the downregulated ones._
+_Figure 2. Volcano plot - Genes on the right are upregulated and on the left are the downregulated ones._
 <br>
 # Biological interpretation
 To identify the gene names from the differential expression analysis .csv file, the .tsv file from the annotation of the assembled genome using the Prokka software, had to be used. This step was performed in UPPMAX using an R script, which can be found here: [Rscript interpretation](https://github.com/marina9897848943893/Genome-Analysis-Project-VT2026/blob/main/code/Interpretation_analysis.R)
