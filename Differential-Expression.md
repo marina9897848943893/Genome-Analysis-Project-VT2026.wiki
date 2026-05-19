@@ -38,6 +38,24 @@ Some of the genes that are upregulated in serum conditions are shown below: <br>
 | PHJJKLOP_00136 | 675.126238235932 | 1.75717875444515 | 0.0911453302485803 | 19.278867602463 | 8.08266086366246e-83 | 4.32906737492046e-82 | CDS | 570 |   |   |   | hypothetical protein|
 | PHJJKLOP_00137 | 6358.61043367006 | 1.13465916643028 | 0.0561613991832433 | 20.2035416305801 | 9.11217953242651e-91 | 5.10896358054026e-90 | CDS | 1233 | pepS | 3.4.11.- | COG2309 | Aminopeptidase PepS|
 | PHJJKLOP_00146 | 18.3244853407014 | 2.57429543514713 | 0.502824341692821 | 5.11967146713789 | 3.06068377261073e-07 | 5.29386898624871e-07 | CDS | 1026 |   |   |   | hypothetical protein|
+|PHJJKLOP_00150 | 47.8277206802427 | 2.39951249741112 | 0.305786720451024 | 7.84701341468307 | 4.26061693310856e-15 | 9.27055748381325e-15 | CDS | 447 |   |   |   | hypothetical protein|
 
+_Table 1. First ten lines of .csv annotated file that contains the upregulated genes in serum._
+<br>
+Below, the same results from the original paper are shown: <br>
+|Synonym | Chromosome/Plasmid | Name | Product | Fold HSerum/BHI RNA-Seqa | q HSerum/BHI RNA-Seqb|
+|-- | -- | -- | -- | -- | --|
+|EfmE745_01939 | Chromosome | purL | Phosphoribosylformylglycinamidine synthase 2 | 422.56 | 0 |
+|EfmE745_01937 | Chromosome | purM | Phosphoribosylformylglycinamidine cyclo-ligase | 322.70 | 0|
+|EfmE745_01935 | Chromosome | purH | Bifunctional purine biosynthesis protein PurH | 287.82 | 0|
+|EfmE745_01934 | Chromosome | purD | Phosphoribosylamine--glycine ligase | 266.60 | 0|
+|EfmE745_01936 | Chromosome | purN | Phosphoribosylglycinamide formyltransferase | 260.33 | 0|
+|EfmE745_01881 | Chromosome | - | hypothetical protein | 202.95 | 0|
+|EfmE745_01665 | Chromosome | gspA_2 | General stress protein A | 197.50 | 0|
+|EfmE745_01664 | Chromosome | gspA_1 | General stress protein A | 196.00 | 0|
+|EfmE745_01667 | Chromosome | corA_2 | Magnesium transport protein CorA | 175.33 | 0|
+|EfmE745_00732 | Chromosome | chbC | N,N'-diacetylchitobiose permease IIC component | 173.50 | 0|
+<br>
+_Table 2. First ten lines of the file that contains the upregulated genes in serum taken from the additional files of the original paper. "Additional file 4. E745 genes that exhibited significant (q<0.001 and fold-change>2) differential expression in human serum, as determined by RNA-Seq."_
 
 
