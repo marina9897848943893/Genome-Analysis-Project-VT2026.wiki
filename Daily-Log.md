@@ -64,5 +64,5 @@
 ||Now I'll continue with the interpretation of the RNA-seq steps and writing the wiki|
 |19/05|Had to remove adapters and cut sequences from the tn-seq data before doing the analysis|
 ||Also trimming needs to be done because it's included in the basic analyses|
-||To be able to find the adapters, I needed to run _"module load Trimmomatic"_, then _"dirname $(which trimmomatic)"_ and the given directory was _"/sw/arch/eb/software/Trimmomatic/0.39-Java-17/bin"_|
+||To be able to find the adapters, I needed to run _"module load Trimmomatic"_, then _"dirname $(which trimmomatic)"_ and the given directory was _"/sw/arch/eb/software/Trimmomatic/0.39-Java-17/bin"_, so the adapters leave under: _"/sw/arch/eb/software/Trimmomatic/0.39-Java-17/adapters"_|
 |20/05|I still get different results from the ones on the paper|
