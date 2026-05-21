@@ -1,5 +1,5 @@
 # Mapping of RNA sequences to the assembled _E. faecium_ genome
-The alignment step (also known as mapping) of the already trimmed sequences for both rich medium (BH) and serum conditions to the assembled genome of _E. faecium_ strain E745 that was done at part 1 of this project, was performed with the BWA software and the following commands:
+The alignment step (also known as mapping) of the already trimmed sequences for both rich medium (BH) and serum conditions to the assembled genome of _E. faecium_ strain E745 that was done at the first part of this project, was performed with the BWA software and the following commands:
 
 ```bash
 ##BH##
@@ -224,5 +224,5 @@ The results are as follows:
 ```
 
 ### Discussion
-As it can be seen from the results given above, the percentages of the mapped reads are relatively high, varying from 98.3 to 98.7%, which indicates that the majority of each sequence matched well on the reference genome. Generally, high mapping percentages indicate a high-quality reference genome and clean sequencing reads.
+As it can be seen from the results given above, the percentages of the mapped reads are relatively high, varying from 98.3% to 98.7%, which indicates that the majority of each sequence matched well on the reference genome. Generally, high mapping percentages indicate a high-quality reference genome and clean sequencing reads.
 <br> Moreover, the high percentages of the properly paired metric, state that these samples align with the largest contig of the reference genome, namely the entire chromosome, in proper orientation and distance. <br> Additionally, there are no duplicates in any of the samples. <br> Generally, these metrics indicate that the reads are clean, the genome assembly was relatively good and the BAM files are of high quality.
