@@ -26,14 +26,13 @@
 |:-:|---------|--------|:------------:|:---------:|:---------------:|:---------------:|:----:|
 |**1**|Quality control <u>Illumina</u> on <u>raw BH</u> sequences|FastQC|10min|11min|10/05|08/05|**Done**|
 |**2**|Quality control <u>Illumina</u> on <u>raw serum</u> sequences|FastQC|10min|11min|10/05|08/05|**Done**|
-|**3**|Reads preprocessing <u>Illumina BH</u>|Trimmomatic|50min/file|-|10/05|08/05|_Unneeded (already trimmed sequences)_|
-|**4**|Reads preprocessing <u>Illumina serum</u>|Trimmomatic|50min/file|-|10/05|08/05|_Unneeded (already trimmed sequences)_|
-|**5**|Quality control <u>Illumina</u> on <u>trimmed BH</u> sequences|FastQC|10min|8min|10/05|08/05|**Done**|
-|**6**|Quality control <u>Illumina</u> on <u>trimmed serum</u> sequences|FastQC|10min|7min|10/05|08/05|**Done**|
-|**7**|Aligner - Mapping of <u>paired trimmed BH</u> reads to assembled genome|BWA|15-30min|43min _(mapping & converting to BAM)_|11/05|11/05 _compulsory_|**Done**|
-|**8**|Aligner - Mapping of <u>paired trimmed serum</u> reads to assembled genome|BWA|15-30min|39min _(mapping & converting to BAM)_|11/05|11/05 _compulsory_|**Done**|
-|**9**|Post-mapping analyses: Convert SAM to BAM & sort & index BAM files|SAMtools|30min|15min <br> _(only sorting & indexing)_|12/05|11/05 _compulsory_|**Done**|
-|**10**|Read counting (features) <u>BH</u>|Htseq|10min-7h|55min|13/05|13/05|**Done**|
+|**3**|Reads preprocessing <u>Illumina BH and serum</u>|Trimmomatic|50min/file|1h33min|19/05|08/05|**Done** _(Used already trimmed sequences for all downstream analyses)_|
+|**4**|Quality control <u>Illumina</u> on <u>trimmed BH</u> sequences|FastQC|10min|8min|10/05|08/05|**Done**|
+|**5**|Quality control <u>Illumina</u> on <u>trimmed serum</u> sequences|FastQC|10min|7min|10/05|08/05|**Done**|
+|**6**|Aligner - Mapping of <u>paired trimmed BH</u> reads to assembled genome|BWA|15-30min|43min _(mapping & converting to BAM)_|11/05|11/05 _compulsory_|**Done**|
+|**7**|Aligner - Mapping of <u>paired trimmed serum</u> reads to assembled genome|BWA|15-30min|39min _(mapping & converting to BAM)_|11/05|11/05 _compulsory_|**Done**|
+|**8**|Post-mapping analyses: Convert SAM to BAM & sort & index BAM files|SAMtools|30min|15min <br> _(only sorting & indexing)_|12/05|11/05 _compulsory_|**Done**|
+|**9**|Read counting (features) <u>BH</u>|Htseq|10min-7h|55min|13/05|13/05|**Done**|
 |**10**|Read counting (features) <u>Serum</u>|Htseq|10min-7h|59min|13/05|13/05|**Done**|
 |**11**|Differential expression analysis (comparison of BHI medium & heat-inactivated serum)|DESeq2|few min|24sec <br> _(analysis & interpretation)_|14/05|19/05 _compulsory_|**Done**|
 |**12**|Single nucleotide polymorphisms (SNPs) calling (**extra analysis**)|BCFtools|30min|--|11/05|19/05 _compulsory_|_Omitted (due to time constraints)_|
