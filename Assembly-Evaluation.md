@@ -92,5 +92,5 @@ _Figure 2. Resulting dotplot of the comparison between E. faecium assembled cont
 Every dot or line represents a region of similarity between the two sequences. <br>
 The comparison using relaxed filtering resulted in scattered alignment patterns with a couple of continuous diagonal lines, which suggest conserved aligned regions. The scatterdots are likely due to the fragmented assembly of the _E. faecium_ contigs. <br>
 In contrast, the 1‑to‑1 filter resulted in a few diagonal lines, which indicate that the query sequence aligns in the same order/orientation as the reference one. <br>
-Together, the two plots show that the overall structure of the assembly is highly consistent with the reference.
+Together, the two plots show that the overall structure of the assembly is highly consistent with the reference. <br>
 _(see References page)_
