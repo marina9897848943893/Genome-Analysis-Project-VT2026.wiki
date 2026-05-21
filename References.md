@@ -83,6 +83,15 @@
 
 ## Grade 4 questions
 
+### Reads quality control
+* Should I remove PCR duplicates from my RNA-seq data: https://dnatech.ucdavis.edu/faqs/should-i-remove-pcr-duplicates-from-my-rna-seq-data
+* FastQC Tutorial and FAQ from Michigan State University: https://rtsf.natsci.msu.edu/genomics/technical-documents/fastqc-tutorial-and-faq.aspx
+* Introduction to RNA-Seq using high-performance computing: https://hbctraining.github.io/Intro-to-rnaseq-hpc-salmon/lessons/qc_fastqc_assessment.html
+* FastQC tutorial: https://rtsf.natsci.msu.edu/sites/_rtsf/assets/File/FastQC_TutorialAndFAQ_080717.pdf
+* Per-tile sequence quality FastQC documentation: https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/12%20Per%20Tile%20Sequence%20Quality.html
+* Sequence length distribution FastQC documentation:
+https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/7%20Sequence%20Length%20Distribution.html
+
 ### Genome and metagenome assembly
 * Moeckel, C., Mareboina, M., Konnaris, M. A., Chan, C. S. Y., Mouratidis, I., Montgomery, A., Chantzi, N., Pavlopoulos, G. A., & Georgakopoulos-Soares, I. (2024). A survey of k-mer methods and applications in bioinformatics. Computational and structural biotechnology journal, 23, 2289–2303. https://doi.org/10.1016/j.csbj.2024.05.025
 * Bioinformatics tutorial: https://mpop.gitbook.io/bioinformatics-tutorials/bioinformatics-tutorials/k-mers-in-genome-assembly
