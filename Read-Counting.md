@@ -31,11 +31,11 @@ done
 
 ### Discussion
 It's worth noting that to be able to use the .gff output file from Prokka annotation, it must not contain nucleotide sequences, thus the fasta file that is appended at the end of the .gff file needed to be manually removed, to use this tool. <br> Additionally, the meaning of the options used here are the following:
-* -f bam: input file is BAM
-* -r pos: reads are sorted by genomic position (thus the sorting of the BAM files)
-* -s no: library is not stranded-specific (no indication that it is)
-* -t CDS: count only features annotated as CDS (Prokka annotation denotes CDS - when -t gene was used the following differential expression analysis didn't work)
-* -i locus_tag: use that as gene ID
+* ```-f bam``` input file is BAM
+* ```-r pos``` reads are sorted by genomic position (thus the sorting of the BAM files)
+* ```-s no``` library is not stranded-specific (no indication that it is)
+* ```-t CDS``` count only features annotated as CDS (Prokka annotation denotes CDS - when -t gene was used the following differential expression analysis didn't work)
+* ```-i locus_tag``` use that as gene ID
 <br> The output was one .txt file for each BAM file with the following contents. Below only the first 10 lines of the ERR1797969_counts.txt file are shown (the sample numbers from 69-71 correspond to serum conditions and from 72-74 to rich medium (BH) conditions):
 
 ```bash
