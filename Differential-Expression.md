@@ -65,7 +65,8 @@ Below, the same results from the original paper are shown: <br>
 
 <br>
 To identify which genes are included in the results of the original paper, I used this R script in Rstudio: [Common genes](https://github.com/marina9897848943893/Genome-Analysis-Project-VT2026/blob/main/code/Differences_original_project.R)
-<br> This shows that 124 genes from my dataset are also identified as upregulated in the original study: <br>
+<br> This shows that 124 genes from my dataset are also identified as upregulated in the original study: <br> <br>
+
 
 |A/A|Common genes|A/A|Common genes|A/A|Common genes|A/A|Common genes|
 |:-:|------------|:-:|------------|:-:|------------|:-:|------------|
