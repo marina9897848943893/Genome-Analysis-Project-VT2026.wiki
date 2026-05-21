@@ -18,6 +18,7 @@
 * SAMtools manual: https://samtools.org/how-can-you-convert-a-sam-file-into-a-bam-file/
 * HTSeq manual: https://htseq.readthedocs.io/en/release_0.9.1/count.html#count
 * DESeq2 manual: https://rdrr.io/bioc/DESeq2/man/
+* Trimmomatic manual: http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf
 
 ## Genome assembly and analysis
 ### Quality control
