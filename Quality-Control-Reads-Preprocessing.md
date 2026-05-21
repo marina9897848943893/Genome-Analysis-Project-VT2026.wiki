@@ -29,3 +29,30 @@ _Figure 1. Example of a good per-base sequence quality metric, from sample ERR17
 <img width="740" height="558" alt="image" src="https://github.com/user-attachments/assets/d8f5a84c-4dad-4236-aa3d-a951c18f4f57" />
 <br>
 _Figure 2. Example of a good adapter content metric, from sample ERR1797969 read 1. It displays a cumulative plot of the percentage of reads which the sequence library has seen each of the adapter sequences at each position._
+
+# Trimming of raw sequences
+Since trimming was considered in the basic analyses of this project, the trimming of the raw sequences of both rich medium (BH) and serum conditions was done with the Trimmomatic software and the following parameters:
+```bash
+  trimmomatic PE -threads 1 -phred33 \
+    "$READ1" "$READ2" \
+    "$OUT_P1" "$OUT_U1" \
+    "$OUT_P2" "$OUT_U2" \
+    ILLUMINACLIP:/sw/arch/eb/software/Trimmomatic/0.39-Java-17/adapters/TruSeq3-PE.fa:2:30:10 \
+    SLIDINGWINDOW:4:15 \
+    MINLEN:36
+```
+
+### Discussion
+After examining the report of the raw sequences for both conditions, the main thing that needed to be removed were the adapters. This is one is done using the ```ILLUMINACLIP``` function and specifically the adapter paired-end file ```TruSeq3-PE.fa```, which was obtained directly from the Trimmomatic installation on the UPPMAX environment, using the following commands:
+```bash
+$ module load Trimmomatic
+$ dirname $(which trimmomatic)
+/sw/arch/eb/software/Trimmomatic/0.39-Java-17/bin
+$ cd /sw/arch/eb/software/Trimmomatic/0.39-Java-17
+$ ls
+adapters  bin  easybuild  LICENSE  trimmomatic-0.39.jar
+$ cd adapters
+$ ls
+NexteraPE-PE.fa  TruSeq2-PE.fa  TruSeq2-SE.fa  TruSeq3-PE-2.fa  TruSeq3-PE.fa  TruSeq3-SE.fa
+```
+The ```TruSeq3-PE.fa``` adapter set was used 
