@@ -1,14 +1,92 @@
-# Reads quality control 
-### 1. How is the quality of your data?
-### 2. What can generate the “fails” in FastQC that you observe in your data? Can these cause any problems during subsequent analyses?
+# Reads quality control (RNA-seq analysis)
 
+### 1. How is the quality of your data?
+As far as the raw reads go, all the rich medium (BH) reads1 display warnings in:
+* Per tile sequence quality
+* Per base sequence content
+* Overrepresented sequences 
+
+And fails in:
+* Sequence duplication levels
+* Adapter content
+
+The reads2 of the BH conditions, display warnings only for the overreprsented sequences. But they display fails in:
+* Per base sequence content
+* Sequence duplication levels
+* Adapter content
+
+The raw serum read1 display warnings only for the per tile sequence quality, but they display fails in:
+* Per base sequence content
+* Per sequence GC content
+* Sequence duplication levels
+* Overrepresented sequences 
+* Adapter content
+
+And the reads2 of the serum conditions display only fails in:
+* Per base sequence content
+* Per sequence GC content
+* Sequence duplication levels
+* Overrepresented sequences 
+* Adapter content
+
+Thus, we can explicitly state that the quality of the raw reads is not optimal for any downstream analyses. <br>
+The already trimmed samples, on the other hand, can be used as is for any further analyses, as their quality reports show that the overall sequence quality is high enough and no further trimming is required. <br>
+To be more precise, even though they display some warnings as well, all samples showed the per-base sequence quality high across the full read length, as well as, succeeded on basic statistics and adapter sequences metric. These kind of warnings are expected in RNA-seq datasets and do not necessarily indicate poor sequencing quality. <br>
+The most important metrics to look out for, is the per-base sequence quality, as it provides the distribution of quality scores across all bases at each position in the reads, as well as, the adapter content, to remove any risk for contaminations. <br>
+Generally, reads are often trimmed to remove low-quality bases or adapter sequences. Therefore, these samples on both rich medium (BH) and serum conditions, do not any affect downstream analyses and so the trimmed reads are suitable for further processing. Nonetheless, since trimming is a compulsory analysis for this project, it needed to be done on the raw reads of both experimental conditions samples. But I still chose to proceed the RNA-seq analyses with the given-already-trimmed ones, to ensure good quality and results as close to the original paper's.
+
+### 2. What can generate the “fails” in FastQC that you observe in your data? Can these cause any problems during subsequent analyses?
+In RNA-seq data errors, warnings or fails, are often expected and biological. In the RNA-seq data of this project, errors can be due to:
+* Per tile sequence quality: A good result, as per the FastQC documentatio, is a blue plot all over. While, a few warnings may appear, generally this error is ignored when a small number of tiles are affected (2-4 in this case).
+* Per base sequence content: This gives an error for RNA-seq data very often, as the first 10-12 bases result from the hexamer priming, which happens during RNA-seq library preparation.
+* Per sequence GC content: In RNA-seq data there may be a greater or lesser distribution of mean GC content among transcripts. This can lead to the plot being wider or narrower than an idealized-theoritical normal distribution, which is why FastQC may assign a warning to it.
+* Sequence length distribution: Errors in this metric can be ignored, as reads may have different lengths.
+* Sequence duplication levels: In RNA-seq, some	very highly abundant transcripts and some lowly	abundant ones can appear. Therefore, one can expect duplicate reads	for the high abundance	transcripts, and FastQC can give an error for it, even though the duplication is expected in cases like this one.
+* Overrepresented sequences: Unlike DNA-seq, RNA expression varies, and short transcripts and very highly expressed transcripts, can create "natural duplicate" fragments. The normal practice for RNA-seq data, is to not remove PCR duplicates, as their removal would distort the data. However, de-duplification can be helpful in some cases, but only when using unique molecular identifiers (UMIs).
+
+The above errors won't probably cause any probelms on the following downstream analyses, as long as the per base sequence quality and the adapter content metrics have succeeded.
 
 # Reads preprocessing 
-### 1. How many reads have been discarded after trimming? 
-### 2. How can this affect your future analyses and results? 
-### 3. How is the quality of your data after trimming? 
-### 4. What quality threshold did you choose for the leading/trailing/slidingwindow parameters, and why?
 
+### 1. How many reads have been discarded after trimming? 
+The number of reads that have been discarded after trimming, along with the percentage, can be found in the .out file of the corresponding slurm job. 
+
+|Sample|Condition|Input Pairs|Dropped Pairs|% Dropped|
+|------|---------|-----------|-------------|---------|
+|ERR1797969 | Serum|25,937,368 | 1,070,765 | 4.13%|
+ERR1797970 |Serum| 26,634,380 | 1,210,818 | 4.55%|
+ERR1797971 | Serum|27,609,615 | 1,545,835 | 5.60%|
+|ERR1797972 | BH|27,078,884 | 1,357,220 | 5.01%|
+|ERR1797973 |BH| 23,953,340 | 923,331 | 3.85%|
+|ERR1797974 | BH|23,240,177 | 1,080,091 | 4.65%|
+
+### 2. How can this affect your future analyses and results? 
+Usually, removing low‑quality reads, contaminated with adapters, or even very short ones, leads to improvement of mapping accuracy and to reduced noise when doing differential expression analyses. However, trimming also reduces the total number of usable reads, but in this case only ~4–6% of reads were discarded, which is unlikely to negatively impact the following downstream analyses.
+
+### 3. How is the quality of your data after trimming? 
+Similar to the given-already-trimmed sequences, thw overall sequence quality is high.
+More specifically, all samples showed the per-base sequence quality high across the full read length, as well as, succeeded on basic statistics and adapter sequences metric. As also stated above, even though some metrics, like per tile sequence quality, overrepresented sequences and sequence duplication levels, showed warnings, these are expected in RNA-seq datasets and do not necessarily indicate poor sequencing quality.
+
+### 4. What quality threshold did you choose for the leading/trailing/slidingwindow parameters, and why?
+The parameters I chose for the trimming were the following (this information can also be found on the wiki page [QC and preprocessing](https://github.com/marina9897848943893/Genome-Analysis-Project-VT2026/wiki/Quality-Control-Reads-Preprocessing) ):
+```bash
+  trimmomatic PE -threads 1 -phred33 \
+    "$READ1" "$READ2" \
+    "$OUT_P1" "$OUT_U1" \
+    "$OUT_P2" "$OUT_U2" \
+    ILLUMINACLIP:/sw/arch/eb/software/Trimmomatic/0.39-Java-17/adapters/TruSeq3-PE.fa:2:30:10 \
+    SLIDINGWINDOW:4:15 \
+    MINLEN:36
+```
+The use of these exact parameters were:
+* ```PE```: paired-end sequences
+* ```phred33```: standard Sanger format (```phred64``` is an older Illumina format and no longer used)
+* ```ILLUMINACLIP```: cuts adapters
+* ```TruSeq3-PE.fa```: paired-end adapter set
+* ```SLIDINGWINDOW:4:15```: removes low-quality bases, while preserving high-quality sequence
+* ```MINLEN:36```: minimum read length threshold, used to discard very short reads
+
+The above paremeters were selected to ensure that only minimal and necessary trimming would happen, so that the 'biological information' is preserved but with high quality.
 
 # Genome and Metagenome Assembly 
 ### 1. What information can you get from the plots and reports given by the assembler (if you get any)? 
@@ -23,7 +101,7 @@ Canu assembler generates extensive intermediate files, organized by its three ma
 <br> _(all infomartion regarding this are taken from the software's manual - see References page)_
 
 ### 3. How many contigs do you expect? How many do you obtain? 
-While in the study they originally found 15 contigs including one contig covering the entire 2.77 Mbp chromosome, and after discarding the ones with low-coverage, they were left with 10 contigs, I obtained 10 contigs including the large one that covers almost the entire chromosome. <br> However; ????
+While in the study they originally found 15 contigs including one contig covering the entire 2.77 Mbp chromosome, and after discarding the ones with low-coverage, they were left with 10 contigs, I obtained 10 contigs including the large one that covers almost the entire chromosome. <br> However, some of the idenitified contigs corresponded to the same plasmids as other, which is a signal of fragmented assembly.
 
 ### 4. Do you expect the same result between different assemblers, for the same data? If you tried different assemblers, what differences do you see in the result and why do you think that is?
 Different assemblers lead to different results, possibly due to different algorithms. For example, during this project I have also used the SPAdes assembler, which lead to different results compared to Canu assembler, including the number of the contigs, their length and coverage, as well as different values of the assembly metrics. This is possibly because Canu uses the Overlap-Layout-Consensus (OLC) algorithm, which is optimized for long reads, whereas SPAdes uses multi-k-mer De Bruijn graph.
@@ -37,12 +115,29 @@ Some assemblers, including Canu, implement a correction phase, which aims in imp
 
 # Assembly evaluation 
 ### 1. How does your assembly compare with the reference assembly? What could have caused the differences?
-??
+QUAST analysis alone wasn't enough to answer this question. Therefore, MUMmerplot analysis needed to be done on the assembled genome with the reference one, taken from NCBI website _(see References page)_. <br> Both relaxed filtering and more strict 1-to-1 filtering were applied, to explore different levels of sequence similarity _(the code can be found here: [MUMmerplot assembled vs reference](https://github.com/marina9897848943893/Genome-Analysis-Project-VT2026/blob/main/code/MUMmerplot_reference_assembled.sh). <br>
+
+As also stated in the corresponding wiki page ([Assembly evaluation](https://github.com/marina9897848943893/Genome-Analysis-Project-VT2026/wiki/Assembly-Evaluation)), this approach resulted in the following two dotplots: <br>
+<img width="600" height="600" alt="assembled_vs_reference_relaxed" src="https://github.com/user-attachments/assets/ffde270a-4859-48d3-92e7-4c4f8dc037ca" />
+<br>
+_Figure 1. Resulting dotplot of the comparison between E. faecium assembled contigs and E. faecium reference genome with the relaxed filtering_
+<br>
+
+<img width="600" height="600" alt="assembled_vs_reference_1to1" src="https://github.com/user-attachments/assets/ccf23086-9420-4d20-b8dc-5fb4ea76eb33" />
+
+_Figure 2. Resulting dotplot of the comparison between E. faecium assembled contigs and E. faecium reference genome with the 1-1 filtering_ 
+<br>
+
+Every dot or line represents a region of similarity between the two sequences. <br>
+The comparison using relaxed filtering resulted in scattered alignment patterns with a couple of continuous diagonal lines. These diagonal lines suggest conserved aligned regions. The scatterdots are likely due to the fragmented assembly of the _E. faecium_ contigs. <br>
+In contrast, the 1‑to‑1 filter resulted in a few diagonal lines, which indicate that the query sequence aligns in the same order/orientation as the reference one. <br>
+Together, the two plots show that the overall structure of the assembly is highly consistent with the reference. 
 
 ### 2. Do you think your assembly is better/worse than the public one? 
-Based on the quality metrics shown on the report that is included in the _Results_ folder, my assembly can be considered good. While I successfully identified the plasmids shown in the original paper, as well as the largest contig that covers the majority of the chromosome, there were some differences in plasmid contig lengths between my assembly and in the original study. This might be because some contigs align to the same plasmids and some contigs were aligned to the same plasmids, which is an indication of a small fragmentation in the assembly.
+Based on the quality metrics shown on the Quast report that is included in the _Results_ folder, my assembly can be considered good. While I successfully identified the plasmids shown in the original paper, as well as the largest contig that covers the majority of the chromosome, there were some differences in plasmid contig lengths between my assembly and in the original study. This might be because some contigs align to the same plasmids and some contigs were aligned to the same plasmids, which is an indication of a small fragmentation in the assembly.
 
 # Annotation
+
 ### 1. What types of features are detected by the software? Would you trust the prediction of some features over others and why? 
 Prokka software detected the following:
 ```bash
