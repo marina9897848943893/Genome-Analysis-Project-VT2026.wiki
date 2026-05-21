@@ -39,3 +39,52 @@ busco -i /home/marinky/Genome-Analysis-Project-VT2026/results/Genome_Assembly/Pa
 
 ### Discussion
 The results provided by BUSCO, _(see results folder)_ indicate that this assembly has a high level of completeness, with 98.4% of conserved single-copy orthologs identified as complete. The vast majority of the identified orthologs were present as single-copy genes (96.8%), while only a small fraction (1.6%) were duplicated. Additionally, only 1.6% of the genes were fragmented and no genes were missing. <br> BUSCO software also reports for the percentage of gaps, here 0% and the N50 assembly metric, again 2, thus confirming the Quast outcomes, that this is a higly contiguous assembly.
+
+# Comparison of _E. faecium_ assembled genome with the _E. faecalis_ reference genome
+QUAST analysis alone wasn't enough to answer the corresponding grade 4 questions, specifically the first one: [Grade 4 questions](https://github.com/marina9897848943893/Genome-Analysis-Project-VT2026/wiki/Grade-4-Questions). <br>
+Therefore, MUMmerplot analysis needed to be done on the assembled genome with the reference one, taken from NCBI website _(see References page)_. <br> Both relaxed filtering and more strict 1-to-1 filtering were applied, to explore different levels of sequence similarity. <br> The commands used are the following:
+```bash
+# Paths
+REF_ASSEMBLED=/home/marinky/Genome-Analysis-Project-VT2026/results/Genome_Assembly/PacBio/Canu-assembly-PacBio/E.faeciumE745.contigs.fasta
+QUERY_NCBI=/home/marinky/Genome-Analysis-Project-VT2026/results/Genome_Assembly/E_faecium/GCF_001750885.1_ASM175088v1_genomic.fna
+OUTDIR=/home/marinky/Genome-Analysis-Project-VT2026/results/Genome_Assembly/PacBio/MUMmerplot-synteny/reference_assembled
+
+mkdir -p $OUTDIR
+
+# Assembled genome vs reference
+nucmer --maxmatch --prefix=$OUTDIR/assembled_vs_reference \
+$REF_ASSEMBLED \
+$QUERY_NCBI
+
+
+# relaxed filter
+delta-filter -i 70 -l 1000 \
+$OUTDIR/assembled_vs_reference.delta \
+> $OUTDIR/assembled_vs_reference.relaxed.delta
+
+mummerplot --png --layout \
+--prefix=$OUTDIR/assembled_vs_reference_relaxed \
+$OUTDIR/assembled_vs_reference.relaxed.delta
+
+
+# 1-to-1 filter
+delta-filter -1 \
+$OUTDIR/assembled_vs_reference.delta \
+> $OUTDIR/assembled_vs_reference.1to1.delta
+
+mummerplot --png --layout \
+--prefix=$OUTDIR/assembled_vs_reference_1to1 \
+$OUTDIR/assembled_vs_reference.1to1.delta
+```
+
+### Discussion
+This approach resulted in the following two dotplots: <br>
+<img width="600" height="600" alt="assembled_vs_reference_relaxed" src="https://github.com/user-attachments/assets/ffde270a-4859-48d3-92e7-4c4f8dc037ca" />
+<br>
+_Figure 1. Resulting dotplot of the comparison between E. faecium assembled contigs and E. faecium reference genome with the relaxed filtering_
+<br>
+
+<img width="600" height="600" alt="assembled_vs_reference_1to1" src="https://github.com/user-attachments/assets/ccf23086-9420-4d20-b8dc-5fb4ea76eb33" />
+
+_Figure 2. Resulting dotplot of the comparison between E. faecium assembled contigs and E. faecium reference genome with the 1-1 filtering_ 
+<br>
