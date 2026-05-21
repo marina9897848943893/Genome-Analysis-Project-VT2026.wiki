@@ -39,7 +39,7 @@ _Figure 1. Resulting dotplot of the comparison between E. faecium assembled cont
 
 _Figure 2. Resulting dotplot of the comparison between E. faecium assembled contigs and E. faecalis reference genome with the 1-1 filtering_
 
-The comparisons resulted in scattered alignment patterns rather than continuous diagonal lines. 
+Every dot or line represents a region of similarity between the two sequences. The comparisons resulted in scattered alignment patterns rather than continuous diagonal lines, which indicate that the query sequence aligns in the same order/orientation as the reference one.
 
 # Synteny comparison of _E. faecium_ reference genome with the closely related _E. faecalis_ reference genome
 To determine whether this pattern was due to assembly fragmentation or biological differences of the two closely related species, an additional comparison was performed between the reference genomes of both _E. faecium_ and _E. faecalis_, again using MUMmerplot and the two different filters:
