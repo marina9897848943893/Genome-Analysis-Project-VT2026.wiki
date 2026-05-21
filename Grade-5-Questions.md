@@ -1,7 +1,16 @@
 # Genome assembly with Nanopore and Illumina reads
 ### 1. Which assembly is more suitable for downstream analyses? Why?
+While both Illumina-Nanopore and PacBio assemblies produce genome sizes within the expected range and show no signs of contamination based on GC content distribution, their levels of contiguity and completeness differ substantially. <br>
+The Illumina–Nanopore assembly is more fragmented, as indicated by its higher number of contigs, lower N50 value, and uneven coverage, which may affect the reliability of further downstream analyses. <br>
+In contrast, the PacBio assembly demonstrates superior performance across all important assembly metrics, including contiguity and completeness, indicating a near-complete genome assembly. <br>
+All in all, the PacBio assembly is the most reliable and highest-quality assembly. Therefore, all subsequent analyses will be performed exclusively using PacBio sequence reads.
+
 ### 2. What is the size of the largest contig of each assembly?
+As can be seen in the reports, the largest contig of the Illumina-Nanopore assembly consists of 840748 bp, while the PacBio one of 2775136 bp.
+
 ### 3. Which assembly do you think is more accurate?
+As mentioned above, the PacBio assembly is the most reliable and highest-quality assembly, which is why all subsequent analyses were performed exclusively using PacBio sequence reads.
+
 ### 4. Compare total assembly length to known/expected genome size. 
 
 
