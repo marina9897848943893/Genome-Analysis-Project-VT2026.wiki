@@ -26,7 +26,7 @@
 |:-:|---------|--------|:------------:|:---------:|:---------------:|:---------------:|:----:|
 |**1**|Quality control <u>Illumina</u> on <u>raw BH</u> sequences|FastQC|10min|11min|10/05|08/05|**Done**|
 |**2**|Quality control <u>Illumina</u> on <u>raw serum</u> sequences|FastQC|10min|11min|10/05|08/05|**Done**|
-|**3**|Reads preprocessing <u>Illumina BH and serum</u>|Trimmomatic|50min/file|1h33min|19/05|08/05|**Done** _(Used already trimmed sequences for all downstream analyses)_|
+|**3**|Reads preprocessing <u>Illumina BH and serum</u>|Trimmomatic|50min/file|1h33min|19/05|08/05|**Done** <br> _(used already trimmed sequences for all downstream analyses)_|
 |**4**|Quality control <u>Illumina</u> on <u>trimmed BH</u> sequences|FastQC|10min|8min|10/05|08/05|**Done**|
 |**5**|Quality control <u>Illumina</u> on <u>trimmed serum</u> sequences|FastQC|10min|7min|10/05|08/05|**Done**|
 |**6**|Aligner - Mapping of <u>paired trimmed BH</u> reads to assembled genome|BWA|15-30min|43min _(mapping & converting to BAM)_|11/05|11/05 _compulsory_|**Done**|
