@@ -51,6 +51,7 @@
 * _E. faecalis_ reference genome from NCBI: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/393/015/GCF_000393015.1_Ente_faec_T5_V1/
 * _E. faecium_ reference genome from NCBI: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/750/885/GCF_001750885.1_ASM175088v1/
 * Lebreton, F., Manson, A. L., Saavedra, J. T., Straub, T. J., Earl, A. M., & Gilmore, M. S. (2017). Tracing the Enterococci from Paleozoic Origins to the Hospital. Cell, 169(5), 849–861.e13. https://doi.org/10.1016/j.cell.2017.04.027
+* MuMmerplot interpretation: https://mummer4.github.io/tutorial/tutorial.html
 
 
 ## RNA-seq analysis
@@ -67,6 +68,8 @@
 * Which truseq trimmomatic adapters file to use when removing truseq adapters - Biostars: https://www.biostars.org/p/323087/
 * Nextera XT DNA Library Preparation Kit: https://www.illumina.com/products/by-type/sequencing-kits/library-prep-kits/nextera-xt-dna.html#accordion-98b958c9f9-item-78c4f8d064
 * Comparing Nextera and Truseq technologies: https://www.illumina.com/techniques/sequencing/ngs-library-prep/ligation.html
+* ENCODE RNA-seq data standards: https://www.encodeproject.org/data-standards/encode4-bulk-rna/
+* Bolger, A. M., Lohse, M., & Usadel, B. (2014). Trimmomatic: a flexible trimmer for Illumina sequence data. Bioinformatics (Oxford, England), 30(15), 2114–2120. https://doi.org/10.1093/bioinformatics/btu170
 
 ### Mapping
 * Workshop on RNA-seq: https://nbisweden.github.io/workshop-RNAseq/1906/lab.html
@@ -84,6 +87,9 @@
 * Moeckel, C., Mareboina, M., Konnaris, M. A., Chan, C. S. Y., Mouratidis, I., Montgomery, A., Chantzi, N., Pavlopoulos, G. A., & Georgakopoulos-Soares, I. (2024). A survey of k-mer methods and applications in bioinformatics. Computational and structural biotechnology journal, 23, 2289–2303. https://doi.org/10.1016/j.csbj.2024.05.025
 * Bioinformatics tutorial: https://mpop.gitbook.io/bioinformatics-tutorials/bioinformatics-tutorials/k-mers-in-genome-assembly
 * UC Davis bioinformatics training: https://ucdavis-bioinformatics-training.github.io/2020-Genome_Assembly_Workshop/kmers/kmers
+
+### Assembly evaluation
+* MUMmerplot interpretation: https://mummer4.github.io/tutorial/tutorial.html
 
 ### Annotation
 * Westhof, E., Thornlow, B., Chan, P. P., & Lowe, T. M. (2022). Eukaryotic tRNA sequences present conserved and amino acid-specific structural signatures. Nucleic acids research, 50(7), 4100–4112. https://doi.org/10.1093/nar/gkac222
