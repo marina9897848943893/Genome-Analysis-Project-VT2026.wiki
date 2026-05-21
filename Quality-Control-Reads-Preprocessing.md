@@ -60,4 +60,5 @@ The ```SLIDINGWINDOW:4:15``` option, this sliding‑window approach removes low-
 As for the minimum read length threshold ```MINLEN:36```, it was used to discard very short reads. <br>
 The ```phred33``` option is also known as the standard Sanger format, while the other option ```phred64``` is an older Illumina format and no longer used very often. <br> _(see References page)_ <br> <br>
 After trimming, only the paired reads (*.trim.paired.fq.gz) were checked for their quality using the FastQC software, with the same commands as stated above. <br>
-Same as the already trimmed sequences, these also showed certain warnings. However, all following downstream analyses were done using the already trimmed ones.
+Same as the already trimmed sequences, these also showed certain warnings. <br>
+However, all following downstream analyses were performed using the already trimmed ones.
