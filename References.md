@@ -19,6 +19,7 @@
 * HTSeq manual: https://htseq.readthedocs.io/en/release_0.9.1/count.html#count
 * DESeq2 manual: https://rdrr.io/bioc/DESeq2/man/
 * Trimmomatic manual: http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf
+* Cutadapt manual: https://cutadapt.readthedocs.io/en/stable/guide.html
 
 ## Genome assembly and analysis
 ### Quality control
@@ -61,6 +62,11 @@
 * Per-tile sequence quality FastQC documentation: https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/12%20Per%20Tile%20Sequence%20Quality.html
 * Per base sequence content FastQC documentation: https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/4%20Per%20Base%20Sequence%20Content.html
 * Adapter content FastQC documentation: https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/10%20Adapter%20Content.html
+* Usadellab Trimmomatic documentation: http://www.usadellab.org/cms/?page=trimmomatic
+* Quality scores: https://people.duke.edu/~ccc14/duke-hts-2018/bioinformatics/quality_scores.html
+* Which truseq trimmomatic adapters file to use when removing truseq adapters - Biostars: https://www.biostars.org/p/323087/
+* Nextera XT DNA Library Preparation Kit: https://www.illumina.com/products/by-type/sequencing-kits/library-prep-kits/nextera-xt-dna.html#accordion-98b958c9f9-item-78c4f8d064
+* Comparing Nextera and Truseq technologies: https://www.illumina.com/techniques/sequencing/ngs-library-prep/ligation.html
 
 ### Mapping
 * Workshop on RNA-seq: https://nbisweden.github.io/workshop-RNAseq/1906/lab.html
