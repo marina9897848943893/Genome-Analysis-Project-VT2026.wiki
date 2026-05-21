@@ -96,7 +96,7 @@ Canu assembly (used on PacBio reads) gives an output file called .report _(inclu
 Canu assembler generates extensive intermediate files, organized by its three main steps, read correction, trimming, and unitigging. Correction subdirectory contains the corrected reads and overlaps generated during the correction step. The trimming one contains the trimmed, corrected reads that are ready for final assembly, while the unitigging directory contains intermediate overlap files and layout information for building contigs. There is also one other subdirectory that is not included in the main steps of this assembler, called canu-scripts and it contains the shell scripts used to run parallel jobs on a cluster, along with their output logs. <br> While not intermediate, these are the final assembly files found in the output directory:
 * .contigs.fasta: Primary assembly contigs
 * .unitigs.fasta: Unitigs (primary assembly split at alternate paths)
-* unassembled.fasta: Reads not included in contigs
+* .unassembled.fasta: Reads not included in contigs
 * .report: A detailed summary of the assembly
 <br> _(all infomartion regarding this are taken from the software's manual - see References page)_
 
