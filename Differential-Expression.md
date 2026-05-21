@@ -64,7 +64,7 @@ Below, the same results from the original paper are shown: <br>
 *Additional file 4. E745 genes that exhibited significant (q&lt;0.001 and fold-change&gt;2) differential expression in human serum, as determined by RNA-Seq.*
 
 <br>
-To identify which genes are included in the results of the original paper, I used this R script in Rstudio: [Common genes](https://github.com/marina9897848943893/Genome-Analysis-Project-VT2026/blob/main/code/Differences_original_project.R)
+To identify which genes are included in the results of the original paper, I used this R script in Rstudio: [Common Genes](https://github.com/marina9897848943893/Genome-Analysis-Project-VT2026/blob/main/code/Differences_original_project.R)
 <br> This shows that 124 genes from my dataset are also identified as upregulated in the original study: <br> <br>
 
 
