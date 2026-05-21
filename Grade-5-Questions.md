@@ -35,13 +35,6 @@ As mentioned above, the PacBio assembly is the most reliable and highest-quality
 ### 4. Looking at the E745 strain hit from the BLAST search you just performed, what is the exact Accession Number and the Percentage Identity? Provide a screenshot that displays both of these values for your specific hit.
 
 
-# SNP calling
-### 1. Explain the structure of a VCF file.
-### 2. How did you filter the VCF table? 
-### 3. Which substitution type is the most common in your dataset?
-### 4. What is the transition/transversion ratio of your dataset?
-### 5. What does the SNP distribution look like across the reference genome? Do some regions have more SNPs than others? Why do you think that is?
-
 
 # Evaluating antibiotic resistance potential
 ### 1. How many antibiotics is the strain predicted to be resistant to? And sensitive?
