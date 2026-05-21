@@ -88,3 +88,5 @@ _Figure 1. Resulting dotplot of the comparison between E. faecium assembled cont
 
 _Figure 2. Resulting dotplot of the comparison between E. faecium assembled contigs and E. faecium reference genome with the 1-1 filtering_ 
 <br>
+
+Every dot or line represents a region of similarity between the two sequences. The comparisons resulted in scattered alignment patterns rather than continuous diagonal lines, which indicate that the query sequence aligns in the same order/orientation as the reference one.
