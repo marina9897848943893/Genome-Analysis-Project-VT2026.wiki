@@ -55,4 +55,9 @@ $ cd adapters
 $ ls
 NexteraPE-PE.fa  TruSeq2-PE.fa  TruSeq2-SE.fa  TruSeq3-PE-2.fa  TruSeq3-PE.fa  TruSeq3-SE.fa
 ```
-The ```TruSeq3-PE.fa``` adapter set was used 
+The ```TruSeq3-PE.fa``` adapter set was used since the sequences were paired-end, hence PE. Also, TruSeq2 adapters correspond to previous versions of machines, while Nextera adapters are specialized in DNA sequences used in DNA tagmentation, both of which do not apply in this case. TruSeq3‑PE‑2.fa was not used, as it contains additional adapters sequences and is intended for cases where the standard on does not fully remove the adapters. <br>
+The ```SLIDINGWINDOW:4:15``` option, this sliding‑window approach removes low-quality bases, while preserving high-quality sequence. <br>
+As for the minimum read length threshold ```MINLEN:36```, it was used to discard very short reads. <br>
+The ```phred33``` option is also known as the standard Sanger format, while the other option ```phred64``` is an older Illumina format and no longer used very often. <br> <br>
+After trimming, only the paired reads (*.trim.paired.fq.gz) were checked for their quality using the FastQC software, with the same commands as stated above. <br>
+Same as the already trimmed sequences, these also showed certain warnings. However, all following downstream analyses were done using the already trimmed ones.
