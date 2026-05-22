@@ -29,7 +29,9 @@ do
 Then continue the analysis with mapping to the reference genome, using BWA software, then read counting using HTSeq and last but not least, differential expression analysis using DESeq2 once again, to identify the essential genes that contribute to growth in the human serum.
 
 ### Discussion
-However, something might have gone wrong when doing the preprocessing of the sequences, because the genes I get are not at all similar to the ones identified in the original paper. <br> This may be due to the fact that the reads are still too long, even after removing the 6 nucleotides at 3’ and the transposon in 5’ of the sequence. Also the BAM files do not map well to the genome (BHI samples 58.67%, 66.32% and 70.21% & HSerum 81.56%, 80.43% and 78.16%). Probably the first part of this analysis didn't go as planned and there is an error there that impacts the results.  <br> Nevertheless, the results are shown below: <br>
+However, something might have gone wrong when doing the preprocessing of the sequences, because the genes I get are not at all similar to the ones identified in the original paper. <br> This may be due to the fact that the reads are still too long, even after removing the 6 nucleotides at 3’ and the transposon in 5’ of the sequence. Also the BAM files do not map well to the genome (BHI samples 58.67%, 66.32% and 70.21% & HSerum 81.56%, 80.43% and 78.16%). Probably the first part of this analysis didn't go as planned and there is an error there that impacts the results.  
+
+<br> Nevertheless, the results are shown below: <br>
 
 |GeneID | baseMean | log2FoldChange | lfcSE | stat | pvalue | padj | ftype | length_bp | gene | EC_number | COG | product|
 |-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --|
@@ -39,4 +41,4 @@ However, something might have gone wrong when doing the preprocessing of the seq
 | PHJJKLOP_02940 | 32.4081698382025 | -22.5320430542176 | 3.53668978030753 | -6.370941319105 | 1.8787151932517e-10 | 3.18398559187347e-08 | CDS | 1044 |   |   |   | hypothetical protein|
 
 
-After some careful consideration I decided to not continue with this analysis, due to time constraints.
+After some careful consideration I decided to not continue with this analysis!
