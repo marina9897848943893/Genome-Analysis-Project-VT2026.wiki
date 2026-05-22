@@ -144,14 +144,15 @@ From the output of ResFinder, the resistance is shown by a red box, whereas the 
 <img width="950" height="400" alt="image" src="https://github.com/user-attachments/assets/fe3226c9-4fc0-47d6-9fb0-252907325234" />
 <br> _Figure 3. A screenshot from the ResFinder page that shows the resistance of E. faecium to specific antibiotics, where the red box indicates more resistance to that specific class._
 <br> Thus, the _E. faecium_ E745 strain exhibits resistance to the following antibiotics, as summarized in the table alongside the results reported in the original study.
+
 |Antimicrobial|Class|Original study|
 |-------------|-----|--------------|
 |vancomycin|glycopeptide|✓|
 |teicoplanin|glycopeptide|✗|
-|gentamicin|aminoglycoside|✓ (Paper states that _" E. faecium acquired resistance to multiple antibiotics, including-lactams, aminoglycosides"_ - doesn't specify aminoglycosides|
-|tobramycin|aminoglycoside|✓ (Paper states that _" E. faecium acquired resistance to multiple antibiotics, including-lactams, aminoglycosides"_ - doesn't specify aminoglycosides|
-|dibekacin|aminoglycoside|✓ (Paper states that _" E. faecium acquired resistance to multiple antibiotics, including-lactams, aminoglycosides"_ - doesn't specify aminoglycosides|
-|netilmicin|aminoglycoside|✓ (Paper states that _" E. faecium acquired resistance to multiple antibiotics, including-lactams, aminoglycosides"_ - doesn't specify aminoglycosides|
+|gentamicin|aminoglycoside|✓ (Paper states that _" E. faecium acquired resistance to multiple antibiotics, including-lactams, aminoglycosides"_ - doesn't specify aminoglycosides)|
+|tobramycin|aminoglycoside|✓ (Paper states that _" E. faecium acquired resistance to multiple antibiotics, including-lactams, aminoglycosides"_ - doesn't specify aminoglycosides)|
+|dibekacin|aminoglycoside|✓ (Paper states that _" E. faecium acquired resistance to multiple antibiotics, including-lactams, aminoglycosides"_ - doesn't specify aminoglycosides)|
+|netilmicin|aminoglycoside|✓ (Paper states that _" E. faecium acquired resistance to multiple antibiotics, including-lactams, aminoglycosides"_ - doesn't specify aminoglycosides)|
 |sisomicin|macrolide|✗|
 |erythromycin|macrolide|✗|
 |telithromycin|streptogramin b|✗|
@@ -163,7 +164,15 @@ From the output of ResFinder, the resistance is shown by a red box, whereas the 
 All in all, the resistance profile predicted by ResFinder is largely consistent with the findings reported in the original study. In particular, resistance to aminoglycosides and glycopeptides (specifically vancomycin) was identified in both analyses. Howver, the original study also reported resistance to β-lactam antibiotics, but no corresponding resistance genes were identified by ResFinder _(for more information take a look at the corresponding wiki page [Antibiotic resistance](https://github.com/marina9897848943893/Genome-Analysis-Project-VT2026/wiki/Antibiotic-Resistance).
 
 ### 2. Which mutation in the gene gyrA confers resistance to nalidixic acid and ciprofloxacin? And in the gene parC?
-### 3. Which mapping method uses ResFinder?
-### 4. Why is it important to evaluate the antibiotic resistance potential of a bacterial strain?
+My results showed no resistance to nalidixic acid and ciprofloxacin. <br>
+The genes that confer resistance based on my results are the following: <br>
+<img width="736" height="518" alt="image" src="https://github.com/user-attachments/assets/4b7e6748-2272-475e-81f7-b8c871ca7c44" />
+_Figure 4. A screenshot from the ResFinder page that shows the resistant genes of E. faecium_ <br>
+The acquired differences might be due to the different assembly or even pipeline used.
 
+### 3. Which mapping method uses ResFinder?
+ResFinder uses BLASTn alignment of the input genome/contigs (can even be partial) against a curated database of known antimicrobial resistance genes, to be able to identify acquired antimicrobial resistance genes _(see References page)_.
+
+### 4. Why is it important to evaluate the antibiotic resistance potential of a bacterial strain?
+The increasing emergence of antimicrobial resistance, is one of the most important health threats globally. Therefore, the ability to determine the resistant bacterial isolates and resistance genes, can prove invaluable inunderstanding the evolution and the underlying mechanisms behind the development of antimicrobial resistance. Additionally, it can also aid in designing the appropriate and individualized treatment _(see References page)_.
 
