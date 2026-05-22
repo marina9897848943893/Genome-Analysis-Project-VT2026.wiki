@@ -62,7 +62,9 @@
 |**16/05**|I tried to identify the genes that are essential for growth in human serum for extra analysis, using a similar pipeline as the one I did before with the RNA-seq data|
 ||I didn't find the same genes as they identified in the original paper, so I'll have to ask the TAs at the next mandatory session if that analysis is enough|
 ||Now I'll continue with the interpretation of the RNA-seq steps and writing the wiki|
-|19/05|Had to remove adapters and cut sequences from the tn-seq data before doing the analysis|
+|**19/05**|Had to remove adapters and cut sequences from the tn-seq data before doing the analysis|
 ||Also trimming needs to be done because it's included in the basic analyses|
 ||To be able to find the adapters, I needed to run _"module load Trimmomatic"_, then _"dirname $(which trimmomatic)"_ and the given directory was _"/sw/arch/eb/software/Trimmomatic/0.39-Java-17/bin"_, so the adapters are located under: _"/sw/arch/eb/software/Trimmomatic/0.39-Java-17/adapters"_|
-|20/05|I still get different results from the ones on the paper|
+|**20/05**|I still get different results from the ones on the paper|
+||This was probably because I still have reads with high length|
+||So, I decided to finish with the wiki and answering the questions, and if I have time before the deadline I'll get back to that extra analysis|
