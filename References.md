@@ -105,3 +105,16 @@ https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Mo
 * Vázquez-Laslop, N., Ramu, H., Klepacki, D., Kannan, K., & Mankin, A. S. (2010). The key function of a conserved and modified rRNA residue in the ribosomal response to the nascent peptide. The EMBO journal, 29(18), 3108–3117. https://doi.org/10.1038/emboj.2010.180
 * Keiler, K. C., & Ramadoss, N. S. (2011). Bifunctional transfer-messenger RNA. Biochimie, 93(11), 1993–1997. https://doi.org/10.1016/j.biochi.2011.05.029
 * Hyatt, D., Chen, G. L., Locascio, P. F., Land, M. L., Larimer, F. W., & Hauser, L. J. (2010). Prodigal: prokaryotic gene recognition and translation initiation site identification. BMC bioinformatics, 11, 119. https://doi.org/10.1186/1471-2105-11-119
+* Torsten Seemann, Prokka: rapid prokaryotic genome annotation, Bioinformatics, Volume 30, Issue 14, July 2014, Pages 2068–2069, https://doi.org/10.1093/bioinformatics/btu153
+* NCBI Prokaryotic Genome Annotation Process: https://www.ncbi.nlm.nih.gov/refseq/annotation_prok/process/
+* Genome annotation from NCBI: https://www.ncbi.nlm.nih.gov/datasets/gene/GCF_001750885.1/
+* Hypothetical proteins: https://www.sciencedirect.com/topics/biochemistry-genetics-and-molecular-biology/hypothetical-protein
+* Singh, Abhijeet. (2021). Re: Which bioinformatic tool can extensively annotate bacterial genome ? . Retrieved from: https://www.researchgate.net/post/Which_bioinformatic_tool_can_extensively_annotate_bacterial_genome/604b48ccf98a5816b26b94ff/citation/download. 
+* Ana Hernández-Plaza, Ziqi Deng, Fabian Robledo-Yagüe, Damian Szklarczyk, Christian von Mering, Peer Bork, Jaime Huerta-Cepas, eggNOG v7: phylogeny-based orthology predictions and functional annotations, Nucleic Acids Research, Volume 54, Issue D1, 6 January 2026, Pages D402–D408, https://doi.org/10.1093/nar/gkaf1249
+
+### Read counting
+* Niazi, Umar. (2014). Re: In differential expression analysis, why are sequences with less than 10 reads filtered out?. Retrieved from: https://www.researchgate.net/post/In-differential-expression-analysis-why-are-sequences-with-less-than-10-reads-filtered-out/547c44abcf57d7c4388b4690/citation/download. 
+
+### Expression analyses
+* Count normalization with DESeq2: https://hbctraining.github.io/Intro-to-DGE/lessons/02_DGE_count_normalization.html
+* Ching, T., Huang, S., & Garmire, L. X. (2014). Power analysis and sample size estimation for RNA-Seq differential expression. RNA (New York, N.Y.), 20(11), 1684–1696. https://doi.org/10.1261/rna.046011.114
