@@ -105,4 +105,4 @@ This shows that 124 genes from my dataset are also identified as upregulated in 
 _Table 1: This dataset contains the common genes from the results of the original paper and my project._
 <br>
 
-The most important genes are the ones that are involved in de novo nucleotide biosynthesis (pyr and pur genes) and the man genes that encode a phosphotransferase system subunit (manZ_8, manP_2, manX_1 manX_2 and manX_3).
+The most important genes are the ones that are involved in de novo nucleotide biosynthesis (pyr and pur genes) and the man genes that encode a phosphotransferase system subunit (manZ_8, manP_2, manX_1 manX_2 and manX_3). <br> However, some deviations from the results of the original paper are normal, as I have used different genome assembly, different annotation, and different pipeline in general.
