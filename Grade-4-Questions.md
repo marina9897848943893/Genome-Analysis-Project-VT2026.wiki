@@ -187,14 +187,34 @@ High mapping percentages indicate a high-quality reference genome and clean sequ
 Generally, these metrics indicate that the reads are clean, the genome assembly was relatively good and the BAM files are of high quality.
 
 ### 2. What do you interpret from your read coverage differences across the genome? 
-Coverage was high (hundreds to thousands of reads per base on average), which is expected for RNA‑seq of a small bacterial genome.
+Coverage was high for each sample _(see number of mapped reads: [Percentages](https://github.com/marina9897848943893/Genome-Analysis-Project-VT2026/wiki/Mapping)), but some small deviations are likely due to technical variation.
 
 ### 3. Do you see big differences between replicates?
 Replicates show very similar mapping statistics and no large differences, thus indicating high-quality and reliable alignments.
 
 # Read counting
 ### 1. What is the distribution of the counts per gene (plot a histogram of read counts per gene)? Are most genes expressed? How many counts would indicate that a gene is expressed?
+To plot a histogram of read counts per gene for all six samples, I used this code in Rstudio, that takes the mean of each gene in each of the samples: [Read count plot](https://github.com/marina9897848943893/Genome-Analysis-Project-VT2026/blob/main/code/Read%20count%20plot.R).
 
+This resulted in the following histogram: <br>
+<img width="584" height="541" alt="image" src="https://github.com/user-attachments/assets/1271d824-8a26-467a-b4c7-2e113527b2e7" />
+<br>
+_Figure 3. Histogram of raw mean read counts per gene_
+
+As can be seen, the distribution is highly skewed, because a few genes have extremely high counts and most genes have low counts, which is in fact normal for RNA‑seq. <br> 
+Therefore, I used log10(count + 1) to make the distribution readable. The ```+1``` is used since log10(0) is undefined. This resulted in this plot: <br>
+<img width="546" height="538" alt="image" src="https://github.com/user-attachments/assets/954d545d-0d82-469b-9285-a6e1949e86f7" />
+<br>
+_Figure 4. Histogram of log10 mean read counts per gene_
+
+The histogram shows that most genes have low expression and a smaller group have very high counts. Genes with less than 10 counts can be considered noise as they follow a Poisson distribution _(see References page)_. Genes with more than 10 counts can be considered expressed, while genes with >50–100 counts show strong expression. <br> 
+To identify how many genes are expressed (percentage), I have used the following code in Rstudio _(also in the Code folder)_:
+```bash
+> perc <- mean(gene_means > 0) * 100
+> perc
+95.90006
+```
+It is clear that the majority of the genes are expressed.
 
 # Expression analyses  
 ### 1. If your expression results differ from those in the published article, why could it be? 
