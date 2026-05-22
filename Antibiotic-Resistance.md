@@ -8,9 +8,9 @@ This step was performed using the ResFinder online tool, created by DTU's center
 |vancomycin|glycopeptide|✓|
 |teicoplanin|glycopeptide|✗|
 |gentamicin|aminoglycoside|✓ (Paper states that _" E. faecium acquired resistance to multiple antibiotics, including-lactams, aminoglycosides"_ - doesn't specify aminoglycosides|
-|tobramycin|aminoglycoside|✓ (Paper states that _" E. faecium acquired resistance to multiple antibiotics, including-lactams, aminoglycosides"_ - doesn't specify aminoglycosides|
-|dibekacin|aminoglycoside|✓ (Paper states that _" E. faecium acquired resistance to multiple antibiotics, including-lactams, aminoglycosides"_ - doesn't specify aminoglycosides|
-|netilmicin|aminoglycoside|✓ (Paper states that _" E. faecium acquired resistance to multiple antibiotics, including-lactams, aminoglycosides"_ - doesn't specify aminoglycosides|
+|tobramycin|aminoglycoside|✓ (Paper states that _" E. faecium acquired resistance to multiple antibiotics, including-lactams, aminoglycosides"_ - doesn't specify aminoglycosides)|
+|dibekacin|aminoglycoside|✓ (Paper states that _" E. faecium acquired resistance to multiple antibiotics, including-lactams, aminoglycosides"_ - doesn't specify aminoglycosides)|
+|netilmicin|aminoglycoside|✓ (Paper states that _" E. faecium acquired resistance to multiple antibiotics, including-lactams, aminoglycosides"_ - doesn't specify aminoglycosides)|
 |sisomicin|macrolide|✗|
 |erythromycin|macrolide|✗|
 |telithromycin|streptogramin b|✗|
