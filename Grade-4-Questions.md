@@ -177,7 +177,7 @@ To identify how many genes are annotated as 'hypothetical protein', I used the f
 $ grep -c "hypothetical protein" Prokka_Annotation_PacBio.gff
 1371
 ```
-In total 1371 genes were annotated as hypothetical. These genes lack detectable homology to known proteins in current databases, and thus remain functionally uncharacterized. This is usually a reflection of database incompleteness, or rapidly evolving sequences, or even because of the training datasets used, which may not have the protein annotations. <br> One way to improve functional annotation, is additional annotation refinement analyses, with tools like EggNOG, which has the ability to idenitfy orthology and provide functional annotation of novel sequences.
+In total 1371 genes were annotated as hypothetical. These genes lack detectable homology to known proteins in current databases, and thus remain functionally uncharacterized. This is usually a reflection of database incompleteness, or rapidly evolving sequences, or even because of the training datasets used, which may not have the protein annotations. <br> One way to improve functional annotation, is additional annotation refinement analyses, with tools like EggNOG, which has the ability to identify orthology and provide functional annotation of novel sequences.
 
 # Mapping 
 ### 1. What percentage of your reads map back to your contigs? Why do you think that is? 
@@ -187,7 +187,7 @@ High mapping percentages indicate a high-quality reference genome and clean sequ
 Generally, these metrics indicate that the reads are clean, the genome assembly was relatively good and the BAM files are of high quality.
 
 ### 2. What do you interpret from your read coverage differences across the genome? 
-Coverage was high for each sample _(see number of mapped reads: [Percentages](https://github.com/marina9897848943893/Genome-Analysis-Project-VT2026/wiki/Mapping)), but some small deviations are likely due to technical variation.
+Coverage was high for each sample _(see number of mapped reads: [Percentages](https://github.com/marina9897848943893/Genome-Analysis-Project-VT2026/wiki/Mapping))_, but some small deviations are likely due to technical variation.
 
 ### 3. Do you see big differences between replicates?
 Replicates show very similar mapping statistics and no large differences, thus indicating high-quality and reliable alignments.
@@ -214,11 +214,28 @@ To identify how many genes are expressed (percentage), I have used the following
 > perc
 95.90006
 ```
-It is clear that the majority of the genes are expressed.
+It is clear that the majority of the genes are in fact expressed.
 
 # Expression analyses  
 ### 1. If your expression results differ from those in the published article, why could it be? 
+Even though I have identified 124 genes that are included in both my assembly and in the original paper (the full list can be viewed here: [List of common genes](https://github.com/marina9897848943893/Genome-Analysis-Project-VT2026/wiki/Differential-Expression), with the most important ones being genes that are involved in de novo nucleotide biosynthesis and genes that encode a phosphotransferase system subunit, there are some differences. This might happen because I have used different genome assembly, which also appeared to be a bit fragmented, as well as, different annotation software and different pipeline in general. Even minor differences at each step can accumulate differences and therefore lead to deviations in the final results. 
+
 ### 2. How do the different samples and replicates cluster together? 
+To identify how the samples cluster together, except for the standard plots for differential expression analysis visualization (that can be found here: [Differential expression analysis](https://github.com/marina9897848943893/Genome-Analysis-Project-VT2026/wiki/Differential-Expression)), I have also created a PCA plot _(exact code can be found in the Code folder)_ that shows that all the three samples of each condition, namely rich medium (BH) and serum cluster together perfectly: <br>
+<img width="488" height="447" alt="image" src="https://github.com/user-attachments/assets/2a909204-d49d-451d-9614-a7adb6d4dea5" />
+<br> _Figure 5. PCA plot_
+<br>
+The volcano plot shows that genes on the right are upregulated and on the left are the downregulated ones, while the MA plot shows that genes that are above the middle line are upregulated and below are downregulated. Both plots are based on the log2FC values.
+<br>
+<img width="562" height="559" alt="image" src="https://github.com/user-attachments/assets/d481900c-2569-4714-a79a-2689a3edc494" />
+<br>
+_Figure 6. Volcano plot_ <br> <br>
+
+<img width="567" height="670" alt="image" src="https://github.com/user-attachments/assets/ed8a1af2-a9a7-4730-9350-2095b0faef18" />
+<br>
+_Figure 7. MA plot_
+
+
 ### 3. How did you sort your differential expression results? Why?
 ### 4. Do you need a normalization step? What would you normalize against? Does DESeq do it?
 ### 5. What would you do to increase the statistical power of your expression analysis?
