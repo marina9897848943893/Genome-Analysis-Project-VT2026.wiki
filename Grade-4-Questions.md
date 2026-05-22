@@ -155,18 +155,42 @@ _(reference from Genome Analysis course's lectures, and also see References page
 
 
 ### 2. How can you evaluate the quality of the obtained functional annotation? 
-We can evaluate the annotation by comparing results with  databases like UniProt or Pfam.
+We can evaluate the annotation by comparing results with databases like UniProt or Pfam.
 
 ### 3. How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
+To compare feature counts fairly, the reference genome was re‑annotated using Prokka software with the same parameters as used for my assembly _(the specific code can be found in the Code folder)_. Since Prokka uses ARAGORN to identify the genes and the standard NCBI pipeline uses tRNAscan-SE, which is more sensitive and has a stricter quality control than ARAGORN. Therefore, the above approach ensures that differences in feature counts reflect biological differences rather than annotation pipeline differences. <br>
+Prokka software detected the following features for the reference genome:
+```bash
+organism: Enterococcus faecium E745
+contigs: 7
+bases: 3168410
+CDS: 3093
+tRNA: 70
+tmRNA: 1
+```
+However, the NCBI website provides their official annotation of this genome _(see References page for the link)_, which also includes rRNA genes (important for bacterial genomes). So, after some more reading of the Prokka manual, the option ```--rnammer``` should have been included for "better" rRNA prediction. <br> Moreover both my assembled genome and the reference one include one tmRNA gene (double function of mRNA and tRNA), which is not identified on the official NCBI annotation. This may be due to the differences in the annotation pipelines. <br>
+All in all, my results are extremely similar to the paper's, with a few more CDS and tRNAs detected. This is mostly because of the differences in the contig number, which as mentioned before, might be due to the fact that some contigs were fragmented.
 
-### 4. How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem? 
-
+### 4. How many genes are annotated as 'hypothetical protein'? Why is that so? How would you tackle that problem? 
+To identify how many genes are annotated as 'hypothetical protein', I used the following command:
+``` bash
+$ grep -c "hypothetical protein" Prokka_Annotation_PacBio.gff
+1371
+```
+In total 1371 genes were annotated as hypothetical. These genes lack detectable homology to known proteins in current databases, and thus remain functionally uncharacterized. This is usually a reflection of database incompleteness, or rapidly evolving sequences, or even because of the training datasets used, which may not have the protein annotations. <br> One way to improve functional annotation, is additional annotation refinement analyses, with tools like EggNOG, which has the ability to idenitfy orthology and provide functional annotation of novel sequences.
 
 # Mapping 
 ### 1. What percentage of your reads map back to your contigs? Why do you think that is? 
-### 2. What do you interpret from your read coverage differences across the genome? 
-### 3. Do you see big differences between replicates?
+The percentages of the mapped reads are relatively high, varying from 98.3% to 98.7%, which indicates that the majority of each sequence matched well on the reference genome. The exact percentages of each sample can be found here: [Percentages](https://github.com/marina9897848943893/Genome-Analysis-Project-VT2026/wiki/Mapping). 
 
+High mapping percentages indicate a high-quality reference genome and clean sequencing reads. Also, the high percentages of the properly paired metric, show that these samples align with the largest contig of the reference genome (the entire chromosome) in proper orientation and distance.
+Generally, these metrics indicate that the reads are clean, the genome assembly was relatively good and the BAM files are of high quality.
+
+### 2. What do you interpret from your read coverage differences across the genome? 
+Coverage was high (hundreds to thousands of reads per base on average), which is expected for RNA‑seq of a small bacterial genome.
+
+### 3. Do you see big differences between replicates?
+Replicates show very similar mapping statistics and no large differences, thus indicating high-quality and reliable alignments.
 
 # Read counting
 ### 1. What is the distribution of the counts per gene (plot a histogram of read counts per gene)? Are most genes expressed? How many counts would indicate that a gene is expressed?
