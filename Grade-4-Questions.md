@@ -232,10 +232,17 @@ The volcano plot shows that genes on the right are upregulated and on the left a
 _Figure 6. Volcano plot_ <br> <br>
 
 <img width="567" height="670" alt="image" src="https://github.com/user-attachments/assets/ed8a1af2-a9a7-4730-9350-2095b0faef18" />
-<br>
+
+
 _Figure 7. MA plot_
 
 
 ### 3. How did you sort your differential expression results? Why?
+I sorted the DE results by adjusted p‑value first to see the most statistically significant genes ```resOrdered <- res[order(res$padj), ]```. <br> 
+Then I looked at log2 fold change, in order to find the up‑ and down‑regulated genes that are important for biological interpretation ```serum_up <- subset(sig_res, log2FoldChange > 1)``` and ```bh_up <- subset(sig_res, log2FoldChange < -1)```.
+
 ### 4. Do you need a normalization step? What would you normalize against? Does DESeq do it?
+Yes, RNA‑seq needs normalization because each sample has a different number of reads. To normalize I only needed to include this command in my Rscript ```normalized_counts <- counts(dds, normalized=TRUE)```, but DESeq2 software does it automatically by using the median of ratios method _(see References page)_.
+
 ### 5. What would you do to increase the statistical power of your expression analysis?
+The easiest way to increase power is to add more biological replicates. One other approach could be to increase the sequencing depth. Even so, increasing sample size is known to have greater influence in increasing power, than sequencing depth _(see References page)_.
