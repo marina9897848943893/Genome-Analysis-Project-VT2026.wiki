@@ -118,3 +118,17 @@ https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Mo
 ### Expression analyses
 * Count normalization with DESeq2: https://hbctraining.github.io/Intro-to-DGE/lessons/02_DGE_count_normalization.html
 * Ching, T., Huang, S., & Garmire, L. X. (2014). Power analysis and sample size estimation for RNA-Seq differential expression. RNA (New York, N.Y.), 20(11), 1684–1696. https://doi.org/10.1261/rna.046011.114
+
+## Grade 5 questions
+
+### Genome assembly with Nanopore and Illumina reads
+* Genome size of E.faecium strain E745: https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_001750885.1/
+
+### Assembly evaluation extra methods
+* GMP synthase function: https://www.uniprot.org/uniprotkb/P49915/entry
+* Glycerol-3-Phosphate Dehydrogenase function: https://www.sciencedirect.com/topics/neuroscience/glycerol-3-phosphate-dehydrogenase#:~:text=Glycerol%2D3%2Dphosphate%20dehydrogenase%20is,possibly%20an%20iron%2Dsulfur%20center.
+* MUMmerplot interpretation: https://mummer4.github.io/tutorial/tutorial.html
+
+### Evaluating antibiotic resistance potential
+* Ea Zankari, Henrik Hasman, Salvatore Cosentino, Martin Vestergaard, Simon Rasmussen, Ole Lund, Frank M. Aarestrup, Mette Voldby Larsen, Identification of acquired antimicrobial resistance genes, Journal of Antimicrobial Chemotherapy, Volume 67, Issue 11, November 2012, Pages 2640–2644, https://doi.org/10.1093/jac/dks261
+* Florensa, A. F., Kaas, R. S., Clausen, P. T. L. C., Aytan-Aktug, D., & Aarestrup, F. M. (2022). ResFinder - an open online resource for identification of antimicrobial resistance genes in next-generation sequencing data and prediction of phenotypes from genotypes. Microbial genomics, 8(1), 000748. https://doi.org/10.1099/mgen.0.000748
