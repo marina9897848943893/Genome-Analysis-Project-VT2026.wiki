@@ -105,7 +105,7 @@ do
 done
 ```
 
-# Discussion
+### Discussion
 For some reason the sorting didn't work properly inside the loop, so I decided to create two separate bash scripts. Moreover, the SAM file is removed as it takes up a lot of space. <br> To identify the quality of the BAM files, the following command was used on all of the files. <br> The number 'x' corresponds to the last two digits of the sample names, namely from 69-71 for serum conditions and 72-74 for rich medium (BH) conditions.
 
 ```bash
@@ -223,6 +223,6 @@ The results are as follows:
 1056 + 0 with mate mapped to a different chr (mapQ>=5)
 ```
 
-### Discussion
+
 As it can be seen from the results given above, the percentages of the mapped reads are relatively high, varying from 98.3% to 98.7%, which indicates that the majority of each sequence matched well on the reference genome. Generally, high mapping percentages indicate a high-quality reference genome and clean sequencing reads.
 <br> Moreover, the high percentages of the properly paired metric, state that these samples align with the largest contig of the reference genome, namely the entire chromosome, in proper orientation and distance. <br> Additionally, there are no duplicates in any of the samples. <br> Therefore, these metrics indicate that the reads are clean, the genome assembly was relatively good and the BAM files are of high quality.
