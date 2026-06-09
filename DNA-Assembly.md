@@ -45,7 +45,7 @@ $ grep '>' E.faeciumE745.contigs.fasta
 ### Discussion
 This approach resulted in 10 contigs, out of which 4 are flagged by the software as circular _("suggestCircular=yes")_. As opposed to the paper which after discarding the ones with low coverage, it resulted in 5 circular plasmid sequences and 5 non-overlapping contigs. This difference is not necessarily a problem because the first contig, which is also the longer one (2,775,136 bp), likely corresponds to the complete chromosome of _E.faecium_, aligning with the genome size stated in the original study _(see References page under NCBI website)_, although some deviations may appear. The rest of the identified contigs are likely plasmids, as also stated in the original paper. <br> A follow up plasmid analysis later on, will provide insights into these detected contigs and categorize them further.
 
-# Genome assembly using Illumina and Nanopore reads (**extra analysis**)
+# Genome assembly using Illumina and Nanopore reads
 This step was performed using SPAdes software, with the following commands:
 ```bash
 # SPAdes assembly on Illumina and Nanopore reads
