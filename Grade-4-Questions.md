@@ -110,7 +110,7 @@ Different assemblers lead to different results, possibly due to different algori
 K-mer is a substring of length k extracted from a longer DNA or RNA sequence and it represents a trade-off between specificity and sensitivity. <br> Small K-mers (_e.g._, 15–25 bp) have high coverage (fewer sequences are "missing" from the data), are better for identifying short motifs, and more robust to sequencing errors. However, they have low specificity, thus many k-mers will appear multiple times in the genome. They are best used for detecting low-abundance species (metagenomics), error correction, and smaller genomes. <br> On the other side, large K-mers (_e.g._, 30–100+ bp) are characterised by high uniqueness (lower likelihood of appearing by chance), which helps resolve complex repetitive regions in genome assembly and improves mapping precision. But they have higher memory usage and lower coverage. They are used for large, complex genome assembly (e.g., eukaryotes), taxonomic identification using long-read data, and reducing noise. _(see References page)_
 
 ### 6. Some assemblers can include a read-correction step before doing the assembly. What is this step doing? 
-Some assemblers, including Canu, implement a correction phase, which aims in improving the accuracy of bases in reads. _(see References page - Canu manual)_
+Some assemblers, including Canu, implement a correction phase, which aims in improving the accuracy of bases in reads. This step aims to correct the reads by either aligning the reads to each other or by aligning the reads to high-quality short reads. Both processes substantially improve the read quality for the assembly. _(see References page and Canu manual)_
 
 
 # Assembly evaluation 
@@ -155,7 +155,7 @@ _(reference from Genome Analysis course's lectures, and also see References page
 
 
 ### 2. How can you evaluate the quality of the obtained functional annotation? 
-We can evaluate the annotation by comparing results with databases like UniProt or Pfam.
+We can evaluate the annotation by comparing results with databases like UniProt or Pfam. These databases include closely related, well-established model species and this comparison aims to spot any structural 'anomalies'. Moreover, we can also use the BUSCO tool, which is mainly used to assess completeness. It works by evaluating the presence of highly conserved, single-copy genes expected to be in the species, and high completeness indicates a high-quality annotation, as well as, a biologically meaningful one.
 
 ### 3. How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
 To compare feature counts fairly, the reference genome was re‑annotated using Prokka software with the same parameters as used for my assembly _(the specific code can be found in the Code folder)_. Since Prokka uses ARAGORN to identify the genes and the standard NCBI pipeline uses tRNAscan-SE, which is more sensitive and has a stricter quality control than ARAGORN. Therefore, the above approach ensures that differences in feature counts reflect biological differences rather than annotation pipeline differences. <br>
@@ -187,7 +187,7 @@ High mapping percentages indicate a high-quality reference genome and clean sequ
 Generally, these metrics indicate that the reads are clean, the genome assembly was relatively good and the BAM files are of high quality.
 
 ### 2. What do you interpret from your read coverage differences across the genome? 
-Coverage was high for each sample _(see number of mapped reads: [Percentages](https://github.com/marina9897848943893/Genome-Analysis-Project-VT2026/wiki/Mapping))_, but some small deviations are likely due to technical variation.
+Coverage was high for each sample _(see number of mapped reads: [Percentages](https://github.com/marina9897848943893/Genome-Analysis-Project-VT2026/wiki/Mapping))_, but some small deviations are likely due to either technical or biological variation. Usually uneven read coverage across transcripts is standard in RNA mapping and key differences arise from library preparation, sequencing biases and mapping algorithms handling splice junctions. _(see References page)_
 
 ### 3. Do you see big differences between replicates?
 Replicates show very similar mapping statistics and no large differences, thus indicating high-quality and reliable alignments.
