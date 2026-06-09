@@ -30,6 +30,7 @@
 * Manchanda, N., Portwood, J.L., Woodhouse, M.R. et al. GenomeQC: a quality assessment tool for genome assemblies and gene structure annotations. BMC Genomics 21, 193 (2020). https://doi.org/10.1186/s12864-020-6568-2
 * Genome assembly QC tutorial: https://genomes.readthedocs.io/en/latest/genome_assembly_qc.html
 * Gurevich, A., Saveliev, V., Vyahhi, N., & Tesler, G. (2013). QUAST: quality assessment tool for genome assemblies. Bioinformatics (Oxford, England), 29(8), 1072–1075. https://doi.org/10.1093/bioinformatics/btt086
+* Genome Assembly Steps by CD genomics: https://www.cd-genomics.com/resource-genome-assembly-steps-reads-complete-genome.html
 
 ### Annotation
 * Multi-function genes: https://www.biostars.org/p/9525486/
@@ -74,6 +75,7 @@
 ### Mapping
 * Workshop on RNA-seq: https://nbisweden.github.io/workshop-RNAseq/1906/lab.html
 * Information about SAMtools flagstat: https://samtools.org/what-information-does-samtools-flagstat-provide/
+* RNA_seq Data analysis Help - Uneven coverage of reads across gene: https://www.biostars.org/p/288960/
 
 ### Differential expression analysis
 * Workshop on RNA-seq: https://nbisweden.github.io/workshop-RNAseq/1906/lab.html
