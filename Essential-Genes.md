@@ -1,4 +1,4 @@
-# Essential genes for growth in human serum - Extra analysis
+# Essential genes for growth in human serum
 The first step, as stated in the methods of the original paper, was to remove the adapter sequences in each sample, and then trim the first 6 nucleotides, namely the barcodes. Then keep only the reads that have more than 16 nucleotides. All done using the Cutadapt software and the following commands:
 ```bash
 for f in /home/marinky/Genome_Analysis/1_Zhang_2017/transcriptomics_data/Tn-Seq_*/*.fastq.gz
